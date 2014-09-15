@@ -3,5 +3,5 @@
 
 ## Cursuri
 
-1. [[Introducere|Introducere]]
+1. [Introducere c](Introducere)
 
