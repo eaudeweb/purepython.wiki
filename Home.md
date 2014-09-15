@@ -1,8 +1,7 @@
 ---
 ---
 
-# Welcome to the purepython wiki!
+## Cursuri
 
-Block of code:
-    
-    test
+1. [[Introducere|Introducere]]
+
