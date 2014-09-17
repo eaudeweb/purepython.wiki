@@ -1,5 +1,7 @@
 # Python Intro
+
 ## De ce Python?
+
 Python este un limbaj de programare dinamic, de nivel înalt, ce pune accent pe expresivitatea și înțelegerea ușoară a codului. Sintaxa sa permite implementări echivalente cu alte limbaje în mai puține linii de cod. Datorită acestui fapt, Python este foarte răspândit atât în programarea de aplicații, căt și în zona de scripting.
 
 Limbajul facilitează mai multe paradigme de programare, în special paradigma imperativa (C) și pe cea orientată pe obiecte (Java). Spre deosebire de C, Python nu este um limbaj compilat, ci interpretat. Acest fapt are atât avantaje, căt și dezavantaje. Pe de-o parte, Python este mai lent decât C. Pe de altă parte, aplicațiile Python sunt foarte ușor de depanat, codul putând fi ușor inspectat în timpul rulării. De asemenea, este foarte ușor de experimentat cu mici fragmente de cod folosind interpretorul Python.
@@ -8,6 +10,7 @@ Sintaxa este gândita în așa fel încât programele Python să fie ușor de ci
 Acest lucru este obținut prin folosirea de cuvinte în locul semnelor (de exemplu, ''and'' în loc de ''&&'') și prin includerea indentării în limbaj. Astfel, în Python nu se folosesc acolade (ca în C/C++, Java), ci blocurile de cod se delimitează prin indentare. Programele Python sunt, de multe ori, foarte aproape de o "implementare" echivalentă în pseudocod.
 
 Exemplu:
+
     # Write your code below!
     print "Welcome to Python!"
 
@@ -22,6 +25,7 @@ Pentru a exersa sintaxa și elementele de bază ale limbajului, vom folosi direc
 Python poate fi instalat conform ghidului de [aici](https://wiki.python.org/moin/BeginnersGuide/Download). După instalare, putem porni aplicația "IDLE", care ne oferă un interpretor Python în mediul grafic.
 
 Interpretorul seamăna foarte mult cu o linie de comanda (cmd.exe, bash). Prompt-ul (''%%>>>%%'') apare când se așteaptă input din partea utilizatorului. După ce este introdusă o instrucțiune, aceasta este evaluată și dacă exista output, este afișat în continuare, începând cu o linie noua. Expresiile sunt evaluate și afișate.
+
     >>> # Comentariile incep cu '#'si tot ce se afla la dreapta va fi ignorat
     >>> 3 # 3 este o expresie - este evaluata si se afiseaza rezultatul
     3
@@ -40,8 +44,11 @@ Interpretorul seamăna foarte mult cu o linie de comanda (cmd.exe, bash). Prompt
 ## Fișiere sursă
 
 Pentru experimente simple, putem folosi interpretorul interactiv, dar dacă scriem programe complexe, e mai comod să ne salvăm programul într-un fișier, și să îl executăm de acolo. Fisierele sursa Python au extensia ".py". Pentru a executa un fisier Python putem folosi comanda:
+
     $ python hello.py user
+
 Se executa hello.py cu argumentele var1 si var2. Nu sunt necesari pasi suplimentari pentru compilare.
+
     #!/usr/bin/python
 
     # prima data importam modulele necesare
@@ -53,6 +60,7 @@ Se executa hello.py cu argumentele var1 si var2. Nu sunt necesari pasi supliment
     # sys.argv[0] este numele scriptului si poate fi ignorat in acest caz
 
 Exemplu de apel:
+
     $ python hello.py 'Iulia'
     $ ./hello.py 'Iulia'     # fara a mai fi nevoie de 'python' (Unix)
 
@@ -77,6 +85,7 @@ Din acest motiv este foarte util sa dam nume relevante variabilelor pentru a ne 
 ### Condiționale
 
 Conditionalele sunt expresii care intorc o valoare A sau o valoare B in functie de valoarea de adevar a unei expresii. Precum in majoritatea limbajelor de programare, si in Python există structura if/else.
+
     if conditie:
         succes()
     else:
@@ -86,11 +95,14 @@ Conditionalele sunt expresii care intorc o valoare A sau o valoare B in functie 
 După cum se observă, este folosit ":" în loc de "{", iar blocurile de cod ce vor fi executate pe ramurile respective sunt indentate. De asemenea, nu este nevoie de paranteze în jurul condiției verificate.
 
 In acest caz, trebuie sa avem grija la identare:
+
     a = 1
     if conditie:
         a = 2
         b = a + 2
+
 nu este echivalent cu:
+
     a = 1
     if conditie:
         a = 2
@@ -122,6 +134,7 @@ Echivalentul Python este:
 După cum se observa, nu există "else if" în Python, ci "elif". Acest șablon de cod este aproape identic cu o structura "switch". În Python nu exista "switch", folosindu-se blocuri cu "elif".
 
 In Python o conditie se poate exprima si astfel:
+
     x = true_value if condition else false_value
 
 ## Bucle 
@@ -224,9 +237,12 @@ Spre deosebire de C, Python oferă suport built-in pentru string-uri. Șirurile 
     "hello, world"
 
 Pentru a extinde un string pe mai multe linii putem folosi fie backslash, fie ghilimelele triple.
+
     my_str = 'prima linie \
     'a doua linie'
+
 sau 
+
     my_str = """prima linie
     a doua linie"""
 
@@ -247,12 +263,16 @@ String-urile pot fi concatenate folosind operatorul ''+'':
     "hello, " + "world" == "hello, world"
 
 Totusi, sintaxa urmatoare nu este corecta:
+
     age = 5
     "I am " + age + "years old" != "I am 5 years old"
+
 Putem folosi:
+
     "I am " + str(age) + "years old"
 
 Lungimea unui sir o aflam cu functia len()
+
     >>> len("Iulia")
     5
 
@@ -264,8 +284,6 @@ Putem construi string-uri folosind operatorul ''%'', asemănător funcțiilor ''
     'numar: 13'
     >>> "string: %s" % "foo"
     'string: foo'
-
-
 
 ### Liste (Vectori) 
 
@@ -281,10 +299,12 @@ Pot fi concatenate cu +:
     [1, 2, 3, 4, 5, 6]
 
 Pot fi accesate în funcție de index:
+
     >>> [1, 2, 3, 4][2]
     3
 
 Se pot adaugă elemente la sfârșit folosind metoda "append":
+
     >>> a = [1, 2, 3]
     >>> a
     [1, 2, 3]
@@ -293,6 +313,7 @@ Se pot adaugă elemente la sfârșit folosind metoda "append":
     [1, 2, 3, 4]
 
 Este de remarcat faptul că elementele unei liste nu trebuie să fie de același tip.
+
     >>> a = [1, "foo"]
     >>> a.append(["bar", 22])
     >>> a
