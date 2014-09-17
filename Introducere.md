@@ -61,6 +61,7 @@ Exemplu de apel:
 ### Instrucțiuni si variabile
 
 In Python nu este necesara folosirea de ";" la sfarsitul unei instructiuni. Folosim o linie pentru fiecare instructiune. In cazul in care dorim sa scriem mai multe instructiuni pe aceeasi linie, putem folosi ";" ca in exemplu:
+
     >>> a = 2; b = 3; c = 4 
 
 O caracteristica a limbajului Python este faptul ca identarea cu spatii poate influenta rezultatul unei secvente de cod. Acest lucru poate parea neobisnuit pentru incepatori, dar este foarte logic. Recomandarea oficiala pentru identare este de 4 spatii [PEP8](http://legacy.python.org/dev/peps/pep-0008/)  
