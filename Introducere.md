@@ -230,7 +230,7 @@ Se numesc True și False, și putem executa operații logice cu ele:
     >>> False or True
     True
 
-==== Șiruri de caractere ====
+### Șiruri de caractere
 
 Spre deosebire de C, Python oferă suport built-in pentru string-uri. Șirurile date ca intrare pentru o operație sunt 'immutable', deci nu pot fi modificate si orice operațiune returnează string-uri noi. Pot fi scrise cu ghilimele simple sau duble la alegere. 
 
