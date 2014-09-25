@@ -336,3 +336,196 @@ Dictionarele sunt asocieri "cheie, valoare", asemanator hashmap-ului din STL. Ch
     >>> alex["medie"] = 10
     >>> alex
     {'nume': 'Alex', 'rol': 'student', 'medie': 10, 'an': 4}
+
+## Funcții
+
+Python are funcții, la fel ca majoritatea celorlaltor limbaje de programare. În continuare vom discuta despre particularitățile modului în care sunt create și utilizate funcțiile în Python. 
+
+### Definirea unei funcții
+
+O funcție se declară folosind cuvântul cheie `def` astfel:
+
+    >>> def fibonacci(n):
+
+Documentarea unei funcții se face printr-un `doc string`:
+
+    >>> def fibonacci(n):
+    ...    """Afiseaza seria fibonacci pana la n."""
+
+Corpul unei funcții se scrie indentat.
+
+    >>> def fibonacci(n):
+    ...    """Afiseaza seria Fibonacci pana la n."""
+    ...    a, b = 1, 1
+    ...    while a < n:
+    ...        print a
+    ...        a, b = b, a + b
+    >>> fibonacci
+    <function fibonacci at 0x0000000001ECBAC8>
+    >>> fibonacci(5)
+    1
+    1
+    2
+    3
+
+Definirea funcțiilor trebuie să se facă înainte ca acestea să fie folosite. Dacă o funcție este apelată înainte să fie definită, interpretorul va da o eroare de tipul `NameError`. 
+
+Funcțiile pot să returneze și o valoare. Mai jos este un exemplu cu afișarea șirului Fibonacci în mod recursiv. 
+
+    >>> def fibonacci2(n):
+    ...     """Afiseaza al n-lea numar Fibonacci, în mod recursiv."""
+    ...     if n > 2:
+    ...         return fibonacci2(n-1) + fibonacci2(n-2)
+    ...     return 1
+    >>> fibonacci2
+    <function fibonacci2 at 0x0000000002CF7DD8>
+    >>> fibonacci2(5)
+    8
+
+#### Observații
+
+* Funcțiile care nu folosesc `return` pentru a întoarce o valoare, întorc totuși valoarea `None`.
+* Dacă se folosește doar intrucțiunea `return`, valoarea întoarsă este tot `None`.
+
+#### Exemplu
+
+    >>> print fibonacci(0)
+    None
+
+Funcțiile pot fi folosite în orice expresie (cum am văzut în exemplul anterior), sau apelate dintr-o altă funcție:
+
+    >>> def print_fibonacci(n):
+    ...    print "Al", n, "-lea numar Fibonacci este", fibonacci2(n)
+    >>> print_fibonacci(5)
+    Al 5 -lea numar Fibonacci este 5
+
+### Domeniul de vizibilitate al variabilelor
+
+Să pornim de la următorul exemplu:
+
+    >>> x = 0
+    >>> y = 0
+    >>> def inc(x):
+    ...    y = x + 1
+    ...    return y
+    >>> inc(5)
+    6
+    >>> print x, y
+    0 0
+
+Variabilele declarate într-o funcție și argumentele acesteia, sunt numite **variabile locale** funcției. Variabilele definite la nivel global sunt numite **variabile globale**. Într-o funcție, putem să folosim valorile variabilelor globale:
+
+    >>> pi = 3.14
+    >>> def aria_cercului(r):
+    ...    return pi * r * r
+    >>> aria_cercului(1)
+    3.14
+
+Variabilele globale pot fi modificate la nivel global. Însă, pentru a putea fi modificate într-o funcție, ele trebuie declarate folosind cuvântul cheie `global`:
+
+    >>> numar_apelari = 0
+    >>> def patrat(x):
+    ...    global numar_apelari
+    ...    numar_apelari += 1
+    ...    return x * x
+    >>> patrat(4)
+    16
+    >>> numar_apelari
+    1
+
+## Argumente
+
+După cum am văzut în secțiunea precedentă, funcțiile pot primi argumente. Pentru funcția `fibonacci(n)`, `n` este un argument. Mai jos sunt câteva exemple de funcții (fără argumente, cu mai multe argumente).
+
+    >>> def printeaza_fara_argument():
+    ...    print "Aceasta functie nu primeste argumente."
+    >>> printeaza_fara_argument()
+    Aceasta functie nu primeste argumente.
+
+    >>> def printeaza_trei_argumente(arg1, arg2, arg3):
+    ...    print "Argumentele pe care functia le-a primit, sunt in ordine: ", arg1, arg2, arg3
+    >>> printeaza_trei_argumente(1, "doi", 1 + 2)
+    Argumentele pe care functia le-a primit, sunt in ordine:  1 doi 3
+
+### Argumente opționale
+
+Unele argumentele pot să aibă și valori implicite. Acest lucru le face practic opționale, deoarece Python va folosi valoarea implicită atunci când nu primește o altă valoare pentru acel argument.
+
+    >>> def incrementeaza(x, cu_cat=1):
+    ...    print x + cu_cat
+    >>> incrementeaza(10)
+    11
+    >>> incrementeaza(10, 5)
+    15
+
+### Argumente de tip cuvinte cheie
+
+Exemplele de mai sus au folosit toate **argumente poziționale**. Există de asemenea posibilitatea folosirii așa-numitelor **argumente de tip cuvinte cheie** de forma `nume_argument=valoare`.
+
+    >>> def scadere(x, y):
+    ...    return x - y
+    >>> scadere(5, 3)
+    2
+    >>> scadere(x=5, y=3)
+    2
+    >>> scadere(y=3, x=5)
+    2
+    >>> scadere(5, y=3)
+    2
+
+#### Observații
+
+Argumentele poziționale trebuie să le preceadă întotdeauna pe cele de tip cuvânte cheie.
+
+    >>> scadere(y=2, 5)
+    SyntaxError: non-keyword arg after keyword arg
+
+Nu se acceptă argumente de tip cuvinte cheie cu alte nume decât argumentele funcției.
+
+    >>> scadere(5, z=2)
+    TypeError: scadere() got an unexpected keyword argument 'z'
+
+Niciun argument nu poate primi o valoare mai mult de o dată.
+
+    >>> scadere(5, 3, x=4)
+    TypeError: scadere() got multiple values for keyword argument 'x'
+
+### Argumentele *args și **kwargs
+
+`*args` și `**kwargs` ne permit să trimitem un număr variabil de parametri unei funcții.
+
+    >>> def printeaza_argumente_variabile(arg1, *args):
+    ...    print "primul argument: ", arg1
+    ...    for arg in args:    # ia pe rand fiecare valoare din lista args
+    ...        print "un alt argument din *args: ", arg
+ 
+    >>> printeaza_argumente_variabile(1, "ana", "are", "mere")
+    primul argument:  1
+    un alt argument din *args:  ana
+    un alt argument din *args:  are
+    un alt argument din *args:  mere
+
+    >>> lista = ["al doilea", 3]
+    >>> printeaza_argumente_variabile("argumentul 1", *args)  # despachetarea unei liste de argumente
+    primul argument:  argumentul 1
+    un alt argument din *args:  arg2
+    un alt argument din *args:  3
+
+`*args` este practic lista de argumente suplimentare ale funcției.
+
+`**kwargs` ne permite să transmitem un număr variabil de parametri cu nume unei funcții. Dacă `*args` se comportă ca o listă de argumente, `**kwargs` este un dicționar, unde numele argumentului este cheia, iar valoarea argumentului este valoarea asociată cheii în dicționar:
+
+    >>> def printeaza_argumente_variabile(**kwargs):
+    ...    if kwargs is not None:
+    ...        for key, value in kwargs.iteritems():
+    ...            print key, " == ", value
+ 
+    >>> printeaza_argumente_variabile(prenume="Ion", nume="Popescu")
+    nume  ==  Popescu
+    prenume  ==  Ion
+
+    >>> kwargs = {"nume": "Popescu", "prenume": "Ion", "localitate": "Bucuresti"}  # despachetarea unui dicționar
+    >>> printeaza_argumente_variabile(**kwargs)
+    nume  ==  Popescu
+    localitate  ==  Bucuresti
+    prenume  ==  Ion
