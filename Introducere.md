@@ -171,7 +171,7 @@ este echivalent cu:
     for i in [0, 1, 2, 3]:
         instr
 
-Pentru a obține o lista cu numerele de la A la B (fără B), se poate folosi range(A, B). Dacă A este 0, putem folosi direct range(B).
+Pentru a obține o lista cu numerele de la A la B (fără B), se poate folosi `range(A, B)`. Dacă A este 0, putem folosi direct `range(B)`.
 
 Astfel, codul devine:
 
