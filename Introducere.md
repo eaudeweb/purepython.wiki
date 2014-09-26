@@ -458,9 +458,9 @@ Unele argumentele pot să aibă și valori implicite. Acest lucru le face practi
     >>> incrementeaza(10, 5)
     15
 
-### Argumente de tip cuvinte cheie
+### Argumente cu nume
 
-Exemplele de mai sus au folosit toate **argumente poziționale**. Există de asemenea posibilitatea folosirii așa-numitelor **argumente de tip cuvinte cheie** de forma `nume_argument=valoare`.
+Exemplele de mai sus au folosit toate **argumente poziționale**. Există de asemenea posibilitatea folosirii așa-numitelor **argumente cu nume (keyword arguments)** de forma `nume_argument=valoare`.
 
     >>> def scadere(x, y):
     ...    return x - y
@@ -475,12 +475,12 @@ Exemplele de mai sus au folosit toate **argumente poziționale**. Există de ase
 
 #### Observații
 
-Argumentele poziționale trebuie să le preceadă întotdeauna pe cele de tip cuvânte cheie.
+Argumentele poziționale trebuie să le preceadă întotdeauna pe cele cu nume.
 
     >>> scadere(y=2, 5)
     SyntaxError: non-keyword arg after keyword arg
 
-Nu se acceptă argumente de tip cuvinte cheie cu alte nume decât argumentele funcției.
+Nu se acceptă argumente cu alte nume decât argumentele funcției.
 
     >>> scadere(5, z=2)
     TypeError: scadere() got an unexpected keyword argument 'z'
