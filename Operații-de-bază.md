@@ -231,3 +231,111 @@ Pentru scrierea în fișier se folosește metoda `write` asociată unui obiect d
     ...         f.write(str(i)) 
 
 ## Module din biblioteca standard
+
+Python dispune de o bibliotecă de module standard, a căror descriere o puteți găsi în [documentația](https://docs.python.org/2/library/) limbajului. 
+
+Modulele Python au fost create pentru simplificarea procesului de programare și pentru minimizarea repetării unor porțiuni de cod. Acestea pot fi folosite doar după ce au fost importate:
+
+    >>> sys.ps1
+    NameError: name 'sys' is not defined
+
+    >>> import sys
+    >>> sys.ps1
+    '>>> '
+
+Mai jos găsiți descrieri și exemple pentru câteva dintre cele mai folosite module din biblioteca standard.
+
+### Expresii regulate - re
+
+Modulul `re` din biblioteca standard permite lucrul cu expresii regulate. Acesta include funcționalități precum: căutarea unui șablon într-un string, înlocuirea unei porțiuni dintr-un string, împărțirea unui string în mai multe stringuri având ca delimitator o expresie regulată.
+
+#### Obiecte Regex
+
+Pentru folosirea aceleiași expresii regulate de mai multe ori în același program, se recomandă folosirea unui obiect [RegexObject](https://docs.python.org/2/library/re.html#re.RegexObject), care se creează cu ajutorul funcției `compile`.
+
+    >>> import re
+    >>> foo = re.compile(r'foo(.{,5})bar', re.I)
+
+Funcția `compile` primește ca argumente:
+
+1. Expresia regulată; în cazul de mai sus, aceasta descrie șirurile de caractere care încep cu _foo_, continuă cu între 0 și 5 caractere aleatoare și se termină în _bar_, de exemplu: _foobar_, _foo3s bar_, _foo#$%^*bar_. Litera `r` dinaintea expresiei regulate indică un `raw string`, ceea ce înseamnă că `backslash`-urile vor fi interpretate literal și nu vor mai fi folosite pentru escapare.
+2. Unul sau mai multe `flags`; expresiile regulate folosesc diferite `flags` care le modifică comportamentul. Cel de mai sus indică faptul că expresia regulată ignoră diferențele între litere mari și mici. Pentru lista completă a `flag`-urilor consultați [acest document](https://docs.python.org/2/library/re.html#contents-of-module-re).
+
+#### Căutare
+
+Pentru a extrage o parte dintr-un string identificată de un `regex` sau a verifica existența acesteia în string se vor folosi funcțiile `match` sau `search`. Acestea sunt similare, singura diferență fiind că `match` va căuta o corespondență doar la începutul stringului, în timp ce `search` caută pe toată lungimea acestuia.
+
+    >>> import re
+    >>> foo = re.compile(r'foo(.{,5})bar', re.I)
+    >>> st1 = 'Foo, Bar, Baz'                                                   
+    >>> st2 = '2. foo is bar'                                                   
+    >>> search1 = foo.search(st1)                                               
+    >>> search2 = foo.search(st2)                                               
+    >>> match1 = foo.match(st1)                                                 
+    >>> match2 = foo.match(st2) 
+
+În exemplul de mai sus `match2` va avea valoarea `None`, pentru că `st2` nu începe cu șablonul folosit. Celelalte 3 rezultate vor fi obiecte de tip Match.
+
+    >>> search3 = re.search('oo.*ba', st1, re.I)
+
+După cum se poate observa în exemplul anterior, o expresie regulată poate fi căutată și fără a fi compilată, dar compilatarea prezintă o serie de avantaje:
+* poate fi folosită cu ușurință în mai multe căutări;
+* unele metode ale modulului nu primesc `flags` ca argumente, deci căutarea cu `flags` se poate face doar folosing un regex compilat;
+* codul este mai curat;
+
+Pentru găsirea tuturor aparițiilor unui `pattern` se pot folosi metodele `findall` (returnează o listă cu toate string-urile găsite) și `finditer` (returnează un iterator care, prin parcurgere, returnează obiecte Match).
+
+    >>> st3 = 'foo, Bar Foo. BAR FoO: bar'                                      
+    >>> foo.findall(st3)                                                        
+    [', ', '. ', ': ']                                                          
+    >>> for match in foo.finditer(st3):                                         
+    ...     match.group(0)                                                      
+    'foo, Bar'                                                                  
+    'Foo. BAR'                                                                  
+    'FoO: bar' 
+
+#### Obiecte Match
+
+Obiectele Match au întotdeauna valoarea de adevăr `True`. Astfel, se poate verifica prezența unui `pattern` într-un string printr-o simplă expresie `if`:
+
+    >>> match = re.search(r'food?.{3}', 'foobar')                               
+    >>> if match:                                                               
+    ...     print 'We have a match!'
+
+În continuare vom exemplifica câteva metode ale obiectelor Match. 
+
+**Obs.** O expresie regulată poate conține așa-numite _subgrupuri_, marcate prin paranteze rotunde. De exemplu, expresia `(\w+)@(?P<domain>\w+\.[a-z]{2,3})` conține două subgrupuri, dintre care unul are nume: _domain_.
+
+    >>> number_regex = re.compile('(\d+)\.(\d+)')                               
+    >>> search = number_regex.search('Result: 23.1765')                         
+    >>> search.group(0)  # returnează tot textul care se potrivește șablonului  
+    '23.1765'                                                                   
+    >>> search.group(2)  # returnează textul care se potrivește celui de-al doilea subgrup
+    '1765'                                                                      
+    >>> search.group(0, 1)  # returnează un tuplu format din: tot textul, primul subgrup
+    ('23.1765', '23')                                                           
+    >>> search.groups()  # returnează un tuplu cu toate subgrupurile            
+    ('23', '1765')                                                              
+    >>> search.start()  # returnează poziția de start a textului găsit          
+    8                                                                           
+    >>> search.end()  # returnează poziția de final a textului găsit            
+    15                                                                          
+    >>> search.start(1)  # returnează poziția de start a primului subgrup       
+    8                                                                           
+    >>> search.end(1)  # returnează poziția de final a primului subgrup         
+    10
+
+#### Alte funcții
+
+Modulul `re` permite și înlocuirea unei porțiuni dintr-un string cu alt string, prin intermediul funcției `sub`. Aceasta primește ca argumente: expresia regulată, textul cu care se înlocuiește, textul în care se înlocuiește și, opțional, numărul maxim de substituții. Returnează string-ul obținut în urma substituției. Similar poate fi folosită metoda cu același nume a unui obiect de tip RegexObject.
+
+    >>> import re                                                               
+    >>> mystring = 'This string has a q in it.'                                 
+    >>> pattern = re.compile(r'(an? )(\w)')                                     
+    >>> pattern.sub(r"\1'\2'", mystring)                                        
+    "This string has a 'q' in it."
+
+### Manipularea datelor temporale - datetime, time, calendar
+### Generare de numere aleatoare - random
+### Trimitere/citire email - smtplib, imaplib, email
+### Manipulare date în diferite formate - json, csv
