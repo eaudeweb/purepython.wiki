@@ -453,5 +453,48 @@ Obiectele `date`, `datetime` și `time` suportă metoda `strftime(format)` care 
     Ziua: Wednesday
 
 ### Generare de numere aleatoare - random
+
+Modulul `random` oferă o serie de funcții care permit introducerea unui factorului aleator în programe. Pentru generarea de numere aleatoare au fost definite funcțiile:
+
+* `randint(a, b)` - returnează un număr întreg aleator cuprins între `a` și `b` (`a <= N <= b`);
+* `randrange(start, stop, step=1)` - returnează un număr întreg mai mic decât `stop` de forma `start + x*step`, unde `x` este un număr aleator;
+* `random()` - generează un număr real din intervalul `[0, 1)`;
+* `uniform(a, b)` - generează un număr real cuprins între `a` și `b`;
+
+Exemple:
+
+    >>> import random                                                           
+    >>> random.randint(1, 10)                                                   
+    6                                                                           
+    >>> random.randrange(1, 20, 2)                                              
+    13                                                                          
+    >>> random.random()                                                         
+    0.3848754069329102                                                          
+    >>> random.uniform(7.1, 2)                                                  
+    5.7192835033359275
+
+Pentru operații cu secvențe se pot folosi funcțiile:
+
+* `choice(seq)` - returnează un element random din secvența `seq`;
+* `sample(seq, k)` - returnează o listă de `k` elemente ale secvenței `seq`, ordonate aleator;
+* `shuffle(seq)` - schimbă ordinea elementelor din secvența `seq`;
+
+Exemple:
+
+    >>> random.choice(['blue', 'red', 'green'])                                 
+    'red'                                                                       
+    >>> random.choice('abcdefghijk')                                            
+    'd'                                                                         
+                                                                                
+    >>> random.sample([1, 2, 3, 1, 3, 1], 3)                                    
+    [3, 1, 3]                                                                   
+    >>> random.sample('Hello world', 5)                                         
+    [' ', 'o', 'w', 'e', 'l']                                                   
+                                                                                
+    >>> my_list = [1, 2, 3, 4, 5, 6, 7]                                         
+    >>> random.shuffle(my_list)                                                 
+    >>> my_list                                                                 
+    [2, 4, 6, 3, 5, 7, 1]   
+
 ### Trimitere/citire email - smtplib, imaplib, email
 ### Manipulare date în diferite formate - json, csv
