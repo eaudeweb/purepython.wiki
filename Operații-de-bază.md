@@ -496,5 +496,39 @@ Exemple:
     >>> my_list                                                                 
     [2, 4, 6, 3, 5, 7, 1]   
 
-### Trimitere/citire email - smtplib, imaplib, email
 ### Manipulare date în diferite formate - json, csv
+
+#### json
+
+JSON este un format de reprezentare și interschimb de date între aplicații informatice. Modulul `json` pune la dispoziție funcții pentru serializarea unui obiect în format JSON și pentru deserializarea unui string care conține un document JSON în obiect Python, conform [tabelului de conversie](https://docs.python.org/2/library/json.html#json-to-py-table).
+
+* `dumps(obj)` - returnează string-ul cu obiectul `obj` formatat JSON;
+* `loads(s)` - returnează obiectul Python obținut în urma deserializării string-ului `s`;
+
+Exemple:
+
+    >>> import json                                                             
+    >>> json.dumps(['foo', {'bar': ('baz', None, 1.0, 2)}])                     
+    '["foo", {"bar": ["baz", null, 1.0, 2]}]'  
+                                 
+    >>> json.dumps({'c': 1, 'a': 2, 'b': 3}, sort_keys=True)                    
+    '{"a": 2, "b": 3, "c": 1}'  
+                                                                  
+    >>> print json.dumps({'foo': [3, 4, 1], 'bar': {'a': 0, 'b': ['baz', 2]}}, indent=4)
+    {                                                                           
+        "foo": [                                                                
+            3,                                                                  
+            4,                                                                  
+            1                                                                   
+        ],                                                                      
+        "bar": {                                                                
+            "a": 0,                                                             
+            "b": [                                                              
+                "baz",                                                          
+                2                                                               
+            ]                                                                   
+        }                                                                       
+    }  
+
+    >>> json.loads('["foo", {"bar": ["baz", null, 1.0, 2]}]')                   
+    [u'foo', {u'bar': [u'baz', None, 1.0, 2]}] 
