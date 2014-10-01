@@ -351,7 +351,107 @@ Funcția `escape` toate caracterele non-alfanumerice dintr-un string. Este folos
     >>> re.escape(r'Wow, <re> module is really _FUN_! :)')
     'Wow\\,\\ \\<re\\>\\ module\\ is\\ really\\ \\_FUN\\_\\!\\ \\:\\)'
 
-### Manipularea datelor temporale - datetime, time, calendar
+### Manipularea datelor temporale - datetime
+
+Modulul `datetime` pune la dispoziție o serie de tipuri de date folositoare în prelucrarea datelor temporale:
+
+* `date` - definește o dată; are ca atribute: anul, luna și ziua.
+* `time` - definește un moment al zilei, independent de o zi calendaristică; are ca atribute: ora, minutul, secunda și microsecunda.
+* `datetime` - combină cele două tipuri definite anterior.
+* `timedelta` - diferența (în microsecunde) între două obiecte de tip `date`, `time` sau `datetime`.
+
+#### Inițializare
+
+Există mai multe modalități prin care se poate obține un obiect de tip `date`. Mai jos exemplificăm obținerea datei curente cu ajutorul metodelor `today` și `fromtimestamp` și folosirea constructorului clasei.
+
+    >>> import time                                                             
+    >>> from datetime import date                                               
+    >>> date.today()                                                            
+    datetime.date(2014, 10, 1)                                                  
+    >>> date.fromtimestamp(time.time())                                         
+    datetime.date(2014, 10, 1)   
+
+    >>> date(2007, 3, 24)  # constructorul primește ca parametri poziționali anul, luna și ziua 
+    datetime.date(2007, 3, 24)                                                  
+    >>> date(month=3, day=24, year=2007)  # dacă folosim numele parametrilor, le putem schimba ordinea
+    datetime.date(2007, 3, 24)
+
+Pentru obiectele de tip `datetime` există metode similare. În plus, acestea pot fi obținute dintr-un șir de caractere care reprezintă o dată, conform unui format.
+
+    >>> from datetime import datetime                                           
+    >>> datetime.now()                                                          
+    datetime.datetime(2014, 10, 1, 15, 31, 35, 341049)                          
+    >>> datetime.today()                                                        
+    datetime.datetime(2014, 10, 1, 15, 31, 50, 645113)                          
+    >>> datetime.fromtimestamp(time.time())                                     
+    datetime.datetime(2014, 10, 1, 15, 32, 10, 650082)                          
+                                                                                
+    >>> datetime(2012, 5, 21, 22, 17, 23)  # argumente poziționale: an, lună, zi, oră, minut, secundă, microsecundă
+    datetime.datetime(2012, 5, 21, 22, 17, 23)                                  
+    >>> datetime(2012, 5, 21)  # doar primele 3 argumente sund obligatorii, celelalte având valoarea implicită 0
+    datetime.datetime(2012, 5, 21, 0, 0)                                        
+    >>> datetime(second=20, minute=1, hour=18, year=2014, day=1, month=2)       
+    datetime.datetime(2014, 2, 1, 18, 1, 20)                                    
+                                                                                
+    >>> datetime.strptime('1989-23-08 / 09:15', '%Y-%d-%m / %H:%M')             
+    datetime.datetime(1989, 8, 23, 9, 15) 
+
+#### Operații cu date
+
+Diferența între două obiecte ce definesc o dată va fi un obiect `timedelta`. Exemplul de mai jos calculează timpul rămas până la Crăciun.
+
+    >>> today = date.today()                                                    
+    >>> christmas = date(2014, 12, 25)                                          
+    >>> until_christmas = christmas - today                                     
+    >>> until_christmas.days                                                    
+    85                                                                          
+    >>> until_christmas.total_seconds()                                         
+    7344000.0
+
+La o dată se poate adăuga/scade o perioadă de timp (`timedelta`). Obiectele `timedelta` suportă, la rândul lor, operații de adunare/scădere cu alte obiecte `timedelta` și înmulțire/împărțire cu numere întregi.
+ 
+    >>> from datetime import timedelta                                          
+    >>> from datetime import date                                               
+    >>> week = timedelta(weeks=1)                                               
+    >>> today = date.today()                                                    
+    >>> today + week                                                            
+    datetime.date(2014, 10, 8)                                                  
+    >>> today - week * 3                                                        
+    datetime.date(2014, 9, 10)
+    >>> week / 7                                                                
+    datetime.timedelta(1)  
+
+Obiectele ce definesc date pot fi comparate:
+
+    >>> john_birthday = date(1989, 3, 2)                                        
+    >>> anne_birthday = date(1988, 4, 12)                                       
+    >>> if john_birthday < anne_birthday:                                       
+    ...     print 'John is older'                                               
+    ... else:                                                                   
+    ...     print 'Anne is older'                                               
+    ...                                                                         
+    Anne is older 
+
+#### Crearea unei reprezentări text
+
+Obiectele `date`, `datetime` și `time` suportă metoda `strftime(format)` care permite crearea unei reprezentări text a obiectului, conform unui format. Pentru mai multe detalii privitoare la opțiunile disponibile pentru a defini formatul, consultați [această secțiune](https://docs.python.org/2/library/datetime.html#strftime-and-strptime-behavior) din documentație.
+
+    >>> from datetime import datetime                                           
+    >>> now = datetime.now()                                                    
+    >>> print now.strftime('Data: %Y/%m/%d; Ora: %H:%M:%S')                     
+    Data: 2014/10/01; Ora: 16:13:36                                             
+                                                                                
+    >>> from datetime import time                                               
+    >>> midnight = time()                                                       
+    >>> print midnight.strftime('%H:%M %p')                                     
+    00:00 AM                                                                    
+                                                                                
+    >>> from datetime import date                                               
+    >>> print date.today().strftime('Anul: %Y\nSaptamana: %W\nZiua: %A')        
+    Anul: 2014                                                                  
+    Saptamana: 39                                                               
+    Ziua: Wednesday
+
 ### Generare de numere aleatoare - random
 ### Trimitere/citire email - smtplib, imaplib, email
 ### Manipulare date în diferite formate - json, csv
