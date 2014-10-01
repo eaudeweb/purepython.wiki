@@ -331,9 +331,25 @@ Modulul `re` permite și înlocuirea unei porțiuni dintr-un string cu alt strin
 
     >>> import re                                                               
     >>> mystring = 'This string has a q in it.'                                 
-    >>> pattern = re.compile(r'(an? )(\w)')                                     
-    >>> pattern.sub(r"\1'\2'", mystring)                                        
+
+    >>> re.sub(r'(an? )(\w)', r"\1'\2'", mystring)  # funcția sub() din modulul re
     "This string has a 'q' in it."
+
+    >>> pattern = re.compile(r'(an? )(\w)')                                 
+    >>> pattern.sub(r"\1'\2'", mystring)  # metoda sub() a obiectului Regex                                     
+    "This string has a 'q' in it."
+
+O altă funcționalitate este împărțirea unui string în mai multe substring-uri folosing un _pattern_ ca delimitator. Funcția `split` primește ca parametri: regex-ul, string-ul de împărțit și opțional numărul maxim de împărțiri.
+
+    >>> re.split(r'[\.,!\?]?\s?', 'Hello, Anne! How are you?')                  
+    ['Hello', 'Anne', 'How', 'are', 'you', '']                                  
+    >>> re.split(r'[\.,!\?]?\s?', 'Hello, Anne! How are you?', 2)               
+    ['Hello', 'Anne', 'How are you?']
+
+Funcția `escape` toate caracterele non-alfanumerice dintr-un string. Este folositoare în cazul în care se dorește folosirea unui string care conține caractere speciale regex (ca `)` sau `.`) ca expresie regulată.
+
+    >>> re.escape(r'Wow, <re> module is really _FUN_! :)')
+    'Wow\\,\\ \\<re\\>\\ module\\ is\\ really\\ \\_FUN\\_\\!\\ \\:\\)'
 
 ### Manipularea datelor temporale - datetime, time, calendar
 ### Generare de numere aleatoare - random
