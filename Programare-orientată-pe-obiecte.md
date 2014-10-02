@@ -1,0 +1,88 @@
+# POO în Python
+
+Programarea orientată pe obiecte permite gruparea datelor și funcțiilor care operează asupra lor într-o singură structură. Noțiunea centrală în programarea orientată pe obiecte este cea de _clasă_. O clasă este un domeniu în interiorul căruia se definesc o serie de _atribute_ (metode și variabile). Obiectele construite de o clasă poartă numele de _instanțe_ ale clasei.
+
+## Definirea unei clase
+
+Se folosește cuvântul rezervat `class`, astfel:
+
+    class ClassName:
+        pass  # se va înlocui cu corpul clasei
+
+Scrierea numelui clasei [CamelCase](http://en.wikipedia.org/wiki/CamelCase) este o convenție, nu o cerință a limbajului.
+
+## Instanțierea
+
+Orice clasă este un obiect `callable` care construiește o instanță a sa la apelare.
+
+    f = Foo()
+
+Astfel, se creează o instanță a clasei `Foo` și se păstrează o referință către aceasta în variabila `f`.
+
+## Membrii unei clase
+
+### Metode
+
+O metodă este o funcție definită în cadrul unei clase. Primul argument pe care îl primesc metodele este o instanță a clasei de care aparțin; în acest scop se folosește, la definirea metodei, cuvântul rezervat `self`.
+
+    class Foo:
+        bar = 0
+
+        def setx(self, x):
+            self.x = x
+
+        def printx(self):
+            print self.x
+
+#### Apelarea metodelor
+
+Apelarea metodelor este similară cu un apel de funcție; transmiterea instanței ca prim parametru se face folosind funcția ca atribut al instanței.
+
+    >>> f.setx(2)
+    >>> f.printx()
+    2
+
+### Date
+
+Membrii clasei de tip _dată_ pot fi:
+* variabile ale clasei
+* variabile ale instanței
+
+În definiția clasei `Foo` de mai sus, `bar` este o variabilă a clasei; valoarea acesteia este aceeași pentru toate instanțele clasei și poate fi accesată folosind construcția `<nume clasă>.<nume variabilă>`.
+
+    >>> Foo.bar                                                                    
+    0                                                                              
+    >>> Foo.bar += 1                                                               
+    >>> f.bar                                                                      
+    1 
+
+Un exemplu de variabilă a instanței este `x`; acest tip de variabilă este propriu fiecărei instanțe în parte 
+și se inițializează în cadrul unei metode (aici `setx`). Variabilele la nivel de instanță nu pot fi accesate în lipsa unei instanțe a clasei.
+
+    >>> Foo.x
+    AttributeError: class Foo has no attribute 'x'
+
+### Structura dinamică a claselor
+
+În Python, membrii unei clase se pot schimba în timpul rulării (nu doar valoarea acestora, ca în C sau Java). Astfel, obiectul `f` nu avea atributul `x` înainte de apelarea metodei `setx`:
+
+    >>> f = Foo()                                                               
+    >>> f.x                                                                     
+    AttributeError: Foo instance has no attribute 'x'                           
+    >>> f.setx(5)                                                               
+    >>> f.x                                                                     
+    5                                                                           
+
+ Putem chiar șterge `f.x` după rularea codului de mai sus:
+
+    >>> del f.x                                                                 
+    >>> f.printx()                                                              
+    AttributeError: Foo instance has no attribute 'x'
+
+Datorită structurii dinamice a claselor, se poate schimba definiția unei clase în timpul execuției programului. Mai jos se adaugă clasei `Foo` deja definite un atribut `y`. Orice nouă instanță a clasei `Foo` va avea acest nou atribut.
+
+    >>> Foo.y = 10                                                              
+    >>> g = Foo()                                                               
+    >>> g.y                                                                     
+    10
+
