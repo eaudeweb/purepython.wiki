@@ -2,4 +2,4 @@
 ---
 1. [Introducere](Introducere)
 1. [Operații de bază](Operații de bază)
-1. OOP
+1. [Programare orientată pe obiecte](Programare orientată pe obiecte)
