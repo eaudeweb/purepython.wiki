@@ -86,3 +86,31 @@ Datorită structurii dinamice a claselor, se poate schimba definiția unei clase
     >>> g.y                                                                     
     10
 
+## Moștenire
+
+Moștenirea permite unei clase să extindă comportamentul uneia sau mai multor clase. Se folosește sintaxa:
+
+    class ClassName(superclass1, superclass2, ...):
+        ...
+
+Clasa derivată va moșteni toate atributele clasei părinte. Dacă o metodă este definită atât în clasa părinte, cât și în cea derivată, metoda clasei derivate o suprascrie pe cea a părintelui.
+
+    >>> class Foo:                                                              
+    ...     x = 10                                                              
+    ...                                                                         
+    ...     def bar(self):                                                      
+    ...         print 'I am Foo.bar'                                            
+    ...                                                                         
+    >>> class Bar(Foo):                                                         
+    ...     y = 9                                                               
+    ...                                                                         
+    ...     def bar(self):                                                      
+    ...         print 'I am Bar.bar'                                            
+    ...                                                                         
+    >>> b = Bar()                                                               
+    >>> b.bar()                                                                 
+    I am Bar.bar                                                                
+    >>> b.x                                                                     
+    10                                                                          
+    >>> b.y                                                                     
+    9 
