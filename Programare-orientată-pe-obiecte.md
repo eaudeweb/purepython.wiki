@@ -114,3 +114,14 @@ Clasa derivată va moșteni toate atributele clasei părinte. Dacă o metodă es
     10                                                                          
     >>> b.y                                                                     
     9 
+
+## Încapsulare
+
+
+
+## New style classes
+
+Odată cu apariția Python 2.2 a fost introdus un nou mod de a defini și utiliza clasele. O clasă _new style_ este o clasă care este derivată dintr-un _built-in_, cel mai adesea `object`. Cea mai importantă diferență între cele două tipuri de clase ține de tipul instanțelor. O instanță a unei clase clasice va avea tipul `instance`, în timp ce instanțele claselor _new style_ vor avea tipul returnat de `<nume clasă>.__class__`, ceea ce le situează pe același nivel cu clasele `built-in`. Mai mult, clasele _new style_ introduc noțiuni ca _proprietate_ și _metodă statică_.
+
+    >>> class NewStyleFoo(object):                                              
+    ...     pass
