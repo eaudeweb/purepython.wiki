@@ -45,7 +45,7 @@ Interpretorul seamăna foarte mult cu o linie de comanda (cmd.exe, bash). Prompt
 
 ## Fișiere sursă
 
-Pentru experimente simple, putem folosi interpretorul interactiv, dar dacă scriem programe complexe, e mai comod să ne salvăm programul într-un fișier, și să îl executăm de acolo. Fișierele sursă Python au extensia ".py". Pentru a executa un fișier Python putem folosi comanda:
+Pentru experimente simple, putem folosi interpretorul interactiv, dar dacă scriem programe complexe, e mai comod să ne salvăm programul într-un fișier, și să îl executăm de acolo. Fișierele sursă Python au extensia `.py`. Pentru a executa un fișier Python putem folosi comanda:
 
     $ python hello.py user
 
@@ -78,9 +78,9 @@ In Python nu este necesară folosirea de `;` la sfârșitul unei instrucțiuni. 
 
     >>> a = 2; b = 3; c = 4 
 
-O caracteristică a limbajului Python este faptul că indentarea cu spații poate influența rezultatul unei secvențe de cod. Acest lucru poate părea neobișnuit pentru începători, dar este foarte logic. Recomandarea oficială pentru indentare este de 4 spații [PEP8](http://legacy.python.org/dev/peps/pep-0008/)  
+O caracteristică a limbajului Python este faptul că indentarea cu spații poate influența rezultatul unei secvențe de cod. Acest lucru poate părea neobișnuit pentru începători, dar este foarte logic. Recomandarea oficială [PEP8](http://legacy.python.org/dev/peps/pep-0008/) pentru indentare este de 4 spații.  
 
-Cum am spus în secțiunea _Lucrul cu interpretorul_, Python este un limbaj dinamic și nu lucrăm direct cu tipuri. Ele există, `2` este în continuare `int`, dar programatorul nu trebuie să specifice acest lucru.
+Cum am spus în secțiunea [Lucrul cu interpretorul](), Python este un limbaj dinamic și nu lucrăm direct cu tipuri. Ele există, `2` este în continuare `int`, dar programatorul nu trebuie să specifice acest lucru.
 
     a = 3 # declaram variabila a, cu valoarea 3
     b = 4 # declaram variabila b, cu valoarea 4
@@ -200,7 +200,7 @@ Folosim:
 
 ## Print 
 
-Instrucțiunea ''print'' afișează mesaje la standard output. Putem afișa valoarea oricărei expresii:
+Instrucțiunea `print` afișează mesaje la standard output. Putem afișa valoarea oricărei expresii:
 
     >>> print 1 + 1
     2
