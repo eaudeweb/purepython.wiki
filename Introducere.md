@@ -88,6 +88,52 @@ Cum am spus în secțiunea [Lucrul cu interpretorul](), Python este un limbaj di
 
 Din acest motiv este foarte util să dam nume relevante variabilelor pentru a ne aminti rolul lor. De multe ori putem avea erori dacă uităm tipul fiecărei variabile. 
 
+### Operatori
+
+În continuare vom prezenta o scurtă descriere a celor mai folosiți operatori. Pentru o listă completă consultați [acest document](http://www.tutorialspoint.com/python/python_basic_operators.htm).
+
+#### Operatori aritmetici
+
+* `+` - adunare
+* `-` - scădere
+* `*` - înmulțire
+* `/` - împărțire
+* `%` - operatorul modulo; `a % b` întoarce restul împărțirii lui `a` la `b`
+* `**` - exponent; `a ** b` este echivalent cu `a` la puterea `b`
+* `//` - împărțire în care rezultatul se trunchiază; de exemplu: `9.0 // 2.0 = 4.0`, în timp ce `9.0 / 2.0 = 4.5`
+
+#### Operatori de comparare
+
+Similar cu alte limbaje, aceștia sunt: `==`, `!=`, `<>`, `<`, `>`, `<=`, `>=`.
+
+#### Operatori de atribuire
+
+Cel mai des folosit este operatorul simplu de atribuire `=`, care atribuie variabilei din stânga lui valoarea expresiei din dreapta lui.
+Pe lângă acesta, s-au definit o serie de operatori compuși astfel: _operator aritmetic + operatorul simplu de atribuire_. Exemplu:
+
+* `+=` - realizează o adunare și o atribuire, astfel: `a += b` este echivalent cu `a = a + b`
+* `%=` - asignează operandului din stânga restul împărțirii acestuia la operandul din dreapta, astfel: `a %= b` este echivalent cu `a = a % b`
+
+Similar funcționează și operatorii: `-=`, `*=`, `\=`, `**=`, `//=`.
+
+#### Operatori logici
+
+De remarcat că acești operatori sunt foarte aproape de limbajul natural, ceea ce face codul ușor de citit și înțeles:
+
+* `and` - operatorul ȘI
+* `or` - operatorul SAU
+* `not` - operatorul negație
+
+#### Operatori de apartenență
+
+Verifică dacă un element aparține, respectiv nu aparține, unei secvențe: `in`, respectiv `not in`.
+Exemplu:
+
+    >>> 'ab' in 'abecedar'
+    True
+    >>> 1 not in [1, 2, 3]
+    False
+
 ### Condiționale
 
 Condiționalele sunt expresii care întorc o valoare A sau o valoare B în funcție de valoarea de adevăr a unei expresii. Precum în majoritatea limbajelor de programare, și în Python există structura if/else.
