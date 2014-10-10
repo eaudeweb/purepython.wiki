@@ -492,7 +492,7 @@ Niciun argument nu poate primi o valoare mai mult de o dată.
     >>> scadere(5, 3, x=4)
     TypeError: scadere() got multiple values for keyword argument 'x'
 
-### Argumentele \*args și \**kwargs
+### Argumentele \*args și \**kwargs ---
 
 `*args` și `**kwargs` ne permit să trimitem un număr variabil de parametri unei funcții.
 
