@@ -4,12 +4,12 @@
 
 ## De ce Python?
 
-Python este un limbaj de programare dinamic, de nivel înalt, ce pune accent pe expresivitatea și înțelegerea ușoară a codului. Sintaxa sa permite implementări echivalente cu alte limbaje în mai puține linii de cod. Datorită acestui fapt, Python este foarte răspândit atât în programarea de aplicații, căt și în zona de scripting.
+Python este un limbaj de programare dinamic, de nivel înalt, ce pune accent pe expresivitatea și înțelegerea ușoară a codului. Sintaxa sa permite implementări echivalente cu alte limbaje în mai puține linii de cod. Datorită acestui fapt, Python este foarte răspândit atât în programarea de aplicații, cât și în zona de scripting.
 
-Limbajul facilitează mai multe paradigme de programare, în special paradigma imperativa (C) și pe cea orientată pe obiecte (Java). Spre deosebire de C, Python nu este um limbaj compilat, ci interpretat. Acest fapt are atât avantaje, căt și dezavantaje. Pe de-o parte, Python este mai lent decât C. Pe de altă parte, aplicațiile Python sunt foarte ușor de depanat, codul putând fi ușor inspectat în timpul rulării. De asemenea, este foarte ușor de experimentat cu mici fragmente de cod folosind interpretorul Python.
+Limbajul facilitează mai multe paradigme de programare, în special paradigma imperativa (C) și pe cea orientată pe obiecte (Java). Spre deosebire de C, Python nu este um limbaj compilat, ci interpretat. Acest fapt are atât avantaje, cât și dezavantaje. Pe de-o parte, Python este mai lent decât C. Pe de altă parte, aplicațiile Python sunt foarte ușor de depanat, codul putând fi ușor inspectat în timpul rulării. De asemenea, este foarte ușor de experimentat cu mici fragmente de cod folosind interpretorul Python.
 
-Sintaxa este gândita în așa fel încât programele Python să fie ușor de citit.
-Acest lucru este obținut prin folosirea de cuvinte în locul semnelor (de exemplu, ''and'' în loc de ''&&'') și prin includerea indentării în limbaj. Astfel, în Python nu se folosesc acolade (ca în C/C++, Java), ci blocurile de cod se delimitează prin indentare. Programele Python sunt, de multe ori, foarte aproape de o "implementare" echivalentă în pseudocod.
+Sintaxa este gândită în așa fel încât programele Python să fie ușor de citit.
+Acest lucru este obținut prin folosirea de cuvinte în locul semnelor (de exemplu, `and` în loc de `&&`) și prin includerea indentării în limbaj. Astfel, în Python nu se folosesc acolade (ca în C/C++, Java), ci blocurile de cod se delimitează prin indentare. Programele Python sunt, de multe ori, foarte aproape de o "implementare" echivalentă în pseudocod.
 
 Exemplu:
 
@@ -24,9 +24,9 @@ Codul este executat linie cu linie. Astfel, dacă - de exemplu - apelăm o func�
 
 Pentru a exersa sintaxa și elementele de bază ale limbajului, vom folosi direct interpretorul Python.
 
-Python poate fi instalat conform ghidului de [aici](https://wiki.python.org/moin/BeginnersGuide/Download). După instalare, putem porni aplicația "IDLE", care ne oferă un interpretor Python în mediul grafic.
+Python poate fi instalat conform ghidului de [aici](https://wiki.python.org/moin/BeginnersGuide/Download).
 
-Interpretorul seamăna foarte mult cu o linie de comanda (cmd.exe, bash). Prompt-ul (''%%>>>%%'') apare când se așteaptă input din partea utilizatorului. După ce este introdusă o instrucțiune, aceasta este evaluată și dacă exista output, este afișat în continuare, începând cu o linie noua. Expresiile sunt evaluate și afișate.
+Interpretorul seamăna foarte mult cu o linie de comanda (cmd.exe, bash). Prompt-ul (`>>>`) apare când se așteaptă input din partea utilizatorului. După ce este introdusă o instrucțiune, aceasta este evaluată și dacă există output, este afișat în continuare, începând cu o linie noua. Expresiile sunt evaluate și afișate.
 
     >>> # Comentariile incep cu '#'si tot ce se afla la dreapta va fi ignorat
     >>> 3 # 3 este o expresie - este evaluata si se afiseaza rezultatul
@@ -45,11 +45,11 @@ Interpretorul seamăna foarte mult cu o linie de comanda (cmd.exe, bash). Prompt
 
 ## Fișiere sursă
 
-Pentru experimente simple, putem folosi interpretorul interactiv, dar dacă scriem programe complexe, e mai comod să ne salvăm programul într-un fișier, și să îl executăm de acolo. Fisierele sursa Python au extensia ".py". Pentru a executa un fisier Python putem folosi comanda:
+Pentru experimente simple, putem folosi interpretorul interactiv, dar dacă scriem programe complexe, e mai comod să ne salvăm programul într-un fișier, și să îl executăm de acolo. Fișierele sursă Python au extensia ".py". Pentru a executa un fișier Python putem folosi comanda:
 
     $ python hello.py user
 
-Se executa hello.py cu argumentele var1 si var2. Nu sunt necesari pasi suplimentari pentru compilare.
+Se executa hello.py cu argumentul `user`. Nu sunt necesari pași suplimentari pentru compilare.
 
     #!/usr/bin/python
 
@@ -58,35 +58,39 @@ Se executa hello.py cu argumentele var1 si var2. Nu sunt necesari pasi supliment
     import sys
 
     print 'Hello, ', sys.argv[1]
-    # Variabilele le gasim in sys.argv[1], sys.argv[2] ...
+    # Argumentele primite se gasesc in sys.argv[index]
     # sys.argv[0] este numele scriptului si poate fi ignorat in acest caz
+    # sys.argv[1] este următorul argument primit
 
 Exemplu de apel:
 
     $ python hello.py 'Iulia'
-    $ ./hello.py 'Iulia'     # fara a mai fi nevoie de 'python' (Unix)
+    Hello, Iulia
+
+    $ ./hello.py 'Iulia'     # functioneaza doar pentru fisiere executabile (Unix)
+    Hello, Iulia
 
 ## Sintaxa
 
 ### Instrucțiuni si variabile
 
-In Python nu este necesara folosirea de ";" la sfarsitul unei instructiuni. Folosim o linie pentru fiecare instructiune. In cazul in care dorim sa scriem mai multe instructiuni pe aceeasi linie, putem folosi ";" ca in exemplu:
+In Python nu este necesară folosirea de `;` la sfârșitul unei instrucțiuni. Folosim o linie pentru fiecare instrucțiune. În cazul în care dorim să scriem mai multe instrucțiuni pe aceeași linie, putem folosi `;` ca în exemplu:
 
     >>> a = 2; b = 3; c = 4 
 
-O caracteristica a limbajului Python este faptul ca identarea cu spatii poate influenta rezultatul unei secvente de cod. Acest lucru poate parea neobisnuit pentru incepatori, dar este foarte logic. Recomandarea oficiala pentru identare este de 4 spatii [PEP8](http://legacy.python.org/dev/peps/pep-0008/)  
+O caracteristică a limbajului Python este faptul că indentarea cu spații poate influența rezultatul unei secvențe de cod. Acest lucru poate părea neobișnuit pentru începători, dar este foarte logic. Recomandarea oficială pentru indentare este de 4 spații [PEP8](http://legacy.python.org/dev/peps/pep-0008/)  
 
-Cum am spus in sectiunea Lucrul cu interpretorul, Python este un limbaj dinamic si nu lucram direct cu tipuri. Ele exista, 2 este in continuare "int", dar programatorul nu trebuie sa specifice acest lucru.
+Cum am spus în secțiunea _Lucrul cu interpretorul_, Python este un limbaj dinamic și nu lucrăm direct cu tipuri. Ele există, `2` este în continuare `int`, dar programatorul nu trebuie să specifice acest lucru.
 
     a = 3 # declaram variabila a, cu valoarea 3
     b = 4 # declaram variabila b, cu valoarea 4
     suma = a + b # declaram variabila suma, cu valoarea sumei dintre a si b
 
-Din acest motiv este foarte util sa dam nume relevante variabilelor pentru a ne aminti rolul lor. De multe ori putem avea erori daca uitam tipul fiecare variabile. 
+Din acest motiv este foarte util să dam nume relevante variabilelor pentru a ne aminti rolul lor. De multe ori putem avea erori dacă uităm tipul fiecărei variabile. 
 
 ### Condiționale
 
-Conditionalele sunt expresii care intorc o valoare A sau o valoare B in functie de valoarea de adevar a unei expresii. Precum in majoritatea limbajelor de programare, si in Python există structura if/else.
+Condiționalele sunt expresii care întorc o valoare A sau o valoare B în funcție de valoarea de adevăr a unei expresii. Precum în majoritatea limbajelor de programare, și în Python există structura if/else.
 
     if conditie:
         succes()
@@ -94,9 +98,9 @@ Conditionalele sunt expresii care intorc o valoare A sau o valoare B in functie 
         esec()
         numar_esecuri += 1
 
-După cum se observă, este folosit ":" în loc de "{", iar blocurile de cod ce vor fi executate pe ramurile respective sunt indentate. De asemenea, nu este nevoie de paranteze în jurul condiției verificate.
+După cum se observă, este folosit `:` în loc de `{`, iar blocurile de cod ce vor fi executate pe ramurile respective sunt indentate. De asemenea, nu este nevoie de paranteze în jurul condiției verificate.
 
-In acest caz, trebuie sa avem grija la identare:
+În acest caz, trebuie să avem grija la indentare:
 
     a = 1
     if conditie:
@@ -133,15 +137,15 @@ Echivalentul Python este:
     else:
         functie4()
 
-După cum se observa, nu există "else if" în Python, ci "elif". Acest șablon de cod este aproape identic cu o structura "switch". În Python nu exista "switch", folosindu-se blocuri cu "elif".
+După cum se observă, nu există `else if` în Python, ci `elif`. Acest șablon de cod este aproape identic cu o structură `switch`. În Python nu există `switch`, folosindu-se blocuri `if-elif-else`.
 
-In Python o conditie se poate exprima si astfel:
+În Python o condiție se poate exprima și astfel:
 
     x = true_value if condition else false_value
 
 ## Bucle 
 
-Pentru a repeta un bloc de cod avem doua opțiuni: while și for.
+Pentru a repeta un bloc de cod avem două opțiuni: while și for.
 
 ### While 
 
@@ -159,7 +163,7 @@ For este diferit în Python. Sintaxa este:
         instructiune1
         instructiune2
 
-"elem" va lua pe rand ca valoare fiecare element din colecție.
+`elem` va lua pe rând ca valoare fiecare element din colecție.
 
 Astfel, codul C:
 
@@ -173,14 +177,14 @@ este echivalent cu:
     for i in [0, 1, 2, 3]:
         instr
 
-Pentru a obține o lista cu numerele de la A la B (fără B), se poate folosi `range(A, B)`. Dacă A este 0, putem folosi direct `range(B)`.
+Pentru a obține o listă cu numerele de la A la B (fără B), se poate folosi `range(A, B)`. Dacă A este 0, putem folosi direct `range(B)`.
 
 Astfel, codul devine:
 
     for i in range(4):
         instr
 
-Funcția range primește și un parametru opțional ce reprezinta diferența între doua valori consecutive.
+Funcția range primește și un parametru opțional ce reprezintă diferența între doua valori consecutive.
 
 De exemplu, pentru a obține:
 
@@ -210,12 +214,12 @@ Instrucțiunea ''print'' afișează mesaje la standard output. Putem afișa valo
 
 ### Numere
 
-Cele mai comune tipuri numerice în Python sunt ''int'' si ''float''.
+Cele mai comune tipuri numerice în Python sunt `int` și `float`.
 
     2 # int
     2.0 # float - similar cu double in C
 
-Tipul ''int'' nu are valori minime și maxime, poate fi reprezentată orice valoare întreagă.
+Tipul `int` nu are valori minime și maxime, poate fi reprezentată orice valoare întreagă.
 
 ### Tipuri Boolean
 
@@ -234,14 +238,14 @@ Se numesc True și False, și putem executa operații logice cu ele:
 
 ### Șiruri de caractere
 
-Spre deosebire de C, Python oferă suport built-in pentru string-uri. Șirurile date ca intrare pentru o operație sunt 'immutable', deci nu pot fi modificate si orice operațiune returnează string-uri noi. Pot fi scrise cu ghilimele simple sau duble la alegere. 
+Spre deosebire de C, Python oferă suport built-in pentru string-uri. Șirurile date ca intrare pentru o operație sunt _immutable_, deci nu pot fi modificate și orice operațiune returnează string-uri noi. Pot fi scrise cu ghilimele simple sau duble la alegere. 
 
     "hello, world"
 
 Pentru a extinde un string pe mai multe linii putem folosi fie backslash, fie ghilimelele triple.
 
     my_str = 'prima linie \
-    'a doua linie'
+    a doua linie'
 
 sau 
 
@@ -253,18 +257,18 @@ String-urile pot fi accesate aleator:
     >>> 'hello'[2]
     "l"
 
-Nu există tipul "caracter". Se folosesc string-uri cu un element, sau reprezentările numerice directe. Se poate trece de la caracter la număr și invers folosind funcțiile ord și chr.
+Nu există tipul "caracter". Se folosesc string-uri cu un element, sau reprezentările numerice directe. Se poate trece de la caracter la număr și invers folosind funcțiile `ord` și `chr`.
 
     >>> ord('a')
     97
     >>> chr(97)
     'a'
 
-String-urile pot fi concatenate folosind operatorul ''+'':
+String-urile pot fi concatenate folosind operatorul `+`:
 
     "hello, " + "world" == "hello, world"
 
-Totusi, sintaxa urmatoare nu este corecta:
+Totuși, sintaxa următoare nu este corectă:
 
     age = 5
     "I am " + age + "years old" != "I am 5 years old"
@@ -273,14 +277,14 @@ Putem folosi:
 
     "I am " + str(age) + "years old"
 
-Lungimea unui sir o aflam cu functia len()
+Lungimea unui șir o aflăm cu functia `len()`.
 
     >>> len("Iulia")
     5
 
 Alte [functii utile](https://docs.python.org/2/library/stdtypes.html) cu stringuri.
 
-Putem construi string-uri folosind operatorul ''%'', asemănător funcțiilor ''printf'' și ''sprintf'' din biblioteca standard C:
+Putem construi string-uri folosind operatorul `%`, asemănător funcțiilor `printf` și `sprintf` din biblioteca standard C:
 
     >>> "numar: %d" % 13
     'numar: 13'
@@ -305,7 +309,7 @@ Pot fi accesate în funcție de index:
     >>> [1, 2, 3, 4][2]
     3
 
-Se pot adaugă elemente la sfârșit folosind metoda "append":
+Se pot adaugă elemente la sfârșit folosind metoda `append`:
 
     >>> a = [1, 2, 3]
     >>> a
@@ -323,7 +327,7 @@ Este de remarcat faptul că elementele unei liste nu trebuie să fie de același
 
 ### Dicționare 
 
-Dictionarele sunt asocieri "cheie, valoare", asemanator hashmap-ului din STL. Cheile pot fi string-uri, numere, sau alte obiecte nemodificabile (de exemplu nu putem folosi o listă drept cheie). Valorile pot fi orice.
+Dicționarele sunt asocieri _cheie - valoare_, asemănător hashmap-ului din STL. Cheile pot fi string-uri, numere, sau alte obiecte nemodificabile (de exemplu nu putem folosi o listă drept cheie). Valorile pot fi orice.
 
     >>> alex = {"nume": "Alex", "rol": "student", "an": 3}
     >>> alex["nume"]
@@ -341,7 +345,7 @@ Dictionarele sunt asocieri "cheie, valoare", asemanator hashmap-ului din STL. Ch
 
 ## Funcții
 
-Python are funcții, la fel ca majoritatea celorlaltor limbaje de programare. În continuare vom discuta despre particularitățile modului în care sunt create și utilizate funcțiile în Python. 
+Python are funcții, la fel ca majoritatea celorlalte limbaje de programare. În continuare vom discuta despre particularitățile modului în care sunt create și utilizate funcțiile în Python. 
 
 ### Definirea unei funcții
 
