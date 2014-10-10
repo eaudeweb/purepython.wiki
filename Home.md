@@ -1,7 +1,8 @@
 ---
+ # Cursurile vor apărea aici pe rând.
 ---
 
 ## Cursuri
 
-1. [Introducere c](Introducere)
+1. [Introducere](Introducere)
 
