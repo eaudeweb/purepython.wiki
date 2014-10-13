@@ -9,5 +9,5 @@
 
 ## Exerciții
 
-1. [Curs 1: Introducere](Curs 1: Introducere)
+1. [Curs 1 Introducere](Curs 1 Introducere)
 
