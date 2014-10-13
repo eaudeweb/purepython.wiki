@@ -28,7 +28,9 @@ Folosiți o structură de date adecvată.
 8. Scrieți o funcție care printează toate numerele întregi cuprinse în intervalul închis [2000, 3000] care sunt divizibile cu 5 dar nu sunt divizibile cu 7.
 Se dorește printarea lor pe o singură linie, despărțite prin `“,”`.
 
-9. Definiți o funcție care recunoaște un palindrom. Exemplu: `is_palindrome('radar') -> True`.
+9. Definiți o funcție care recunoaște un palindrom. 
+
+Exemplu: `is_palindrome('radar') -> True`.
 
 10. Definiți o funcție care primește ca parametri două liste și returnează True dacă acestea au cel puțin un element în comun, False altfel.
 
