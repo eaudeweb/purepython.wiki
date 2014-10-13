@@ -1,3 +1,3 @@
 ---
 ---
-1. [Curs 1: Introducere](Curs 1: Introducere)
+1. [Exerciții introductive](Exerciții introductive)
