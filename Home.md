@@ -14,4 +14,6 @@
 ## Link-uri utile
 
 1. [Grup de facebook](https://www.facebook.com/groups/779244568780487/)
+1. [Documentație Python](https://docs.python.org/2/)
+1. [Tool pentru vizualizarea execuției unui program](http://www.pythontutor.com/visualize.html)
 
