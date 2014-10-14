@@ -11,3 +11,6 @@
 
 1. [Exerciții introductive](Exerciții introductive)
 
+## Link-uri utile
+[<img src="http://icons.iconarchive.com/icons/danleech/simple/256/facebook-icon.png" height=32>](https://www.facebook.com/groups/779244568780487/)
+
