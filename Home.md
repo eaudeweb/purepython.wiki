@@ -11,6 +11,10 @@
 
 1. [Exerciții introductive](Exerciții introductive)
 
+## Teme
+
+1. [Temă curs 1](https://docs.google.com/document/d/1oB8M5VeY6xsDhjqx_8pLiKPQCcmc9Vf972dHL_ZeFIM/pub)
+
 ## Link-uri utile
 
 1. [Grup de facebook](https://www.facebook.com/groups/779244568780487/)
