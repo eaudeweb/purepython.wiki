@@ -1,3 +1,6 @@
+---
+ # e nevoie de acest cadru
+---
 1. Afișați 100 de mesaje `'Hello world'`.
 
 2. Afișați un mesaj care conține cuvântul `'hello'` de 100 de ori.
