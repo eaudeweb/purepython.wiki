@@ -22,8 +22,8 @@
     * tastatura, 70 lei
     * mouse, 50 lei
     * casti, 100 lei
-
-Știind că prețurile nu conțin TVA, ajutați-o pe Ana să afle prețul fiecărui articol cu TVA și costul total cumpărăturilor.
+    
+    Știind că prețurile nu conțin TVA, ajutați-o pe Ana să afle prețul fiecărui articol cu TVA și costul total cumpărăturilor.
 Folosiți o structură de date adecvată.
 
 7. Definiți o funcție care printează factorialul unui număr primit ca parametru.
@@ -33,7 +33,7 @@ Se dorește printarea lor pe o singură linie, despărțite prin `“,”`.
 
 9. Definiți o funcție care recunoaște un palindrom. 
 
-Exemplu: `is_palindrome('radar') -> True`.
+    Exemplu: `is_palindrome('radar') -> True`.
 
 10. Definiți o funcție care primește ca parametri două liste și returnează True dacă acestea au cel puțin un element în comun, False altfel.
 
@@ -43,14 +43,14 @@ Exemplu: `is_palindrome('radar') -> True`.
 
 13. Definiți o funcție care întoarce suma unui număr variabil de numere, primite ca parametri.
 
-Exemplu: `f(1, 2, 3) -> 6`; `f(1, 0, 6, 3, 1) -> 11`.
+    Exemplu: `f(1, 2, 3) -> 6`; `f(1, 0, 6, 3, 1) -> 11`.
 
 14. Scrieți o funcție care descifrează un mesaj știind că pentru ascunderea lui s-a folosit următorul algoritm: fiecare literă din alfabet este înlocuită cu litera următoare, considerând alfabetul circular. 
 
-Astfel `'a'` devine `'b'`, `'b'` devine `'c'`, ... , `'z'` devine `'a'`. 
+    Astfel `'a'` devine `'b'`, `'b'` devine `'c'`, ... , `'z'` devine `'a'`. 
 
-Textul conține doar litere mici; celelalte caractere nu sunt modificate.
+    Textul conține doar litere mici; celelalte caractere nu sunt modificate.
+ 
+    Folosiți ca input următorul mesaj:
 
-Folosiți ca input următorul mesaj:
-
-    "j mjlf cjh cvuut boe j dboopu mjf\nzpv puifs cspuifst dbo'u efoz"
+        "j mjlf cjh cvuut boe j dboopu mjf\nzpv puifs cspuifst dbo'u efoz"
