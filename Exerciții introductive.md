@@ -12,7 +12,6 @@
 4. Utilizând lista din exercițiul anterior, obțineți lista elementelor care se află pe poziții impare.
 
 5. Rezolvați problema *Fizzbuzz*: Pentru fiecare număr de la 1 la 100, afișați următoarele:
-
     * `'fizz'` - dacă numărul este divizibil cu 3
     * `'buzz'` - dacă numărul este divizibil cu 5
     * `'fizz buzz'` - dacă numărul este divizibil și cu 3, și cu 5
