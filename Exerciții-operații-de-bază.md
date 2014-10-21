@@ -1,3 +1,5 @@
+---
+---
 1. Creați un fișier "input.txt" și scrieți în el, de mână, câteva linii.
 Scrieți apoi o funcție în python care deschide acest fișier, numără câte linii
 conține și scrie rezultatul în "output.txt"
