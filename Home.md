@@ -5,7 +5,7 @@
 ## Cursuri
 
 1. [Introducere](Introducere) - [Prezentare](https://docs.google.com/presentation/d/1Qbl9m65eXbQTcM0BFEJ09IzaSSVOm7T9V1Qx1oHaMCs/pub?start=false&loop=false&delayms=3000)
-2. [Operații de bază](Operații de bază)
+2. [Operații de bază](Operații-de-bază)
 
 
 ## Exerciții
