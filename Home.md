@@ -16,6 +16,7 @@
 ## Teme
 
 1. [Temă curs 1](https://docs.google.com/document/d/1oB8M5VeY6xsDhjqx_8pLiKPQCcmc9Vf972dHL_ZeFIM/pub)
+2. [Temă curs 2](https://gist.github.com/iuliachiriac/bb3074136886f6ec9fdd)
 
 ## Link-uri utile
 
