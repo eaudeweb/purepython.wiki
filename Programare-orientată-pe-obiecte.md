@@ -119,7 +119,34 @@ Clasa derivată va moșteni toate atributele clasei părinte. Dacă o metodă es
 
 ## Încapsulare
 
+Încapsularea este un conctept cheie în programarea orientată pe obiecte. În Python, pentru a ascunde membrii unei clase, se folosește următoarea convenție:
+* \_member - prefixarea cu un underscore, pentru membri _protected_, permite modificarea atributului doar în interiorul clasei sau de către un moștenitor;
+* \_\_member - prefixarea cu două underscore-uri, pentru membri _private_, interzice accesul la atribut din afara clasei.
 
+    class JustCounter:
+        __secretCount = 0
+  
+        def count(self):
+           self.__secretCount += 1
+           print self.__secretCount
+
+    counter = JustCounter()
+    counter.count()
+    counter.count()
+    print counter.__secretCount
+
+La execuția codului de mai sus, rezultatul este următorul:
+
+    1
+    2
+    Traceback (most recent call last):
+      File "test.py", line 11, in <module>
+        print counter.__secretCount
+    AttributeError: JustCounter instance has no attribute '__secretCount'
+
+Python protejează membrii privați prefixându-le numele cu numele clasei din care fac parte. Așadar, încapsularea este o convenție, încurajând programatorii să fie responsabili, și nu restricționând complet accesul. În exemplul de mai sus, se poate accesa membrul privat astfel:
+
+    counter._JustCounter__secretCount
 
 ## New style classes
 
