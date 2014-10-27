@@ -6,12 +6,14 @@
 
 1. [Introducere](Introducere) - [Prezentare](https://docs.google.com/presentation/d/1Qbl9m65eXbQTcM0BFEJ09IzaSSVOm7T9V1Qx1oHaMCs/pub?start=false&loop=false&delayms=3000)
 2. [Operații de bază](Operații-de-bază) - [Prezentare](https://docs.google.com/presentation/d/157KPQdqLjr1gZQ2CYv8tx5tbh_dp8oqeb0_bs8w1uL4/pub?start=false&loop=false&delayms=3000)
+3. [Programare orientată pe obiecte](Programare-orientată-pe-obiecte)
 
 
 ## Exerciții
 
 1. [Exerciții introductive](Exerciții introductive)
 2. [Exerciții operații de bază](Exerciții-operații-de-bază)
+3. [Exerciții POO](Exerciții-POO)
 
 ## Teme
 
@@ -23,4 +25,3 @@
 1. [Grup de facebook](https://www.facebook.com/groups/779244568780487/)
 1. [Documentație Python](https://docs.python.org/2/)
 1. [Tool pentru vizualizarea execuției unui program](http://www.pythontutor.com/visualize.html)
-
