@@ -120,8 +120,10 @@ Clasa derivată va moșteni toate atributele clasei părinte. Dacă o metodă es
 ## Încapsulare
 
 Încapsularea este un conctept cheie în programarea orientată pe obiecte. În Python, pentru a ascunde membrii unei clase, se folosește următoarea convenție:
-* \_member - prefixarea cu un underscore, pentru membri _protected_, permite modificarea atributului doar în interiorul clasei sau de către un moștenitor;
-* \_\_member - prefixarea cu două underscore-uri, pentru membri _private_, interzice accesul la atribut din afara clasei.
+* `\_member` - prefixarea cu un underscore, pentru membri _protected_, permite modificarea atributului doar în interiorul clasei sau de către un moștenitor;
+* `\_\_member` - prefixarea cu două underscore-uri, pentru membri _private_, interzice accesul la atribut din afara clasei.
+
+Exemplu:
 
     class JustCounter:
         __secretCount = 0
@@ -238,3 +240,59 @@ Atunci când o clasă new-style este derivată din altă clasă, aceasta are pos
     ...         super(Parrot, self).__init__(can_fly)                           
     ...         self.known_words = known_words   
  
+## Funcții built-in
+
+Există o serie de funcții built-in care au sens în contextul programării orientate pe obiecte. Am exemplificat deja câteva dintre ele (`property`, `staticmethod`, `super`) care funcționează pentru _new-style classes_. Cele enumerate mai jos sunt valabile atât pentru clasele _new-style_, cât și pentru cele _old-style_.
+
+### Funcții pentru accesarea atributelor
+
+* **getattr(obj, name[, default])** - pentru a aceesa un atribut al unui obiect; returnează `default` dacă obiectul nu are atribut cu numele `name`;
+* **hasattr(obj, name)** - verifică dacă obiectul are un atribut;
+* **setattr(obj, name, value)** - setează un atribut; daca atributul nu există, este creat;
+* **delattr(obj, name)** - șterge un atribut
+
+Exemplu:
+
+    >>> class Pet:                                                              
+    ...     pass                                                                
+    ...                                                                         
+    >>> my_pet = Pet()                                                          
+    >>> if not hasattr(my_pet, 'name'):                                         
+    ...     setattr(my_pet, 'name', 'Sasha')                                    
+    ...                                                                         
+    >>> getattr(my_pet, 'name')                                                 
+    'Sasha'                                                                     
+    >>> delattr(my_pet, 'name')                                                 
+    >>> getattr(my_pet, 'name', 'Unknown')                                      
+    'Unknown' 
+
+### Funcții de verificare
+
+* **isinstance(object, type)** - retunează `True` dacă `object` este o instanță a tipului `type` sau a oricărei subclase a tipului `type`;
+* **issubclass(class, base)** - returnează `True` dacă clasa `class` este subclasă a clasei `base`.
+
+Exemplu:
+
+    >>> class Animal(object):                                                   
+    ...     pass                                                                
+    ...                                                                         
+    >>> class Pet(Animal):                                                      
+    ...     pass                                                                
+    ...                                                                         
+    >>> lion = Animal()                                                         
+    >>> cat = Pet()                                                             
+    >>> isinstance(cat, Pet)                                                    
+    True                                                                        
+    >>> isinstance(cat, Animal)                                                 
+    True                                                                        
+    >>> isinstance(cat, object)                                                 
+    True                                                                        
+    >>> isinstance(lion, Animal)                                                
+    True                                                                        
+    >>> isinstance(lion, Pet)                                                   
+    False                                                                       
+                                                                                
+    >>> issubclass(Pet, Animal)                                                 
+    True                                                                        
+    >>> issubclass(Animal, Pet)                                                 
+    False
