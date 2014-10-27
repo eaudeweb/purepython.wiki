@@ -120,8 +120,8 @@ Clasa derivată va moșteni toate atributele clasei părinte. Dacă o metodă es
 ## Încapsulare
 
 Încapsularea este un conctept cheie în programarea orientată pe obiecte. În Python, pentru a ascunde membrii unei clase, se folosește următoarea convenție:
-* `\_member` - prefixarea cu un underscore, pentru membri _protected_, permite modificarea atributului doar în interiorul clasei sau de către un moștenitor;
-* `\_\_member` - prefixarea cu două underscore-uri, pentru membri _private_, interzice accesul la atribut din afara clasei.
+* `_member` - prefixarea cu un underscore, pentru membri _protected_, permite modificarea atributului doar în interiorul clasei sau de către un moștenitor;
+* `__member` - prefixarea cu două underscore-uri, pentru membri _private_, interzice accesul la atribut din afara clasei.
 
 Exemplu:
 
