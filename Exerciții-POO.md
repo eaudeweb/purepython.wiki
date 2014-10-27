@@ -6,3 +6,5 @@ _"Fonduri insuficiente!"_.
 al persoanei salariul pe care aceasta îl are.
 
 3. Creați clasa **SpecialBankAccount** derivată din **BankAccount** care permite ajungerea la un sold negativ (descoperire de cont). Aceasta va avea un atribut `overdraft` care specifică suma maximă care se poate retrage în plus față de debitul contului. Metoda de extragere va afișa un mesaj de genul _"Creditul maxim a fost atins."_ dacă se încearcă extragerea unei sume mai mari. Pentru a testa funcția implementată, creați o nouă metodă `make_shopping()` pe clasa **Person** prin intermediul căreia o persoane poate face cumpărături de o anumită sumă de bani.
+
+4. Creați o clasa **Zar** care întoarce un număr random între 1 și 6 la apelarea metodei `roll`. Creați o altă clasă **ZarNecinstit** care întoarce întotdeauna ceva între 1 și 6 care nu e random, ci fix, la apelarea metodei `roll`. Creați o listă de 5 zaruri atât corecte și incorecte și iterați pe ele apelând metoda `roll` (duck typing). 
