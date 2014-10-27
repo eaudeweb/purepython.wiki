@@ -148,9 +148,93 @@ Python protejează membrii privați prefixându-le numele cu numele clasei din c
 
     counter._JustCounter__secretCount
 
+## Metode speciale
+
+### \_\_init\_\_()
+
+Similar unui constructor în Java sau C++, Python pune la dispoziție metoda `__init__`. Aceasta primește ca prim argument o instanță a clasei (`self`), și poate primi și alte argumente, care pot fi folosite pentru setarea unor atribute ale instanței.
+
+    >>> class Foo:                                                              
+    ...     def __init__(self, x):                                              
+    ...         self.x = x                                                      
+    ...                                                                         
+    >>> foo = Foo('This is x')                                                  
+    >>> foo.x                                                                   
+    'This is x' 
+
+### \_\_del\_\_()
+
+Această metodă se apelează de fiecare dată când un obiect este șters din memorie, fiind similară cu un destructor.
+
+### \_\_str\_\_()
+
+Pentru a genera o reprezentare text a unei instanțe a unei clase se va defini metoda `__str__` care primește ca argument instanța clasei și returnează un string.
+
+    >>> class Bar:                                                                      
+    ...     def __init__(self, x):                                                      
+    ...         self.x = x                                                              
+    ...     def __str__(self):                                                          
+    ...         return "X = {}".format(self.x)                                  
+    ...                                                                         
+    >>> bar = Bar(4)                                                            
+    >>> print bar                                                               
+    X = 4                                                                       
+    >>> bar = Bar('Y')                                                          
+    >>> str(bar)                                                                
+    'X = Y'
+
 ## New style classes
 
 Odată cu apariția Python 2.2 a fost introdus un nou mod de a defini și utiliza clasele. O clasă _new style_ este o clasă care este derivată dintr-un _built-in_, cel mai adesea `object`. Cea mai importantă diferență între cele două tipuri de clase ține de tipul instanțelor. O instanță a unei clase clasice va avea tipul `instance`, în timp ce instanțele claselor _new style_ vor avea tipul returnat de `<nume clasă>.__class__`, ceea ce le situează pe același nivel cu clasele `built-in`. Mai mult, clasele _new style_ introduc noțiuni ca _proprietate_ și _metodă statică_.
 
     >>> class NewStyleFoo(object):                                              
     ...     pass
+
+### Proprietăți
+
+Proprietățile sunt atribute pentru care s-au definit metode _setter_ și _getter_.
+
+    >>> class Student(object):                                                      
+    ...     def __init__(self):                                                     
+    ...         self.__grade = 0                                                    
+    ...                                                                             
+    ...     def get_grade(self):                                                    
+    ...         return self.__grade                                                 
+    ...                                                                             
+    ...     def set_grade(self, grade):                                             
+    ...         self.__grade = grade                                                
+    ...                                                                            
+    ...     grade = property(get_grade, set_grade) 
+
+    >>> s = Student()                                                       
+    >>> s.grade                                                             
+    0                                                                       
+    >>> s.grade = 10                                                        
+    >>> s.grade                                                             
+    10  
+
+### Metode statice
+
+În Python, acestea se comportă exact ca în C++ sau Java. Metodele statice nu folosesc parametrul `self` și nu necesită instanțierea clasei în prealabil. Se definesc utilizând metoda built-in `staticmethod()`.
+
+    >>> class Student(object):
+    ...     def static_info():
+    ...         print 'This is a static method.'
+    ...     info = staticmethod(static_info)
+
+    >>> Student.info()
+    This is a static method.
+
+### Moștenire pentru new-style classes
+
+Atunci când o clasă new-style este derivată din altă clasă, aceasta are posibilitatea de a invoca clasa bază folosind metoda built-in `super()`.
+
+    >>> class Bird(object):                                                     
+    ...     def __init__(self, can_fly):                                        
+    ...         self.can_fly = can_fly                                          
+    ...                                                                         
+    >>> class Parrot(Bird):                                                     
+    ...     def __init__(self, can_fly, known_words):                           
+    ...         super(Parrot, self).__init__(can_fly)                           
+    ...         self.known_words = known_words   
+ 
