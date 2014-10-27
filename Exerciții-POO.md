@@ -1,5 +1,5 @@
---
---
+---
+---
 1. Creați o clasă **BankAccount** care primește la inițializare doi parametri: unul este numele băncii, iar celălalt este o sumă de bani. Creați apoi pe acestă clasă două metode, una care depunde bani în cont si alta care extrage. Fiecare dintre ele primește ca parametru o sumă de bani ce va fi depusă/extrasă.
 Metoda care extrage o sumă de bani nu va permite ajungerea la un sold negativ și va afișa un mesaj de genul 
 _"Fonduri insuficiente!"_.
