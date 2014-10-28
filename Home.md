@@ -6,7 +6,7 @@
 
 1. [Introducere](Introducere) - [Prezentare](https://docs.google.com/presentation/d/1Qbl9m65eXbQTcM0BFEJ09IzaSSVOm7T9V1Qx1oHaMCs/pub?start=false&loop=false&delayms=3000)
 2. [Operații de bază](Operații-de-bază) - [Prezentare](https://docs.google.com/presentation/d/157KPQdqLjr1gZQ2CYv8tx5tbh_dp8oqeb0_bs8w1uL4/pub?start=false&loop=false&delayms=3000)
-3. [Programare orientată pe obiecte](Programare-orientată-pe-obiecte)
+3. [Programare orientată pe obiecte](Programare-orientată-pe-obiecte) - [Prezentare](https://docs.google.com/presentation/d/1QSDwmep1wltIF5sijME7nnqflv8iOSz3OfFmFc6IhbQ/pub?start=false&loop=false&delayms=3000)
 
 
 ## Exerciții
