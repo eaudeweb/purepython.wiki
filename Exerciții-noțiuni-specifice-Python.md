@@ -1,3 +1,6 @@
+---
+---
+
 1. Scrieți o funcție care întoarce o listă cu toate cele 36 de combinații posibile ale aruncării a 2 zaruri. 
    
 1. Scrieți o funcție care primește o listă și întoarce lista fără duplicate, fără a folosi funcția built-in `set`.
