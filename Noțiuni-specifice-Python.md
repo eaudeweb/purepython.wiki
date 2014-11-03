@@ -9,6 +9,7 @@ _Python_ este un limbaj ce oferă o serie de artificii pentru o scriere mai ușo
 * Vrem să constrim o funcție care primește o listă cu numere și întoarce o listă cu acestea triplate
 
 __Modul clasic__
+
 ```python
 def triple_list(l):
     result = []
@@ -35,6 +36,7 @@ O definire asemănătoare cu cea din matematică. Scrierea este echivalentă cu 
 * Vrem ca dintr-o listă să păstrăm doar elementele pare
 
 __Varianta clasică__
+
 ```python
 def filter_even(l):
     result = []
@@ -45,15 +47,18 @@ def filter_even(l):
 ```
 
 __Sau cu list comprehensions__
+
 ```python
 def filter_even(l):
     return [x for x in l if x % 2 == 0]
 ```
+
 În limbaj natural. Pune ```x``` în listă, pentru fiecare ```x``` din ```l```, dacă acesta e par.
 
 ----
 
 * Vrem toate perechile de numere i, j mai mari sau egale cu 0 si mai mici decât n
+
 ```python
 >>> n = 3
 >>> [(i, j) for i in range(n) for j in range(n)]
@@ -61,6 +66,7 @@ def filter_even(l):
 ```
 
 * Vrem toate perechile de numere i, j mai mari sau egale cu 0 si mai mici decat n cu i mai mic sau egal cu j
+
 ```python
 >>> n = 3
 >>> [(i, j) for i in range(n) for j in range(n) if i <= j]
@@ -124,6 +130,7 @@ _Observați metoda default de dicționar ```items```_
 ## Set comprehension
 
 După aceleași reguli putem forma set-uri (structuri cu elemente unice) folosind construcția:
+
 ```python
 >>> dupplicates = [1, 1, 2, 2, 3, 3]
 >>> {d for d in dupplicates}
@@ -137,6 +144,7 @@ set([1, 2, 3])
 ## Obiecte callable
 
 În Python o funcție este, de asemenea, și o valoare. De exemplu, putem atribui unei variabile valoarea unei funcții.
+
 ```python
 >>> def plus_one(x):
 ...     return x + 1
