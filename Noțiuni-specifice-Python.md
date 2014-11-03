@@ -1,0 +1,136 @@
+---
+---
+# Noțiuni Specifice Python
+
+_Python_ este un limbaj ce oferă o serie de artificii pentru o scriere mai ușoară a codului. Cursul prezintă o trecere în revistă a principalelor moduri în care putem exprima mai ușor diferite construcții în Python.
+
+## List Comprehensions - Definire de liste
+
+* Vrem să constrim o funcție care primește o listă cu numere și întoarce o listă cu acestea triplate
+
+__Modul clasic__
+```python
+def triple_list(l):
+    result = []
+    for elem in l:
+        result.append(elem * 3)
+    return result
+```
+
+__Putem scrie si mai simplu__
+
+Dacă puteam construi o listă cu elementele 4, 5 și 6 astfel: ```[4, 5, 6]```, mecanismul de list comprehension ne lasă să construim liste într-un mod descrpitiv. Notația se bazează pe cea clasică din
+matematică și pune accent pe descrierea proprietaților pe care le au elementele din noua listă. 
+
+```python
+def triple_list(l):
+    return [x * 3 for x in l]
+```
+
+În limbaj natural. Pune ```x * 3``` în listă, pentru fiecare ```x``` din ```l```.
+O definire asemănătoare cu cea din matematică. Scrierea este echivalentă cu ```{x * 3 | x aparține l}```
+
+----
+
+* Vrem ca dintr-o listă să păstrăm doar elementele pare
+
+__Varianta clasică__
+```python
+def filter_even(l):
+    result = []
+    for elem in l:
+        if elem % 2 == 0:
+             result.append(elem)
+    return result
+```
+
+__Sau cu list comprehensions__
+```python
+def filter_even(l):
+    return [x for x in l if x % 2 == 0]
+```
+În limbaj natural. Pune ```x``` în listă, pentru fiecare ```x``` din ```l```, dacă acesta e par.
+
+----
+
+* Vrem toate perechile de numere i, j mai mari sau egale cu 0 si mai mici decât n
+```python
+>>> n = 3
+>>> [(i, j) for i in range(n) for j in range(n)]
+[(0, 0), (0, 1), (0, 2), (1, 0), (1, 1), (1, 2), (2, 0), (2, 1), (2, 2)]
+```
+
+* Vrem toate perechile de numere i, j mai mari sau egale cu 0 si mai mici decat n cu i mai mic sau egal cu j
+```python
+>>> n = 3
+>>> [(i, j) for i in range(n) for j in range(n) if i <= j]
+[(0, 0), (0, 1), (0, 2), (1, 1), (1, 2), (2, 2)]
+```
+
+sau
+
+```python
+>>> n = 3
+>>> [(j, i) for i in range(n) for j in range(i + 1)]
+[(0, 0), (0, 1), (1, 1), (0, 2), (1, 2), (2, 2)]
+```
+
+## Dict Comprehensions
+
+Într-un mod asemănător putem defini și dicționare.
+
+* Inițializăm cu 0 scorurile pentru o listă de persoane.
+
+```python
+>>> nume = ["Ion", "Maria", "Gigel"]
+>>> score = {n: 0 for n in nume}
+>>> score
+{'Ion': 0, 'Gigel': 0, 'Maria': 0}
+```
+
+Mai puțin pentru Ion
+
+```python
+>>> nume = ["Ion", "Maria", "Gigel"]
+>>> score = {n: 0 for n in nume if n != "Ion"}
+>>> score
+{'Gigel': 0, 'Maria': 0}
+```
+
+* Putem transforma dintr-o listă de tuple într-un dicționar, sau invers.
+
+```python
+>>> score = [('Gigel', 0), ('Maria', 10)]
+>>> {n: s + 1 for n, s in score}
+{'Gigel': 1, 'Maria': 11}
+```
+
+_Observați construcția:_
+```python
+>>> score = [('Gigel', 0), ('Maria', 10)]
+>>> for nume, scor in score:
+...     print nume, scor
+... 
+Gigel 0
+Maria 10
+```
+
+* Vrem să inversăm operația anterioară.
+
+```python
+>>> score = {'Gigel': 1, 'Maria': 11}
+>>> [(s, n - 1) for s, n in score.items()]
+[('Gigel', 0), ('Maria', 10)]
+```
+
+_Observați metoda default de dicționar ```items```_
+```python
+>>> score.items()
+[('Gigel', 1), ('Maria', 11)]
+``` 
+
+## Obiecte callable
+
+## PDB
+
+## Funcții de inspecție în interpretor
