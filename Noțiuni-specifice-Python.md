@@ -226,3 +226,46 @@ Comenzile ce pot fi folosite în _debugger_ sunt:
 * `q(uit)` - oprește execuția programului;
 
 ## Funcții de inspecție în interpretor
+
+Foarte utile în debugging sunt și următoarele funcții built-in:
+
+* `dir`
+* `type`
+* `vars`
+
+#### dir
+
+Funcția `dir(obj)` returnează o listă cu toate atributele (date sau metode) unui obiect.
+
+```python>>> s = 'hello'
+>>> dir(s)
+['__add__', '__class__', '__contains__', '__delattr__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__getitem__', '__getnewargs__', '__getslice__', '__gt__', '__hash__', '__init__', '__le__', '__len__', '__lt__', '__mod__', '__mul__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__rmod__', '__rmul__', '__setattr__', '__sizeof__', '__str__', '__subclasshook__', '_formatter_field_name_split', '_formatter_parser', 'capitalize', 'center', 'count', 'decode', 'encode', 'endswith', 'expandtabs', 'find', 'format', 'index', 'isalnum', 'isalpha', 'isdigit', 'islower', 'isspace', 'istitle', 'isupper', 'join', 'ljust', 'lower', 'lstrip', 'partition', 'replace', 'rfind', 'rindex', 'rjust', 'rpartition', 'rsplit', 'rstrip', 'split', 'splitlines', 'startswith', 'strip', 'swapcase', 'title', 'translate', 'upper', 'zfill']
+```
+
+#### type
+
+Aceasta indică tipul unui obiect.
+
+```python
+>>> class X(object):
+...     pass
+... 
+>>> x = X()
+>>> type(x)
+<class '__main__.X'>
+```
+
+#### vars
+
+`vars` întoarce valoarea atributului `__dict__` pentru orice modul, clasă sau instanță care are acest atribut.
+
+```python
+>>> class X(object):
+...     def __init__(self):
+...         self.greeting = 'Hello'
+...         self.name = 'John'
+... 
+>>> x = X()
+>>> vars(x)
+{'greeting': 'Hello', 'name': 'John'}
+```
