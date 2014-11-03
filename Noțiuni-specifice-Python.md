@@ -134,9 +134,69 @@ set([1, 2, 3])
 set([1, 2, 3])
 ```
 
-
-
 ## Obiecte callable
+
+În Python o funcție este, de asemenea, și o valoare. De exemplu, putem atribui unei variabile valoarea unei funcții.
+```python
+>>> def plus_one(x):
+...     return x + 1
+... 
+>>> # valoarea lui plus_one este
+... 
+>>> plus_one
+<function plus_one at 0x7f7b8c662e60>
+>>> # o atribuim lui f
+... 
+>>> f = plus_one
+>>> f
+<function plus_one at 0x7f7b8c662e60>
+>>> f(12)
+13
+```
+
+De asemena, putem construi clase ale căror instanță se comportă precum o funcție. Aceste obiecte se numesc ```callable``` și se creează implementând metoda __call__. Generalizând exemplul de mai sus:
+
+```python
+>>> class PlusN(object):
+...     def __init__(self, plus_what):
+...             self.plus_what = plus_what
+...     def __call__(self, x):
+...             return x + self.plus_what
+... 
+>>> plus_one = PlusN(1)
+>>> plus_one(12)
+13
+```
+
+## Funcții anonime
+
+În unele cazuri, funcțiile pot fi destul de scurte și ar fi inutil să poluăm spațiul de nume cu o funcție scurtă pe care o folosim doar de câteva ori.
+
+Din acest motiv există funcții __anonime__ sau __lambda__. O astfel de funcție se creează în felul următor:
+
+```python
+>>> plus_one = lambda x: x + 1
+>>> plus_one
+<function <lambda> at 0x7f7b8c662e60>
+>>> plus_one(12)
+13
+>>> # Sau cu mai multe argumente
+... 
+>>> f = lambda x, y: x + y 
+>>> f(1, 2)
+3
+```
+
+Funcțiile lambda sunt folosite, de obicei, în funcții care au ca parametru obiecte ce pot fi apelate.
+
+```python
+>>> def apply_in_dict_vals(d, f):
+...     return {key: f(value) for key, value in d.items()}
+... 
+>>> score = {'Gigel': 1, 'Maria': 11}
+>>> apply_in_dict_vals(score, lambda x: x - 1)
+{'Gigel': 0, 'Maria': 10}
+``` 
 
 ## PDB
 
