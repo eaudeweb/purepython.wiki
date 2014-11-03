@@ -65,11 +65,7 @@ def filter_even(l):
 >>> n = 3
 >>> [(i, j) for i in range(n) for j in range(n) if i <= j]
 [(0, 0), (0, 1), (0, 2), (1, 1), (1, 2), (2, 2)]
-```
-
-sau
-
-```python
+>>> # sau
 >>> n = 3
 >>> [(j, i) for i in range(n) for j in range(i + 1)]
 [(0, 0), (0, 1), (1, 1), (0, 2), (1, 2), (2, 2)]
@@ -86,11 +82,7 @@ sau
 >>> score = {n: 0 for n in nume}
 >>> score
 {'Ion': 0, 'Gigel': 0, 'Maria': 0}
-```
-
-Mai puțin pentru Ion
-
-```python
+>>> # Mai puțin pentru Ion
 >>> nume = ["Ion", "Maria", "Gigel"]
 >>> score = {n: 0 for n in nume if n != "Ion"}
 >>> score
