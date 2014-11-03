@@ -196,6 +196,14 @@ Funcțiile lambda sunt folosite, de obicei, în funcții care au ca parametru ob
 >>> score = {'Gigel': 1, 'Maria': 11}
 >>> apply_in_dict_vals(score, lambda x: x - 1)
 {'Gigel': 0, 'Maria': 10}
+>>> # Sau cu obiect callable
+... 
+>>> apply_in_dict_vals(score, PlusN(-1))
+{'Gigel': 0, 'Maria': 10}
+>>> # Sau cu o functie definita anterior
+... 
+>>> apply_in_dict_vals(score, plus_one)
+{'Gigel': 2, 'Maria': 12}
 ``` 
 
 ## PDB
