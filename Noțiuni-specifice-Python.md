@@ -206,6 +206,23 @@ Funcțiile lambda sunt folosite, de obicei, în funcții care au ca parametru ob
 {'Gigel': 2, 'Maria': 12}
 ``` 
 
-## PDB
+## Debugging (pdb)
+
+Pentru detecția erorilor într-un program apelăm la _debugging_, care în Python se face printr-un modul dedicat: `pdb`. Cea mai comună utilizare a acestui modul este amplasarea unui _breakpoint_ în cod, înainte de linia care generează o eroare:
+
+```python
+import pdb; pdb.set_trace()
+```
+
+Execuția programului se va opri la această linie, permițând inspecția obiectelor curente, prin deschiderea unui interpretor interactiv.
+Comenzile ce pot fi folosite în _debugger_ sunt:
+
+* `h(elp)` - printează lista de comenzi disponibile;
+* `l(ist)` - afișează un bloc de cod (11 linii) în jurul liniei curente;
+* `n(ext)` - trece la următoarea instrucțiune;
+* `c(ontinue)` - contină execuția codului până la sfârșit/următorul breakpoint;
+* `s(tep)` - intră în corpul funcției;
+* `b(reak) linenum` - setează un nou breakpoint la linia `linenum`;
+* `q(uit)` - oprește execuția programului;
 
 ## Funcții de inspecție în interpretor
