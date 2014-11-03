@@ -5,21 +5,22 @@
 ## Cursuri
 
 1. [Introducere](Introducere) - [Prezentare](https://docs.google.com/presentation/d/1Qbl9m65eXbQTcM0BFEJ09IzaSSVOm7T9V1Qx1oHaMCs/pub?start=false&loop=false&delayms=3000)
-2. [Operații de bază](Operații-de-bază) - [Prezentare](https://docs.google.com/presentation/d/157KPQdqLjr1gZQ2CYv8tx5tbh_dp8oqeb0_bs8w1uL4/pub?start=false&loop=false&delayms=3000)
-3. [Programare orientată pe obiecte](Programare-orientată-pe-obiecte) - [Prezentare](https://docs.google.com/presentation/d/1QSDwmep1wltIF5sijME7nnqflv8iOSz3OfFmFc6IhbQ/pub?start=false&loop=false&delayms=3000)
-4. [Noțiuni specifice Python](Noțiuni-specifice-Python) - [Prezentare]()
+1. [Operații de bază](Operații-de-bază) - [Prezentare](https://docs.google.com/presentation/d/157KPQdqLjr1gZQ2CYv8tx5tbh_dp8oqeb0_bs8w1uL4/pub?start=false&loop=false&delayms=3000)
+1. [Programare orientată pe obiecte](Programare-orientată-pe-obiecte) - [Prezentare](https://docs.google.com/presentation/d/1QSDwmep1wltIF5sijME7nnqflv8iOSz3OfFmFc6IhbQ/pub?start=false&loop=false&delayms=3000)
+1. [Noțiuni specifice Python](Noțiuni-specifice-Python) - [Prezentare]()
 
 
 ## Exerciții
 
 1. [Exerciții introductive](Exerciții introductive)
-2. [Exerciții operații de bază](Exerciții-operații-de-bază)
-3. [Exerciții POO](Exerciții-POO)
+1. [Exerciții operații de bază](Exerciții-operații-de-bază)
+1. [Exerciții POO](Exerciții-POO)
+1. [Exerciții noțiuni specifice Python](Exerciții-noțiuni-specifice-Python)
 
 ## Teme
 
 1. [Temă curs 1](https://docs.google.com/document/d/1oB8M5VeY6xsDhjqx_8pLiKPQCcmc9Vf972dHL_ZeFIM/pub)
-2. [Temă curs 2](https://gist.github.com/iuliachiriac/bb3074136886f6ec9fdd)
+1. [Temă curs 2](https://gist.github.com/iuliachiriac/bb3074136886f6ec9fdd)
 
 ## Link-uri utile
 
