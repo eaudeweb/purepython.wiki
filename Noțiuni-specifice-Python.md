@@ -121,6 +121,21 @@ _Observați metoda default de dicționar ```items```_
 [('Gigel', 1), ('Maria', 11)]
 ``` 
 
+## Set comprehension
+
+După aceleași reguli putem forma set-uri (structuri cu elemente unice) folosind construcția:
+```python
+>>> dupplicates = [1, 1, 2, 2, 3, 3]
+>>> {d for d in dupplicates}
+set([1, 2, 3])
+>>> # echivalenta cu
+... 
+>>> set(dupplicates)
+set([1, 2, 3])
+```
+
+
+
 ## Obiecte callable
 
 ## PDB
