@@ -23,6 +23,8 @@
 1. [Temă curs 2](https://gist.github.com/iuliachiriac/bb3074136886f6ec9fdd)
 1. [Temă curs 3](https://gist.github.com/vitaliemaldur/e77349aaea85f1d6e7c5)
 
+[Punctaje](Punctaje)
+
 ## Link-uri utile
 
 1. [Grup de facebook](https://www.facebook.com/groups/779244568780487/)
