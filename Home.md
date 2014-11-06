@@ -7,7 +7,7 @@
 1. [Introducere](Introducere) - [Prezentare](https://docs.google.com/presentation/d/1Qbl9m65eXbQTcM0BFEJ09IzaSSVOm7T9V1Qx1oHaMCs/pub?start=false&loop=false&delayms=3000)
 1. [Operații de bază](Operații-de-bază) - [Prezentare](https://docs.google.com/presentation/d/157KPQdqLjr1gZQ2CYv8tx5tbh_dp8oqeb0_bs8w1uL4/pub?start=false&loop=false&delayms=3000)
 1. [Programare orientată pe obiecte](Programare-orientată-pe-obiecte) - [Prezentare](https://docs.google.com/presentation/d/1QSDwmep1wltIF5sijME7nnqflv8iOSz3OfFmFc6IhbQ/pub?start=false&loop=false&delayms=3000)
-1. [Noțiuni specifice Python](Noțiuni-specifice-Python) - [Prezentare]()
+1. [Noțiuni specifice Python](Noțiuni-specifice-Python) - [Prezentare](https://docs.google.com/presentation/d/13x43FwxEyLai98CTE3XhjtiuWdtSM4TItEyNzKr1b7g/pub?start=false&loop=false&delayms=3000)
 
 
 ## Exerciții
