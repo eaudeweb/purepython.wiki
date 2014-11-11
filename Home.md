@@ -8,6 +8,7 @@
 1. [Operații de bază](Operații-de-bază) - [Prezentare](https://docs.google.com/presentation/d/157KPQdqLjr1gZQ2CYv8tx5tbh_dp8oqeb0_bs8w1uL4/pub?start=false&loop=false&delayms=3000)
 1. [Programare orientată pe obiecte](Programare-orientată-pe-obiecte) - [Prezentare](https://docs.google.com/presentation/d/1QSDwmep1wltIF5sijME7nnqflv8iOSz3OfFmFc6IhbQ/pub?start=false&loop=false&delayms=3000)
 1. [Noțiuni specifice Python](Noțiuni-specifice-Python) - [Prezentare](https://docs.google.com/presentation/d/13x43FwxEyLai98CTE3XhjtiuWdtSM4TItEyNzKr1b7g/pub?start=false&loop=false&delayms=3000)
+1. Introducere în Django - [Prezentare](https://docs.google.com/presentation/d/19hSmUG3IqIQPOGwIMEqXMW5R6hvrMzii3vz59PL0Clo/pub?start=false&loop=false&delayms=3000)
 
 
 ## Exerciții
@@ -32,3 +33,4 @@
 1. [Grup de facebook](https://www.facebook.com/groups/779244568780487/)
 1. [Documentație Python](https://docs.python.org/2/)
 1. [Tool pentru vizualizarea execuției unui program](http://www.pythontutor.com/visualize.html)
+1. [Django docs](https://www.djangoproject.com/)
