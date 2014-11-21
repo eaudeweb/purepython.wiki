@@ -1,3 +1,5 @@
+---
+---
 1. [Clauza ORDER BY](https://docs.djangoproject.com/en/dev/ref/models/querysets/#order-by)
 1. În pagina dedicată unei postări trebuie să știm ID-ul postării. Îl putem trimite în view prin două modalități:
     * ca parametru GET: `127.0.0.1:8000/post?id=1`;
