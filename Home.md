@@ -25,6 +25,7 @@
 1. [Temă curs 2](https://gist.github.com/iuliachiriac/bb3074136886f6ec9fdd)
 1. [Temă curs 3](https://gist.github.com/vitaliemaldur/e77349aaea85f1d6e7c5)
 1. [Temă curs 4](https://gist.github.com/androane/d16025ff40cbb25e06f1)
+1. [Temă curs 6](Temă-curs-6)
 
 
 [Punctaje](Punctaje)
