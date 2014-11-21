@@ -37,3 +37,4 @@
 1. [Tool pentru vizualizarea execuției unui program](http://www.pythontutor.com/visualize.html)
 1. [Django docs](https://www.djangoproject.com/)
 1. [Repo proiect](https://github.com/eaudeweb/purepython-project)
+1. [Chestionar hackaton](https://docs.google.com/forms/d/1M4yBhxIAwLa8Zra1dS70GbwIR5S7yo5HDJLcV8sMtVE/viewform)
