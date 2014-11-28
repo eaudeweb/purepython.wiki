@@ -7,9 +7,9 @@
  * sex (text, `M` sau `F`) - [docs](https://docs.djangoproject.com/en/dev/ref/models/fields/#choices)
  * avatar (imagine) - [docs](https://docs.djangoproject.com/en/dev/ref/models/fields/#django.db.models.ImageField)
 
- **Atenție!** Pentru a folosi `ImageField` este nevoie de instalarea bibliotecii `Pillow`:
+     **Atenție!** Pentru a folosi `ImageField` este nevoie de instalarea bibliotecii `Pillow`:
 
-      pip install Pillow
+         pip install Pillow
 
 1. Permiteți operații _CRUD_ pe model prin interfața de administrare. Completați profilul pentru user-ul vostru.
 
@@ -17,11 +17,11 @@
 
 1. Legați numele userului (din index, pagina de detaliu a unei postări, etc) de profilul acestuia (link către pagina cu profilul userului).
 
- _Exemplu_:
+    _Exemplu_:
 
- > by [iulia]() on Nov. 28, 2014, 11:32 a.m.
+    > by [iulia]() on Nov. 28, 2014, 11:32 a.m.
 
- Accesând [iulia]() vom ajunge pe profilul acestui utilizator.
+    Accesând [iulia]() vom ajunge pe profilul acestui utilizator.
 
 1. Creați un link [My profile]() pe prima pagină către profilul utilizatorului curent.
 
