@@ -10,6 +10,7 @@
 1. [Noțiuni specifice Python](Noțiuni-specifice-Python) - [Prezentare](https://docs.google.com/presentation/d/13x43FwxEyLai98CTE3XhjtiuWdtSM4TItEyNzKr1b7g/pub?start=false&loop=false&delayms=3000)
 1. Introducere în Django - [Prezentare](https://docs.google.com/presentation/d/19hSmUG3IqIQPOGwIMEqXMW5R6hvrMzii3vz59PL0Clo/pub?start=false&loop=false&delayms=3000)
 1. Lucrul cu ORM-ul - [Prezentare](https://docs.google.com/presentation/d/1dzmxe34eK1Rs8CLQZ-ynMWLf9GeAPFBSHgEd9huStcw/pub?start=false&loop=false&delayms=3000)
+1. View-uri și formulare
 
 
 ## Exerciții
@@ -26,7 +27,7 @@
 1. [Temă curs 3](https://gist.github.com/vitaliemaldur/e77349aaea85f1d6e7c5)
 1. [Temă curs 4](https://gist.github.com/androane/d16025ff40cbb25e06f1)
 1. [Temă curs 6](Temă-curs-6) - [Indicii](Indicii-temă-6)
-
+1. [Temă curs 7](Temă-curs-7)
 
 [Punctaje](Punctaje)
 
