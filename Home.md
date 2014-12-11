@@ -10,7 +10,9 @@
 1. [Noțiuni specifice Python](Noțiuni-specifice-Python) - [Prezentare](https://docs.google.com/presentation/d/13x43FwxEyLai98CTE3XhjtiuWdtSM4TItEyNzKr1b7g/pub?start=false&loop=false&delayms=3000)
 1. Introducere în Django - [Prezentare](https://docs.google.com/presentation/d/19hSmUG3IqIQPOGwIMEqXMW5R6hvrMzii3vz59PL0Clo/pub?start=false&loop=false&delayms=3000)
 1. Lucrul cu ORM-ul - [Prezentare](https://docs.google.com/presentation/d/1dzmxe34eK1Rs8CLQZ-ynMWLf9GeAPFBSHgEd9huStcw/pub?start=false&loop=false&delayms=3000)
-1. View-uri și formulare
+1. User login
+1. User profile & likes
+1. Frontend - [Prezentare](https://docs.google.com/presentation/d/1WXkiZJ5NTFAxkl9C4oU6ouTPdyd_fEpQedYXavaMkik/pub?start=false&loop=false&delayms=3000)
 
 
 ## Exerciții
