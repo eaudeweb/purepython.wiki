@@ -6,7 +6,7 @@
 
 Python este un limbaj de programare dinamic, de nivel înalt, ce pune accent pe expresivitatea și înțelegerea ușoară a codului. Sintaxa sa permite implementări echivalente cu alte limbaje în mai puține linii de cod. Datorită acestui fapt, Python este foarte răspândit atât în programarea de aplicații, cât și în zona de scripting.
 
-Limbajul facilitează mai multe paradigme de programare, în special paradigma imperativa (C) și pe cea orientată pe obiecte (Java). Spre deosebire de C, Python nu este um limbaj compilat, ci interpretat. Acest fapt are atât avantaje, cât și dezavantaje. Pe de-o parte, Python este mai lent decât C. Pe de altă parte, aplicațiile Python sunt foarte ușor de depanat, codul putând fi ușor inspectat în timpul rulării. De asemenea, este foarte ușor de experimentat cu mici fragmente de cod folosind interpretorul Python.
+Limbajul facilitează mai multe paradigme de programare, în special paradigma imperativa (C) și pe cea orientată pe obiecte (Java). Spre deosebire de C, Python nu este un limbaj compilat, ci interpretat. Acest fapt are atât avantaje, cât și dezavantaje. Pe de-o parte, Python este mai lent decât C. Pe de altă parte, aplicațiile Python sunt foarte ușor de depanat, codul putând fi ușor inspectat în timpul rulării. De asemenea, este foarte ușor de experimentat cu mici fragmente de cod folosind interpretorul Python.
 
 Sintaxa este gândită în așa fel încât programele Python să fie ușor de citit.
 Acest lucru este obținut prin folosirea de cuvinte în locul semnelor (de exemplu, `and` în loc de `&&`) și prin includerea indentării în limbaj. Astfel, în Python nu se folosesc acolade (ca în C/C++, Java), ci blocurile de cod se delimitează prin indentare. Programele Python sunt, de multe ori, foarte aproape de o "implementare" echivalentă în pseudocod.
@@ -18,7 +18,7 @@ Exemplu:
 
 ## Lucrul cu interpretorul
 
-Limbajul Python este interpretat, nu compilat. Asta înseamnă că programele Python sunt transformate într-un limbaj intermediar. Acest lucru permite codul să fie ușor de portat pe diverse sisteme de operare și arhitecturi hardware.
+Limbajul Python este interpretat, nu compilat. Asta înseamnă că programele Python sunt transformate într-un limbaj intermediar. Acest lucru permite codului să fie ușor de portat pe diverse sisteme de operare și arhitecturi hardware.
 
 Codul este executat linie cu linie. Astfel, dacă - de exemplu - apelăm o funcție care nu există, vom primi un mesaj de eroare abia când se încearcă executarea liniei respective. Erorile de sintaxă sunt raportate însă înainte de rularea programului.
 
@@ -26,7 +26,7 @@ Pentru a exersa sintaxa și elementele de bază ale limbajului, vom folosi direc
 
 Python poate fi instalat conform ghidului de [aici](https://wiki.python.org/moin/BeginnersGuide/Download).
 
-Interpretorul seamăna foarte mult cu o linie de comanda (cmd.exe, bash). Prompt-ul (`>>>`) apare când se așteaptă input din partea utilizatorului. După ce este introdusă o instrucțiune, aceasta este evaluată și dacă există output, este afișat în continuare, începând cu o linie noua. Expresiile sunt evaluate și afișate.
+Interpretorul seamănă foarte mult cu o linie de comanda (cmd.exe, bash). Prompt-ul (`>>>`) apare când se așteaptă input din partea utilizatorului. După ce este introdusă o instrucțiune, aceasta este evaluată și dacă există output, este afișat în continuare, începând cu o linie nouă. Expresiile sunt evaluate și afișate.
 
     >>> # Comentariile incep cu '#'si tot ce se afla la dreapta va fi ignorat
     >>> 3 # 3 este o expresie - este evaluata si se afiseaza rezultatul
