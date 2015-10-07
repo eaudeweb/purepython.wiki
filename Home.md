@@ -4,7 +4,7 @@
 
 ## Cursuri
 
-1. [Introducere](Introducere) - [Prezentare](https://docs.google.com/presentation/d/1Qbl9m65eXbQTcM0BFEJ09IzaSSVOm7T9V1Qx1oHaMCs/pub?start=false&loop=false&delayms=3000)
+1. [Introducere](Introducere) - [Prezentare](https://docs.google.com/presentation/d/1kRfyAzoNmuQYHQwJYpkcMrjpGUzRaUYkbbx-4V_L3DM/pub?start=false&loop=false&delayms=3000)
 
 ## Exerciții
 
