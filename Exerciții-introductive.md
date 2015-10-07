@@ -22,7 +22,7 @@
     * mouse, 50 lei
     * casti, 100 lei
     
-    Știind că prețurile nu conțin TVA, ajutați-o pe Ana să afle prețul fiecărui articol cu TVA și costul total cumpărăturilor.
+    Știind că prețurile nu conțin TVA, ajutați-o pe Ana să afle prețul fiecărui articol cu TVA și costul total al cumpărăturilor.
 Folosiți o structură de date adecvată.
 
 7. Definiți o funcție care printează factorialul unui număr primit ca parametru.
