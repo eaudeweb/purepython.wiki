@@ -8,7 +8,7 @@
 
 ## Exerciții
 
-1. [Exerciții-introductive](Exerciții introductive)
+1. [Exerciții introductive](Exerciții-introductive)
 
 ## Teme
 
