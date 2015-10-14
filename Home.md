@@ -17,3 +17,4 @@
 1. [Documentație Python](https://docs.python.org/2/)
 1. [Tool pentru vizualizarea execuției unui program](http://www.pythontutor.com/visualize.html)
 1. [Django docs](https://www.djangoproject.com/)
+1. [Sublime Cheat Sheet](Sublime-Cheat-Sheet)
