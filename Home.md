@@ -5,10 +5,12 @@
 ## Cursuri
 
 1. [Introducere](Introducere) - [Prezentare](https://docs.google.com/presentation/d/1kRfyAzoNmuQYHQwJYpkcMrjpGUzRaUYkbbx-4V_L3DM/pub?start=false&loop=false&delayms=3000)
+1. [Operații de bază](Operații-de-bază) - [Prezentare](https://docs.google.com/presentation/d/1BMV802OUIc958SkeYzoXqHqYCEUXE57AxfqP9eEwcF0/pub?start=false&loop=false&delayms=3000)
 
 ## Exerciții
 
 1. [Exerciții introductive](Exerciții-introductive)
+1. [Exerciții operații de bază](Exerciții-operații-de-bază)
 
 ## Teme
 
