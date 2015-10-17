@@ -14,6 +14,8 @@
 
 ## Teme
 
+1. [Tema 1](Tema-1)
+
 ## Link-uri utile
 
 1. [Documentație Python](https://docs.python.org/2/)
