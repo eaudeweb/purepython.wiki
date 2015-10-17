@@ -1,3 +1,5 @@
+---
+---
 1. Se consideră funcția `f(n)` care contorizează numărul de apariții ale cifrei `1` în toate numerele până la `n`, inclusiv. De exemplu:  
                            
         f(1) = 1                                                                       
