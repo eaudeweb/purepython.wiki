@@ -6,11 +6,13 @@
 
 1. [Introducere](Introducere) - [Prezentare](https://docs.google.com/presentation/d/1kRfyAzoNmuQYHQwJYpkcMrjpGUzRaUYkbbx-4V_L3DM/pub?start=false&loop=false&delayms=3000)
 1. [Operații de bază](Operații-de-bază) - [Prezentare](https://docs.google.com/presentation/d/1BMV802OUIc958SkeYzoXqHqYCEUXE57AxfqP9eEwcF0/pub?start=false&loop=false&delayms=3000)
+1. [Programare orientată pe obiecte](Programare-orientată-pe-obiecte) - [Prezentare](https://docs.google.com/presentation/d/125yUIu31VZCtcJzTkS7FFrkYBmmiZK9kcHTlUm6YaWo/pub?start=false&loop=false&delayms=3000)
 
 ## Exerciții
 
 1. [Exerciții introductive](Exerciții-introductive)
 1. [Exerciții operații de bază](Exerciții-operații-de-bază)
+1. [Exerciții POO](Exerciții-POO)
 
 ## Teme
 
