@@ -8,6 +8,7 @@
 1. [Operații de bază](Operații-de-bază) - [Prezentare](https://docs.google.com/presentation/d/1BMV802OUIc958SkeYzoXqHqYCEUXE57AxfqP9eEwcF0/pub?start=false&loop=false&delayms=3000)
 1. [Programare orientată pe obiecte](Programare-orientată-pe-obiecte) - [Prezentare](https://docs.google.com/presentation/d/125yUIu31VZCtcJzTkS7FFrkYBmmiZK9kcHTlUm6YaWo/pub?start=false&loop=false&delayms=3000)
 1. [Noțiuni specifice Python](Noțiuni-specifice-Python) - [Prezentare](https://docs.google.com/presentation/d/16mFnfZPV554cRSzVHvLArDeOr50lxqc1sjuHnNDaRgU/pub?start=false&loop=false&delayms=3000)
+1. [WWW și reprezentarea datelor] - [Prezentare]
 
 ## Exerciții
 
@@ -15,6 +16,7 @@
 1. [Exerciții operații de bază](Exerciții-operații-de-bază)
 1. [Exerciții POO](Exerciții-POO)
 1. [Exerciții noțiuni specifice Python](Exerciții-noțiuni-specifice-Python)
+1. [Exerciții reprezentarea datelor](Exerciții-reprezentarea-datelor)
 
 ## Teme
 
