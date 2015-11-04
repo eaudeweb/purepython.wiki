@@ -14,3 +14,8 @@
 1. Scrieți o funcție care preia populația fiecărui județ de pe pagina Wikipedia și returnează un dicționar de forma {nume_județ: populație}.
    
 1. Scrieți o funcție care agregă datele rezultate de la exercițiile 5 și 6, pentru a calcula valoarea totală a contractelor pe cap de locuitor, pe fiecare județ.
+
+Link-uri:
+* [Anunțuri de participare](http://data.gov.ro/dataset/achizitii-publice-2010-2015-anunturi-de-participare/resource/9e0f19f1-b4ce-4f27-b5ec-6f644145e7f3)
+* [Curs Valutar XML](http://www.bnr.ro/nbrfxrates.xml)
+* [Populația pe județe](https://ro.wikipedia.org/wiki/Lista_jude%C8%9Belor_Rom%C3%A2niei_dup%C4%83_popula%C8%9Bie)
