@@ -5,7 +5,7 @@
 
 1. Elaborați o funcție care scrie într-un fișier CSV (cu următoarele coloane: **Județ**, **Valoare Estimată**) valorile preluate la exercițiul 1.
 
-1. Scrieți o funcție care exporta în formatul JSON valorile totale ale contractelor pe fiecare lună (se folosește câmpul **Data publicare**).
+1. Scrieți o funcție care exporta în formatul JSON valorile totale ale contractelor pe fiecare lună (se folosește câmpul **Data publicate**).
 
 1. Scrieți o funcție care să funcționeze ca un convertor valutar dintr-o monedă la alegere în RON. Funcția va primi ca parametrii un număr real (suma de convertit) și un string (moneda).
 
