@@ -9,6 +9,7 @@
 1. [Programare orientată pe obiecte](Programare-orientată-pe-obiecte) - [Prezentare](https://docs.google.com/presentation/d/125yUIu31VZCtcJzTkS7FFrkYBmmiZK9kcHTlUm6YaWo/pub?start=false&loop=false&delayms=3000)
 1. [Noțiuni specifice Python](Noțiuni-specifice-Python) - [Prezentare](https://docs.google.com/presentation/d/16mFnfZPV554cRSzVHvLArDeOr50lxqc1sjuHnNDaRgU/pub?start=false&loop=false&delayms=3000)
 1. World Wide Web și reprezentarea datelor - [Prezentare](https://docs.google.com/presentation/d/19hSmUG3IqIQPOGwIMEqXMW5R6hvrMzii3vz59PL0Clo/pub?start=false&loop=false&delayms=3000)
+1. Introducere Django - [Prezentare](https://docs.google.com/presentation/d/1A29hRmZuMpyW2SohZaK-JidplFIlmndrlTYPqtX8vTA/pub?start=false&loop=false&delayms=3000)
 
 ## Exerciții
 
