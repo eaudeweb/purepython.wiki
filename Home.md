@@ -25,9 +25,13 @@
 1. [Tema 2](https://gist.github.com/iuliachiriac/a55ef644ed2e3c8a628d)
 1. [Tema 3](Tema-3) - [Șablon temă](https://gist.github.com/iuliachiriac/46e3de414291d7cac32f)
 
-## Link-uri utile
+# Proiect
 
 1. [Repository proiect](https://github.com/iuliachiriac/awp-project)
+1. [Poll proiect](https://docs.google.com/forms/d/1ilXWqHL8v0-COj0gVDxIkKAnPts-YjYQN0g3L4leFO0/viewform)
+
+## Link-uri utile
+
 1. [Documentație Git](https://git-scm.com/documentation)
 1. [Documentație Python](https://docs.python.org/2/)
 1. [Tool pentru vizualizarea execuției unui program](http://www.pythontutor.com/visualize.html)
