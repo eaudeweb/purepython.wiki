@@ -27,6 +27,8 @@
 
 ## Link-uri utile
 
+1. [Repository proiect](https://github.com/iuliachiriac/awp-project)
+1. [Documentație Git](https://git-scm.com/documentation)
 1. [Documentație Python](https://docs.python.org/2/)
 1. [Tool pentru vizualizarea execuției unui program](http://www.pythontutor.com/visualize.html)
 1. [Django docs](https://www.djangoproject.com/)
