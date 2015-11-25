@@ -19,6 +19,7 @@
 1. [Exerciții POO](Exerciții-POO)
 1. [Exerciții noțiuni specifice Python](Exerciții-noțiuni-specifice-Python)
 1. [Exerciții reprezentarea datelor](Exerciții-reprezentarea-datelor)
+1. [Exerciții Django ORM & forms](Exerciții-Django-ORM-și-forms)
 
 ## Teme
 
