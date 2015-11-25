@@ -10,6 +10,7 @@
 1. [Noțiuni specifice Python](Noțiuni-specifice-Python) - [Prezentare](https://docs.google.com/presentation/d/16mFnfZPV554cRSzVHvLArDeOr50lxqc1sjuHnNDaRgU/pub?start=false&loop=false&delayms=3000)
 1. World Wide Web și reprezentarea datelor - [Prezentare](https://docs.google.com/presentation/d/19hSmUG3IqIQPOGwIMEqXMW5R6hvrMzii3vz59PL0Clo/pub?start=false&loop=false&delayms=3000)
 1. Introducere Django - [Prezentare](https://docs.google.com/presentation/d/1A29hRmZuMpyW2SohZaK-JidplFIlmndrlTYPqtX8vTA/pub?start=false&loop=false&delayms=3000)
+1. Django ORM & forms
 
 ## Exerciții
 
@@ -29,6 +30,7 @@
 
 1. [Repository proiect](https://github.com/iuliachiriac/awp-project)
 1. [Poll proiect](https://docs.google.com/forms/d/1ilXWqHL8v0-COj0gVDxIkKAnPts-YjYQN0g3L4leFO0/viewform)
+1. [Cerințe și idei pentru proiect](Cerințe-și-idei-proiect)
 
 ## Link-uri utile
 
