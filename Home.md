@@ -29,7 +29,7 @@
 
 # Proiect
 
-1. [Repository proiect](https://github.com/awpcourse/awp-project)
+1. [Repository proiect](https://github.com/iuliachiriac/awp-project)
 1. [Poll proiect](https://docs.google.com/forms/d/1ilXWqHL8v0-COj0gVDxIkKAnPts-YjYQN0g3L4leFO0/viewform)
 1. [Cerințe și idei pentru proiect](Cerințe-și-idei-proiect)
 
