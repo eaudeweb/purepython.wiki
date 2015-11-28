@@ -26,6 +26,7 @@
 1. [Tema 1](Tema-1) - [input.json](https://gist.github.com/iuliachiriac/73e0c398793f692f089d)
 1. [Tema 2](https://gist.github.com/iuliachiriac/a55ef644ed2e3c8a628d)
 1. [Tema 3](Tema-3) - [Șablon temă](https://gist.github.com/iuliachiriac/46e3de414291d7cac32f)
+1. [Tema 4](Tema-4) - De avut în vedere [noțiunile noi](Noțiuni-noi) introduse prin ultimele commit-uri.
 
 # Proiect
 
