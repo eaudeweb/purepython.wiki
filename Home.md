@@ -30,7 +30,7 @@
 1. [Tema 3](Tema-3) - [Șablon temă](https://gist.github.com/iuliachiriac/46e3de414291d7cac32f)
 1. [Tema 4](Tema-4) - De avut în vedere [noțiunile noi](Noțiuni-noi) introduse prin ultimele commit-uri.
 
-# Proiect
+## Proiect
 
 1. [Repository proiect](https://github.com/awpcourse/awp-project)
 1. [Poll proiect](https://docs.google.com/forms/d/1ilXWqHL8v0-COj0gVDxIkKAnPts-YjYQN0g3L4leFO0/viewform)
