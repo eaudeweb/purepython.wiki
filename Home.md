@@ -11,6 +11,7 @@
 1. World Wide Web și reprezentarea datelor - [Prezentare](https://docs.google.com/presentation/d/19hSmUG3IqIQPOGwIMEqXMW5R6hvrMzii3vz59PL0Clo/pub?start=false&loop=false&delayms=3000)
 1. Introducere Django - [Prezentare](https://docs.google.com/presentation/d/1A29hRmZuMpyW2SohZaK-JidplFIlmndrlTYPqtX8vTA/pub?start=false&loop=false&delayms=3000)
 1. Django ORM & forms - [Prezentare](https://docs.google.com/presentation/d/19covXndPFDFmXjkqtFHe1CgHeM2Fxm0xLvKkWBBEXXY/pub?start=false&loop=false&delayms=3000)
+1. Autentificare și administrarea utilizatorilor
 
 ## Exerciții
 
@@ -20,6 +21,7 @@
 1. [Exerciții noțiuni specifice Python](Exerciții-noțiuni-specifice-Python)
 1. [Exerciții reprezentarea datelor](Exerciții-reprezentarea-datelor)
 1. [Exerciții Django ORM & forms](Exerciții-Django-ORM-și-forms)
+1. [Exerciții administrare utilizatori](Exerciții-administrare-utilizatori)
 
 ## Teme
 
