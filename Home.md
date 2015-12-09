@@ -12,6 +12,7 @@
 1. Introducere Django - [Prezentare](https://docs.google.com/presentation/d/1A29hRmZuMpyW2SohZaK-JidplFIlmndrlTYPqtX8vTA/pub?start=false&loop=false&delayms=3000)
 1. Django ORM & forms - [Prezentare](https://docs.google.com/presentation/d/19covXndPFDFmXjkqtFHe1CgHeM2Fxm0xLvKkWBBEXXY/pub?start=false&loop=false&delayms=3000)
 1. Autentificare și administrarea utilizatorilor
+1. Class-based views
 
 ## Exerciții
 
@@ -29,6 +30,7 @@
 1. [Tema 2](https://gist.github.com/iuliachiriac/a55ef644ed2e3c8a628d)
 1. [Tema 3](Tema-3) - [Șablon temă](https://gist.github.com/iuliachiriac/46e3de414291d7cac32f)
 1. [Tema 4](Tema-4) - De avut în vedere [noțiunile noi](Noțiuni-noi) introduse prin ultimele commit-uri.
+1. [Tema 5](Tema-5)
 
 ## Proiect
 
