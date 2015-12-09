@@ -23,6 +23,7 @@
 1. [Exerciții reprezentarea datelor](Exerciții-reprezentarea-datelor)
 1. [Exerciții Django ORM & forms](Exerciții-Django-ORM-și-forms)
 1. [Exerciții administrare utilizatori](Exerciții-administrare-utilizatori)
+1. [Exerciții class-based views](Exerciții-class-based-views)
 
 ## Teme
 
@@ -30,7 +31,7 @@
 1. [Tema 2](https://gist.github.com/iuliachiriac/a55ef644ed2e3c8a628d)
 1. [Tema 3](Tema-3) - [Șablon temă](https://gist.github.com/iuliachiriac/46e3de414291d7cac32f)
 1. [Tema 4](Tema-4) - De avut în vedere [noțiunile noi](Noțiuni-noi) introduse prin ultimele commit-uri.
-1. [Tema 5](Tema-5)
+1. [Tema 5](Tema-5) - Termen limită: 17 decembrie
 
 ## Proiect
 
