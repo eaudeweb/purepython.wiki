@@ -33,6 +33,8 @@
 1. [Tema 4](Tema-4) - De avut în vedere [noțiunile noi](Noțiuni-noi) introduse prin ultimele commit-uri.
 1. [Tema 5](Tema-5) - Termen limită: 17 decembrie
 
+#### [Rezultate teme](https://docs.google.com/spreadsheets/d/1vZ9IKXg6v19dXAtI-xOsS4Jp8p0LUh2IQx7O9fMZ7Gw/edit?usp=sharing)
+
 ## Proiect
 
 1. [Repository proiect](https://github.com/awpcourse/awp-project)
