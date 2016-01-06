@@ -13,6 +13,7 @@
 1. Django ORM & forms - [Prezentare](https://docs.google.com/presentation/d/19covXndPFDFmXjkqtFHe1CgHeM2Fxm0xLvKkWBBEXXY/pub?start=false&loop=false&delayms=3000)
 1. Autentificare și administrarea utilizatorilor
 1. Class-based views
+1. Testare automată - [Prezentare](https://docs.google.com/presentation/d/1mGOjXztfW0-uB4oPoJlELRW2gqT7ELsnuApYOEDFmiE/pub?start=false&loop=false&delayms=3000)
 
 ## Exerciții
 
@@ -24,6 +25,7 @@
 1. [Exerciții Django ORM & forms](Exerciții-Django-ORM-și-forms)
 1. [Exerciții administrare utilizatori](Exerciții-administrare-utilizatori)
 1. [Exerciții class-based views](Exerciții-class-based-views)
+1. [Exerciții testare automată](Exerciții-testare-automată)
 
 ## Teme
 
