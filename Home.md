@@ -43,6 +43,8 @@
 1. [Poll proiect](https://docs.google.com/forms/d/1ilXWqHL8v0-COj0gVDxIkKAnPts-YjYQN0g3L4leFO0/viewform)
 1. [Cerințe și idei pentru proiect](Cerințe-și-idei-proiect)
 
+## [TEST](http://test.purepython.eaudeweb.ro/mod/quiz/view.php?id=2)
+
 ## Link-uri utile
 
 1. [Documentație Git](https://git-scm.com/documentation)
