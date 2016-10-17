@@ -12,6 +12,10 @@
 1. [Exerciții introductive](Exerciții-introductive)
 1. [Exerciții operații de bază](Exerciții-operații-de-bază)
 
+## Teme
+
+1. [Temă curs 2](https://gist.github.com/iuliachiriac/db06d20ba6fac75705c39dcc5d0c6b31) | [emails.txt](https://gist.github.com/iuliachiriac/8f612ddb0967f7e769ffd6db7cdc0669) | [words.txt](https://gist.github.com/iuliachiriac/d36f85619847055e1fb796c6e44214fe) - Termen limită 24/10/2016 23:59 
+
 ## Link-uri utile
 
 1. [Moodle](http://test.purepython.eaudeweb.ro/course/view.php?id=3)
