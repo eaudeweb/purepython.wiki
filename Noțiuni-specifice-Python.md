@@ -18,9 +18,9 @@ def triple_list(l):
     return result
 ```
 
-__Putem scrie si mai simplu__
+__Putem scrie și mai simplu__
 
-Dacă puteam construi o listă cu elementele 4, 5 și 6 astfel: ```[4, 5, 6]```, mecanismul de list comprehension ne lasă să construim liste într-un mod descrpitiv. Notația se bazează pe cea clasică din
+Dacă puteam construi o listă cu elementele 4, 5 și 6 astfel: ```[4, 5, 6]```, mecanismul de list comprehension ne lasă să construim liste într-un mod descriptiv. Notația se bazează pe cea clasică din
 matematică și pune accent pe descrierea proprietaților pe care le au elementele din noua listă. 
 
 ```python
@@ -28,7 +28,7 @@ def triple_list(l):
     return [x * 3 for x in l]
 ```
 
-În limbaj natural. Pune ```x * 3``` în listă, pentru fiecare ```x``` din ```l```.
+În limbaj natural: pune ```x * 3``` în listă, pentru fiecare ```x``` din ```l```.
 O definire asemănătoare cu cea din matematică. Scrierea este echivalentă cu ```{x * 3 | x aparține l}```
 
 ----
@@ -53,11 +53,11 @@ def filter_even(l):
     return [x for x in l if x % 2 == 0]
 ```
 
-În limbaj natural. Pune ```x``` în listă, pentru fiecare ```x``` din ```l```, dacă acesta e par.
+În limbaj natural: pune ```x``` în listă, pentru fiecare ```x``` din ```l```, dacă acesta e par.
 
 ----
 
-* Vrem toate perechile de numere i, j mai mari sau egale cu 0 si mai mici decât n
+* Vrem toate perechile de numere ```i, j``` mai mari sau egale cu ```0``` și mai mici decât ```n```
 
 ```python
 >>> n = 3
@@ -65,7 +65,7 @@ def filter_even(l):
 [(0, 0), (0, 1), (0, 2), (1, 0), (1, 1), (1, 2), (2, 0), (2, 1), (2, 2)]
 ```
 
-* Vrem toate perechile de numere i, j mai mari sau egale cu 0 si mai mici decat n cu i mai mic sau egal cu j
+* Vrem toate perechile de numere ```i, j``` mai mari sau egale cu ```0``` și mai mici decat ```n``` cu proprietatea că ```i <= j```
 
 ```python
 >>> n = 3
@@ -81,7 +81,7 @@ def filter_even(l):
 
 Într-un mod asemănător putem defini și dicționare.
 
-* Inițializăm cu 0 scorurile pentru o listă de persoane.
+* Inițializăm cu ```0``` scorurile pentru o listă de persoane.
 
 ```python
 >>> nume = ["Ion", "Maria", "Gigel"]
@@ -104,6 +104,7 @@ def filter_even(l):
 ```
 
 _Observați construcția:_
+
 ```python
 >>> score = [('Gigel', 0), ('Maria', 10)]
 >>> for nume, scor in score:
@@ -122,6 +123,7 @@ Maria 10
 ```
 
 _Observați metoda default de dicționar ```items```_
+
 ```python
 >>> score.items()
 [('Gigel', 1), ('Maria', 11)]
@@ -129,7 +131,7 @@ _Observați metoda default de dicționar ```items```_
 
 ## Set comprehension
 
-După aceleași reguli putem forma set-uri (structuri cu elemente unice) folosind construcția:
+După aceleași reguli putem forma ```set```-uri (structuri cu elemente unice) folosind construcția:
 
 ```python
 >>> dupplicates = [1, 1, 2, 2, 3, 3]
