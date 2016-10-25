@@ -8,17 +8,17 @@
 1. Plecând de la lista cu perechi `(nume_firma, etaj)`, generați un dicționar, folosind *dict comprehension*, în care cheia este etajul și valoarea este numele firmei.
 
 
-    ~~~ python
-    companies = [
-        ("Pixar", 2),
-        ("Disney", 4),
-        ("Warner Bros.", 9),
-        ("Universal", 5),
-        ("Reception", 0),
-        ("Studio Ghibli", 8),
-        ("DreamWorks", 6),
-    ]
-    ~~~
+    ``` python
+        companies = [
+            ("Pixar", 2),
+            ("Disney", 4),
+            ("Warner Bros.", 9),
+            ("Universal", 5),
+            ("Reception", 0),
+            ("Studio Ghibli", 8),
+            ("DreamWorks", 6),
+        ]
+    ```
 
 1. Plecând de la dicționarul din exercițiul precedent, generați o listă cu numele firmelor, folosind *list comprehension*. Pe poziția N din listă se va regăsi numele firmei de la acel etaj, sau valoarea `None` dacă etajul este liber (clădirea are 10 etaje).
 
