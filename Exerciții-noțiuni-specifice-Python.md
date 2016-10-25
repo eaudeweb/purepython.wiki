@@ -8,7 +8,7 @@
 1. Plecând de la lista cu perechi `(nume_firma, etaj)`, generați un dicționar, folosind *dict comprehension*, în care cheia este etajul și valoarea este numele firmei.
 
 
-    ``` python
+    ```
         companies = [
             ("Pixar", 2),
             ("Disney", 4),
@@ -16,7 +16,7 @@
             ("Universal", 5),
             ("Reception", 0),
             ("Studio Ghibli", 8),
-            ("DreamWorks", 6),
+            ("DreamWorks", 6)
         ]
     ```
 
