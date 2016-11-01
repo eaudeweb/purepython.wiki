@@ -25,7 +25,7 @@ protocol  domeniu   port   cale    interogare  fragment
 
 Protocolul HTTP este un protocol de tip text prin care serverul web și browserul clientului (utilizatorului) comunică între ele, fiind protocolul "implicit" al WWW. Adică, dacă un URL nu conține partea de protocol, aceasta se consideră ca fiind *http*. HTTP presupune că pe calculatorul destinație rulează un program care înțelege protocolul. Fișierul trimis la destinație poate fi un document HTML (abreviație de la HyperText Markup Language), un fișier grafic, de sunet, animație sau video.
 
-### Metodele protocolului HTTP sunt:
+### Metodele protocolului HTTP:
 
 * **GET**: este cea mai folosită metodă, fiind utilizată pentru interogări.
 * **HEAD**: se comportă exact ca metoda GET, dar serverul returnează doar antetul resursei, ceea ce permite clientului să inspecteze antetul resursei, fără a fi nevoit să obțină și corpul resursei.
@@ -73,6 +73,7 @@ pip --help
 **requests** este o bibliotecă Python pentru realizarea de cereri HTTP într-un mod simplu și elegant.
 
 Exemplu utilizare:
+
 ```
 >>> import requests
 >>> resp = requests.get('http://purepython.eaudeweb.ro')
