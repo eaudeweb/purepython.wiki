@@ -9,6 +9,7 @@
 1. [Programare orientată pe obiecte](Programare-orientată-pe-obiecte) - [Prezentare](https://docs.google.com/presentation/d/13yPhZqe71XYbRwUievn-7NMZYbjC9SF2os7ff9hxvoU/pub?start=false&loop=false&delayms=3000)
 1. [Noțiuni specifice Python](Noțiuni-specifice-Python) - [Prezentare](https://docs.google.com/presentation/d/1Pt3vk9eaxp-DizNNdP1-mpykQAEhuwF23mrPv1yNNr8/pub?start=false&loop=false&delayms=3000)
 1. [World Wide Web și reprezentarea datelor](World-Wide-Web-și-reprezentarea-datelor) - [Prezentare](https://docs.google.com/presentation/d/1fBTHlOXL9sE7uIxmq0MJf3Z2Cq4LrD2xx1hcY5hO-TI/pub?start=false&loop=false&delayms=3000) - [Exemplu csv](https://gist.github.com/iuliachiriac/bffc62f731cc9f737f6c30b6fdbe3d5c)
+1. Introducere Django - [Prezentare](https://docs.google.com/presentation/d/1CDO71UqwME9eMUho3KeLFRen_1KNVuBhxfo7GrcSN5Y/pub?start=false&loop=false&delayms=3000)
 
 ## Exerciții
 
@@ -17,6 +18,7 @@
 1. [Exerciții POO](Exerciții-POO)
 1. [Exerciții noțiuni specifice Python](Exerciții-noțiuni-specifice-Python)
 1. [Exerciții reprezentarea datelor](Exerciții-reprezentarea-datelor)
+1. [Exerciții introductive Django](Exerciții-introductive-Django)
 
 ## Teme
 
@@ -29,6 +31,7 @@
 1. [Moodle](http://test.purepython.eaudeweb.ro/course/view.php?id=3)
 1. [Documentație Git](https://git-scm.com/documentation)
 1. [Documentație Python](https://docs.python.org/2/)
+1. [Documentație Django](https://docs.djangoproject.com/en/1.10/)
 1. [Tool pentru vizualizarea execuției unui program](http://www.pythontutor.com/visualize.html)
 1. [Django docs](https://www.djangoproject.com/)
 1. [Sublime Cheat Sheet](Sublime-Cheat-Sheet)
