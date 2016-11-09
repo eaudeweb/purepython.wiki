@@ -22,9 +22,10 @@
 
 ## Teme
 
-1. [Temă curs 2](https://gist.github.com/iuliachiriac/db06d20ba6fac75705c39dcc5d0c6b31) - [emails.txt](https://gist.github.com/iuliachiriac/8f612ddb0967f7e769ffd6db7cdc0669) - [words.txt](https://gist.github.com/iuliachiriac/d36f85619847055e1fb796c6e44214fe) - Termen limită 24/10/2016 23:59 
-1. [Temă curs 3](https://gist.github.com/iuliachiriac/96655cfd1ce0afe9d1177878c1f5950f) - Termen limită 29/10/2016 23:59
-1. [Temă curs 4](https://gist.github.com/iuliachiriac/0a5f9403b9add7a424ce021d4fe85a39) - Termen limită 8/11/2016 23:59
+1. [Tema 1](https://gist.github.com/iuliachiriac/db06d20ba6fac75705c39dcc5d0c6b31) - [emails.txt](https://gist.github.com/iuliachiriac/8f612ddb0967f7e769ffd6db7cdc0669) - [words.txt](https://gist.github.com/iuliachiriac/d36f85619847055e1fb796c6e44214fe) - Termen limită 24/10/2016 23:59 
+1. [Tema 2](https://gist.github.com/iuliachiriac/96655cfd1ce0afe9d1177878c1f5950f) - Termen limită 29/10/2016 23:59
+1. [Tema 3](https://gist.github.com/iuliachiriac/0a5f9403b9add7a424ce021d4fe85a39) - Termen limită 8/11/2016 23:59
+1. [Tema 4](https://gist.github.com/iuliachiriac/6ba57eea3a991a0090499bc606e33e30) - [cities.xml](https://gist.github.com/iuliachiriac/6bda78e39b3b6fcecd99e7e8c22187c7) - [climates.csv](https://gist.github.com/iuliachiriac/a33792d14bbd4fd0d2257ccea1b57f75) - Termen limită 15/11/2016 23:59
 
 ## Link-uri utile
 
