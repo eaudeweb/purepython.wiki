@@ -12,7 +12,7 @@ Django este un Python Web Framework de nivel înalt ce încurajează:
 Django are grijă de o mare parte din bătaia de cap a dezvoltării Web, astfel încât să vă puteți concentra pe scrierea aplicației, fără a fi nevoie să reinventați roata.
 
 ## MVC/MTV
-Model–view–controller este un model de proiectare software folosit pentru punerea în aplicare a interfețelor utilizator. Aceasta împarte o aplicație software în trei părți interconectate, astfel încât să se poată separa clar reprezentarea internă a informațiilor de modurile în care acestea sunt prezentate utilizatorului.
+[Model–view–controller](https://en.wikipedia.org/wiki/Model–view–controller) este un model de proiectare software folosit pentru punerea în aplicare a interfețelor utilizator. Aceasta împarte o aplicație software în trei părți interconectate, astfel încât să se poată separa clar reprezentarea internă a informațiilor de modurile în care acestea sunt prezentate utilizatorului.
 
 ###Model
 Un model este o sursă unică, definitivă a informațiilor cu privire la datele stocate. Acesta conține câmpurile esențiale și comportamentul datelor pe care le stochezi. În general, fiecare model este mapat peste un singur tabel de baze de date.
