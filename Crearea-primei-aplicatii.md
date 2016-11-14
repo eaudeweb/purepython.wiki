@@ -1,3 +1,0 @@
----
----
-#Prima aplicație Django
