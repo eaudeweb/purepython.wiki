@@ -18,8 +18,8 @@ Django are grijă de o mare parte din bătaia de cap a dezvoltării Web, astfel 
 Un model este o sursă unică, definitivă a informațiilor cu privire la datele stocate. Acesta conține câmpurile esențiale și comportamentul datelor pe care le stochezi. În general, fiecare model este mapat peste un singur tabel de baze de date.
 De reținut:
 * Fiecare model este o **clasa Python** ce are ca părinte **django.db.models.Model.**
-* Fiecare atribut/field al clasei reprezintă o coloană.
-* Fiecare instanță a clasei reprezintă un rand.
+* Fiecare atribut/field al clasei reprezintă o coloană din tabelul asociat acesteia.
+* Fiecare instanță a clasei reprezintă un rand din tablelul asociat acesteia.
 * Django oferă un API auto-generat pentru accesul la baza de date.
 
 **Exemplu:**
