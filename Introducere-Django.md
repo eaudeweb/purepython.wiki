@@ -1,3 +1,31 @@
 ---
 ---
 # Introducere Django
+
+## Ce este Django?
+Django este un Python Web Framework de nivel înalt ce încurajează:
+* dezvoltarea rapidă a aplicațiilor
+* design curat și pragmatic (reutilizarea codului)
+* performanța
+* eleganța
+
+Construit de dezvoltatori cu experiență, Django are grijă de o mare parte din bătaia de cap a dezvoltării Web, astfel încât să vă puteți concentra pe scrierea aplicației, fără a fi nevoie să reinventați roata.
+
+## MVC/MTV
+Model–view–controller este un model de proiectare software folosit pentru punerea în aplicare a interfețelor utilizator. Aceasta împarte o aplicație software în trei părți interconectate, astfel încât să se poată separa clar reprezentarea internă a informațiilor de modurile în care acestea sunt prezentate utilizatorului.
+
+### Model
+Un model este o sursă unică, definitivă a informațiilor cu privire la datele stocate. Acesta conține câmpurile esențiale și comportamentul datelor pe care le stochezi. În general, fiecare model este mapat peste un singur tabel de baze de date.
+De reținut:
+* Fiecare model este o **clasa Python** ce are ca părinte **django.db.models.Model.**
+* Fiecare atribut/field al clasei reprezintă o coloană a tabelului asociat din baza de date.
+* Django oferă un API auto-generat pentru accesul la baza de date.
+
+**Exemplu:**
+```python
+from django.db import models
+
+class Person(models.Model):
+    first_name = models.CharField(max_length=30)
+    last_name = models.CharField(max_length=30)
+```
