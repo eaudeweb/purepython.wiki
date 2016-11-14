@@ -124,3 +124,59 @@ class Status(models.Model):
         return '{} by {}'.format(self.text, self.author)
 ```
 
+Pentru ca proiectul nostru să știe că aplicația **socialapp** este instalată, trebuie să adăugăm o referință către aceasta în secțiunea **INSTALLED_APPS**. Deschideți fișierul **awp/settings.py** și modificați-l astfel:
+```python
+INSTALLED_APPS = [
+    'django.contrib.admin',
+    'django.contrib.auth',
+    'django.contrib.contenttypes',
+    'django.contrib.sessions',
+    'django.contrib.messages',
+    'django.contrib.staticfiles',
+    'socialapp',
+]
+```
+
+Pentru a adăuga modelul nou creat în baza de date, rulați următoarele comenzi:
+
+```
+$ python manage.py makemigrations
+$ python manage.py migrate
+```
+
+##Primul template
+Pentru a crea un template, modificați view-ul anterior din **socialapp/views.py** astfel:
+
+```python
+from django.shortcuts import render
+
+from . import models
+
+
+def index(request):
+    status_list = models.Status.objects.all()
+    return render(request, 'socialapp/index.html',
+                  {'status_list': status_list})
+```
+
+Creați un director **templates** în directorul **socialapp**. Django va cauta acolo template-urile.
+În directorul **socialapp** creați fișierul **index.html** (_Calea către template-ul nostru va fi **socialapp/templates/socialapp/index.html**_)
+
+Un exemplu de template pentru view-ul creat mai sus este:
+
+```html
+<html>
+  <head>
+    <title>My social network</title>
+  </head>
+
+  <body>
+    <h1>Welcome to my social app</h1>
+    {% for status in status_list %}
+      <h2>{{ status.text }}</h2>
+      by {{ status.author }}
+      at {{ status.date_added }}
+    {% endfor %}
+  </body>
+</html>
+```
