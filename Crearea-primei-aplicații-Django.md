@@ -11,7 +11,7 @@ $ source venv/bin/activate
 $ pip install -e django
 ```
 
-##Creearea proiectului
+##Crearea proiectului
 Pentru a crea un nou proiect, trebuie să rulăm urmatoarea comandă:
 ```
 $ django-admin startproject awp
@@ -30,15 +30,27 @@ awp
 Noile fișiere apărute sunt:
 * **manage.py**: un utilitar de linie de comandă care vă permite să interacționați cu acest proiect Django în diverse moduri. Mai multe detalii despre acesta puteți vedea [aici](https://docs.djangoproject.com/en/1.10/ref/django-admin/)
 * Directorul **awp** interior este de fapt pachetul Python pentru proiectul nostru. Numele său este numele pachetului Python pe care va trebui să îl utilizăm pentru a importa ceva din interiorul acestuia (de exemplu **awp.urls**).
-* **awp/__init__.py**: un fișier gol care îi spune lui Python ca directorul părinte trebuie considerat un pachet Python.(_Mai multe detalii despre pachetele Python [aici](https://docs.python.org/3/tutorial/modules.html#tut-packages)_)
+* **awp/\_\_init\_\_.py**: un fișier gol care îi spune lui Python ca directorul părinte trebuie considerat un pachet Python.(_Mai multe detalii despre pachetele Python [aici](https://docs.python.org/3/tutorial/modules.html#tut-packages)_)
 * **awp/settings.py**: Setările/Configurările pentru proiectul nostru. [Aici](https://docs.djangoproject.com/en/1.10/topics/settings/) puteți citi tot ce trebuie să știți despre cum funcționează aceste setări.
 * **awp/urls.py**: Declarațiile URL-urilor folosite pentru proiectul nostru.(_Mai multe detalii despre URL-uri [aici](https://docs.djangoproject.com/en/1.10/topics/http/urls/)_)
 * **awp/wsgi.py**: Un _entry-point_ pentru web serverele compatibile WSGI. (_Mai multe delalii [aici](https://docs.djangoproject.com/en/1.10/howto/deployment/wsgi/)_)
 
-Pentru a verifica ca proiectul funcționează, putem rula urmatoarea comandă. Aceasta va porni un server de development.
+Pentru a verifica ca proiectul funcționează, putem rula urmatoarea comandă. Aceasta va porni un server de development care își face refresh automat. Cu alte cuvinte, nu este necesar să reporniți serverul de fiecare dată cand faceți o modificare.
 ```
 $ python manage.py runserver
+Performing system checks...
+
+System check identified no issues (0 silenced).
+
+November 11, 2016 - 15:50:53
+Django version 1.10, using settings 'awp.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CONTROL-C.
 ```
+
+Așa cum puteți vedea și în output-ul comenzii rulate anterior, serverul îl accesați la adresa **http://127.0.0.1:8000/**. Aceasta este adresa implicită, dar poate fi schimbată oricand. _Puteți vedea mai multe detalii [aici](https://docs.djangoproject.com/en/1.10/intro/tutorial01/#the-development-server)._
+
+
 
 ##Crearea aplicației
 Fiecare aplicație pe care o scriem în Django este formată dintr-un pachet Python care respectă anumite convenții. Django folosește un utilitar care generează automat structura de bază a directorului unei aplicații.
