@@ -18,7 +18,8 @@ Model–view–controller este un model de proiectare software folosit pentru pu
 Un model este o sursă unică, definitivă a informațiilor cu privire la datele stocate. Acesta conține câmpurile esențiale și comportamentul datelor pe care le stochezi. În general, fiecare model este mapat peste un singur tabel de baze de date.
 De reținut:
 * Fiecare model este o **clasa Python** ce are ca părinte **django.db.models.Model.**
-* Fiecare atribut/field al clasei reprezintă o coloană a tabelului asociat din baza de date.
+* Fiecare atribut/field al clasei reprezintă o coloană.
+* Fiecare instanță a clasei reprezintă un rand.
 * Django oferă un API auto-generat pentru accesul la baza de date.
 
 **Exemplu:**
@@ -35,3 +36,10 @@ Fiind un framework web, Django are nevoie de un mod convenabil de a genera HTML 
 
 ### Controller / View
 Django folosește conceptul de "view" pentru a încapsula logica responsabilă pentru procesarea solicitării unui utilizator și pentru returnarea răspunsului. În Dango, un _view_ este un "tip" de pagină Web care în general servește o funcție și un template specifice.
+
+## ORM (object relational mapping)
+ORM este o tehnică care vă permite interogarea și manipularea datelor dintr-o bază de date utilizând o paradigmă orientată obiect (OOP).
+###Avantaje:
+* [DRY](http://en.wikipedia.org/wiki/Don%27t_repeat_yourself): definești un model de date, apoi este ușor să îl actualizezi, menții și reutilizezi.
+* Nu trebuie să știu sintaxă SQL
+* Interogarea bazei de date este la fel de ușoară ca apelarea unei metode.
