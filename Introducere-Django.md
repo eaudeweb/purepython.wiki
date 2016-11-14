@@ -29,3 +29,6 @@ class Person(models.Model):
     first_name = models.CharField(max_length=30)
     last_name = models.CharField(max_length=30)
 ```
+
+### View / Template
+Fiind un framework web, Django are nevoie de un mod convenabil de a genera HTML dinamic. Abordarea cea mai comună se bazează pe template-uri. Un template conține părțile statice ale paginii HTML dorite precum și câteva sintaxe speciale care descriu modul în care conținutul dinamic va fi inserat. Pentru un exemplu hands-on de creare de pagini HTML cu template-uri, vezi [acest tutorial](https://docs.djangoproject.com/en/1.10/intro/tutorial03/).
