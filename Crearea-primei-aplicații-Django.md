@@ -34,3 +34,59 @@ Noile fișiere apărute sunt:
 * **awp/settings.py**: Setările/Configurările pentru proiectul nostru. [Aici](https://docs.djangoproject.com/en/1.10/topics/settings/) puteți citi tot ce trebuie să știți despre cum funcționează aceste setări.
 * **awp/urls.py**: Declarațiile URL-urilor folosite pentru proiectul nostru.(_Mai multe detalii despre URL-uri [aici](https://docs.djangoproject.com/en/1.10/topics/http/urls/)_)
 * **awp/wsgi.py**: Un _entry-point_ pentru web serverele compatibile WSGI. (_Mai multe delalii [aici](https://docs.djangoproject.com/en/1.10/howto/deployment/wsgi/)_)
+
+Pentru a verifica ca proiectul funcționează, putem rula urmatoarea comandă. Aceasta va porni un server de development.
+```
+$ python manage.py runserver
+```
+
+##Crearea aplicației
+Fiecare aplicație pe care o scriem în Django este formată dintr-un pachet Python care respectă anumite convenții. Django folosește un utilitar care generează automat structura de bază a directorului unei aplicații.
+
+Pentru a crea aplicația, asigurați-vă că sunteți în același director cu **manage.py** și rulați urmatoarea comandă.
+
+```
+$ python manage.py startapp socialapp
+```
+
+Aceasta va crea directorul **socialapp**. Astfel, structura proiectului va fi următoarea:
+```
+awp
+├── awp
+│   ├── __init__.py
+│   ├── settings.py
+│   ├── urls.py
+│   └── wsgi.py
+├── manage.py
+└── socialapp
+    ├── admin.py
+    ├── apps.py
+    ├── __init__.py
+    ├── migrations
+    │   └── __init__.py
+    ├── models.py
+    ├── tests.py
+    └── views.py
+```
+
+##Primul view:
+
+În fișierul **socialapp/views.py** scrieți următorul cod:
+```python
+from django.http import HttpResponse
+
+def index(request):
+    return HttpResponse("Hello, world. You're at the polls index.")
+```
+
+Pentru ca acest view să fie apelat, trebuie să îl asociem cu un URL.
+În fișierul **socialapp/urls.py** scrieți următorul cod:
+```python
+from django.conf.urls import url
+
+from . import views
+
+urlpatterns = [
+    url(r'^$', views.index, name='index'),
+]
+```
