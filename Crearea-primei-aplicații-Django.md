@@ -192,3 +192,7 @@ Un exemplu de template pentru view-ul creat mai sus este:
   </body>
 </html>
 ```
+
+##Django Administration
+
+Găsiti [aici](https://docs.djangoproject.com/en/1.10/intro/tutorial02/#introducing-the-django-admin) un tutorial detaliat care vă va ajuta să creați useri/superuseri, grupuri și permisiuni. De asemenea, puteți vedea cum să vă adăugați modelele în această interfață pentru a efectua operații CRUD pe ele.
