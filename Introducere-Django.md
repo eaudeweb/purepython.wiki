@@ -5,7 +5,7 @@
 ## Ce este Django?
 Django este un Python Web Framework de nivel înalt ce încurajează:
 * dezvoltarea rapidă a aplicațiilor
-* design curat și pragmatic (reutilizarea codului)
+* designul curat și pragmatic (reutilizarea codului)
 * performanța
 * eleganța
 
