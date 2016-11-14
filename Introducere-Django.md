@@ -43,3 +43,9 @@ ORM este o tehnică care vă permite interogarea și manipularea datelor dintr-o
 * [DRY](http://en.wikipedia.org/wiki/Don%27t_repeat_yourself): definești un model de date, apoi este ușor să îl actualizezi, menții și reutilizezi.
 * Nu trebuie să știu sintaxă SQL
 * Interogarea bazei de date este la fel de ușoară ca apelarea unei metode.
+
+##Interfață de administrare
+Una dintre cele mai puternice părți ale lui Django este interfața de administrare automată. Folosește metadatele de la modelele tale pentru a oferi o interfață rapidă, centrată pe model, unde utilizatorii de încredere pot:
+* Face operații [CRUD](https://en.wikipedia.org/wiki/Create,_read,_update_and_delete) pe date
+* Creea superuseri (adiministratori)
+* Creea alți useri, grupuri și permisiuni
