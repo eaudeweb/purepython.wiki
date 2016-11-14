@@ -72,6 +72,7 @@ awp
 ##Primul view:
 
 În fișierul **socialapp/views.py** scrieți următorul cod:
+
 ```python
 from django.http import HttpResponse
 
@@ -81,6 +82,7 @@ def index(request):
 
 Pentru ca acest view să fie apelat, trebuie să îl asociem cu un URL.
 În fișierul **socialapp/urls.py** scrieți următorul cod:
+
 ```python
 from django.conf.urls import url
 
@@ -88,5 +90,18 @@ from . import views
 
 urlpatterns = [
     url(r'^$', views.index, name='index'),
+]
+```
+
+Următorul pas este să includem url-urile aplicației noastre în cele ale proiectului.
+În fișierul **awp/urls.py** scrieți următorul cod:
+
+```python
+from django.conf.urls import include, url
+from django.contrib import admin
+
+urlpatterns = [
+    url(r'^polls/', include('polls.urls')),
+    url(r'^admin/', admin.site.urls),
 ]
 ```
