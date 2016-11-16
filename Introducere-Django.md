@@ -33,7 +33,7 @@ class Person(models.Model):
 _Mai multe detalii [aici](https://docs.djangoproject.com/en/1.10/topics/db/models/)._
 
 ### View / Template
-Fiind un framework web, Django are nevoie de un mod convenabil de a genera HTML dinamic. Abordarea cea mai comună se bazează pe template-uri. Un template conține părțile statice ale paginii HTML dorite precum și câteva sintaxe speciale care descriu modul în care conținutul dinamic va fi inserat. Pentru un exemplu hands-on de creare de pagini HTML cu template-uri, vezi [acest tutorial](https://docs.djangoproject.com/en/1.10/intro/tutorial03/).
+Fiind un framework web, Django are nevoie de un mod convenabil de a genera HTML dinamic. Abordarea cea mai comună se bazează pe template-uri. Un template conține părțile statice ale paginii HTML dorite precum și câteva elemente de sintaxă speciale care descriu modul în care conținutul dinamic va fi inserat. Pentru un exemplu hands-on de creare de pagini HTML cu template-uri, vezi [acest tutorial](https://docs.djangoproject.com/en/1.10/intro/tutorial03/).
 
 ### Controller / View
 Django folosește conceptul de "view" pentru a încapsula logica responsabilă pentru procesarea solicitării unui utilizator și pentru returnarea răspunsului. În Dango, un _view_ este un "tip" de pagină Web care în general servește o funcție și un template specifice.
@@ -48,7 +48,7 @@ _Mai multe detalii [aici](https://docs.djangoproject.com/en/1.10/#the-view-layer
 * Interogarea bazei de date este la fel de ușoară ca apelarea unei metode.
 
 ##Interfață de administrare
-Una dintre cele mai puternice părți ale lui Django este [interfața de administrare](https://docs.djangoproject.com/en/1.10/ref/contrib/admin/) automată. Folosește metadatele de la modelele tale pentru a oferi o interfață rapidă, centrată pe model, unde utilizatorii de încredere pot:
+Una dintre cele mai puternice părți ale lui Django este [interfața de administrare](https://docs.djangoproject.com/en/1.10/ref/contrib/admin/) automată. Folosește metadatele de la modelele tale pentru a oferi o interfață rapidă, centrată pe model, unde utilizatorii pot:
 * Face operații [CRUD](https://en.wikipedia.org/wiki/Create,_read,_update_and_delete) pe date
 * Creea superuseri (adiministratori)
 * Creea alți useri, grupuri și permisiuni
