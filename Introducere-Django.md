@@ -23,6 +23,7 @@ De reținut:
 * Django oferă un API auto-generat pentru accesul la baza de date.
 
 **Exemplu:**
+
 ```python
 from django.db import models
 
