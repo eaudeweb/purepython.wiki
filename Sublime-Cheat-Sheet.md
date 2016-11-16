@@ -4,7 +4,7 @@
 ## Instalarea pachetelor pentru SublimeText
 
 * https://packagecontrol.io/installation
-* Deschideti consola SublimeText folosind ctrl + ` sau View > Show Console (consola va aparea in bara de jos a Sublime-ului)
+* Deschideti consola SublimeText folosind **ctrl + `** sau View > Show Console (consola va aparea in bara de jos a Sublime-ului)
 * Copiati codul Python corespunzator versiunii de SublimeText folosita din link-ul de mai sus, introduceti-l in consola si apasati Enter
 
 ## Instalarea pachetului Anaconda
