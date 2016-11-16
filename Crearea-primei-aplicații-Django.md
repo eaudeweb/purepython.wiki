@@ -1,6 +1,6 @@
 ---
 ---
-#Prima aplicație Django
+# Prima aplicație Django
 
 Înainte de a crea prima noastră aplicație, trebuie să ne asigurăm că avem tot ce ne trebuie:
 
@@ -12,7 +12,8 @@ $ source venv/bin/activate
 $ pip install -e django
 ```
 
-##Crearea proiectului
+## Crearea proiectului
+
 Pentru a crea un nou proiect, trebuie să rulăm urmatoarea comandă:
 
 ```
@@ -32,6 +33,7 @@ awp
 ```
 
 Noile fișiere apărute sunt:
+
 * **manage.py**: un utilitar de linie de comandă care vă permite să interacționați cu proiectul Django în diverse moduri. Mai multe detalii despre acesta puteți vedea [aici](https://docs.djangoproject.com/en/1.10/ref/django-admin/)
 * Directorul **awp** interior este de fapt pachetul Python pentru proiectul nostru. Numele său este numele pachetului Python pe care va trebui să îl utilizăm pentru a importa ceva din interiorul acestuia (de exemplu **awp.urls**).
 * **awp/\_\_init\_\_.py**: un fișier gol care îi spune lui Python ca directorul părinte trebuie considerat un pachet Python.(_Mai multe detalii despre pachetele Python [aici](https://docs.python.org/3/tutorial/modules.html#tut-packages)_)
@@ -56,7 +58,8 @@ Quit the server with CONTROL-C.
 Așa cum puteți vedea și în output-ul comenzii rulate anterior, serverul îl accesați la adresa **http://127.0.0.1:8000/**. Aceasta este adresa implicită, dar poate fi schimbată oricand. _Puteți vedea mai multe detalii [aici](https://docs.djangoproject.com/en/1.10/intro/tutorial01/#the-development-server)._
 
 
-##Crearea aplicației
+## Crearea aplicației
+
 Fiecare aplicație pe care o scriem în Django este formată dintr-un pachet Python care respectă anumite convenții. Django folosește un utilitar care generează automat structura de bază a directorului unei aplicații.
 
 Pentru a crea aplicația, asigurați-vă că sunteți în același director cu **manage.py** și rulați urmatoarea comandă.
@@ -86,7 +89,7 @@ awp
     └── views.py
 ```
 
-##Primul view:
+## Primul view
 
 În fișierul **socialapp/views.py** scrieți următorul cod:
 
@@ -123,7 +126,8 @@ urlpatterns = [
 ]
 ```
 
-##Primul model
+## Primul model
+
 În fișierul **socialapp/models.py** scrieți următorul cod:
 
 ```python
@@ -162,7 +166,8 @@ $ python manage.py makemigrations
 $ python manage.py migrate
 ```
 
-##Primul template
+## Primul template
+
 Pentru a crea un template, modificați view-ul anterior din **socialapp/views.py** astfel:
 
 ```python
@@ -199,6 +204,6 @@ Un exemplu de template pentru view-ul creat mai sus este:
 </html>
 ```
 
-##Django Administration
+## Django Administration
 
 Găsiti [aici](https://docs.djangoproject.com/en/1.10/intro/tutorial02/#introducing-the-django-admin) un tutorial detaliat care vă va ajuta să creați useri/superuseri, grupuri și permisiuni. De asemenea, puteți vedea cum să vă adăugați modelele în această interfață pentru a efectua operații CRUD pe ele.
