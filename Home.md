@@ -31,6 +31,7 @@
 
 ## Link-uri utile
 
+1. [Repo proiect curs](https://github.com/awp2016/course-project)
 1. [Moodle](http://test.purepython.eaudeweb.ro/course/view.php?id=3)
 1. [Documentație Git](https://git-scm.com/documentation)
 1. [Documentație Python](https://docs.python.org/2/)
