@@ -137,3 +137,7 @@
   ```
   return sum == number
   ```
+
+## Rezolvare
+
+[Acesta](https://gist.github.com/iuliachiriac/b37a742ffa232bc3def3e2f5ec4db64a) este un exemplu de rezolvare folosind noțiunile învățate la primele două cursuri. Desigur, nu este singura rezolvare corectă, dar este un bun exemplu care respectă coding style-ul Python și face diverse operații în mod optim.
