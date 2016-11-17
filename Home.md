@@ -11,6 +11,7 @@
 1. [World Wide Web și reprezentarea datelor](World-Wide-Web-și-reprezentarea-datelor) - [Prezentare](https://docs.google.com/presentation/d/1fBTHlOXL9sE7uIxmq0MJf3Z2Cq4LrD2xx1hcY5hO-TI/pub?start=false&loop=false&delayms=3000) - [Exemplu csv](https://gist.github.com/iuliachiriac/bffc62f731cc9f737f6c30b6fdbe3d5c)
 1. [Introducere Django](Introducere-Django) - [Crearea primei aplicații Django](Crearea-primei-aplicații-Django) - [Prezentare](https://docs.google.com/presentation/d/1CDO71UqwME9eMUho3KeLFRen_1KNVuBhxfo7GrcSN5Y/pub?start=false&loop=false&delayms=3000)
 1. Django ORM & forms - [Prezentare](https://docs.google.com/presentation/d/1h_Zxizz9NmoOcxRAx_Z8aBkxSMstaX8QpJMRicVLhfc/pub?start=false&loop=false&delayms=3000)
+1. Autentificare și administrarea utilizatorilor - [Prezentare](https://docs.google.com/presentation/d/16KJlM9iuRv6z2ouhfzhjMLEKGAtX7RslZitfiUvTS1U/pub?start=false&loop=false&delayms=3000)
 
 ## Exerciții
 
@@ -21,6 +22,7 @@
 1. [Exerciții reprezentarea datelor](Exerciții-reprezentarea-datelor)
 1. [Exerciții introductive Django](Exerciții-introductive-Django)
 1. [Exerciții Django ORM & forms](Exerciții-ORM-forms)
+1. [Exerciții administrare utilizatori](Exerciții-administrare-utilizatori)
 
 ## Teme
 
