@@ -12,6 +12,7 @@
 1. [Introducere Django](Introducere-Django) - [Crearea primei aplicații Django](Crearea-primei-aplicații-Django) - [Prezentare](https://docs.google.com/presentation/d/1CDO71UqwME9eMUho3KeLFRen_1KNVuBhxfo7GrcSN5Y/pub?start=false&loop=false&delayms=3000)
 1. [Django ORM & forms](Django-ORM-&-forms) - [Prezentare](https://docs.google.com/presentation/d/1h_Zxizz9NmoOcxRAx_Z8aBkxSMstaX8QpJMRicVLhfc/pub?start=false&loop=false&delayms=3000)
 1. Autentificare și administrarea utilizatorilor - [Prezentare](https://docs.google.com/presentation/d/16KJlM9iuRv6z2ouhfzhjMLEKGAtX7RslZitfiUvTS1U/pub?start=false&loop=false&delayms=3000)
+1. Class-based views
 
 ## Exerciții
 
@@ -30,6 +31,11 @@
 1. [Tema 2](https://gist.github.com/iuliachiriac/96655cfd1ce0afe9d1177878c1f5950f) - Termen limită 29/10/2016 23:59
 1. [Tema 3](https://gist.github.com/iuliachiriac/0a5f9403b9add7a424ce021d4fe85a39) - Termen limită 8/11/2016 23:59
 1. [Tema 4](https://gist.github.com/iuliachiriac/6ba57eea3a991a0090499bc606e33e30) - [cities.xml](https://gist.github.com/iuliachiriac/6bda78e39b3b6fcecd99e7e8c22187c7) - [climates.csv](https://gist.github.com/iuliachiriac/a33792d14bbd4fd0d2257ccea1b57f75) - Termen limită 15/11/2016 23:59
+
+## Proiect
+
+1. [Document descriere proiect](Descriere-proiect) - Termen limită 12/12/2016 23:59
+1. [Chestionar github username](https://docs.google.com/forms/d/e/1FAIpQLSfIBdpsw1Jegphp542F8GQ_NJ5326q2jQ1-6ezZY4gZevEmCw/viewform) - Termen limită 12/12/2016 23:59
 
 ## Link-uri utile
 
