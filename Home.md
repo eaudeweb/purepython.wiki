@@ -24,6 +24,7 @@
 1. [Exerciții introductive Django](Exerciții-introductive-Django)
 1. [Exerciții Django ORM & forms](Exerciții-ORM-forms)
 1. [Exerciții administrare utilizatori](Exerciții-administrare-utilizatori)
+1. [Exerciții class-based views](Exerciții-class-based-views)
 
 ## Teme
 
