@@ -84,6 +84,7 @@ Există mai multe opțiuni pentru schimbarea parolei:
 Django vine cu un sistem de permisiuni simplu. Acesta oferă o modalitate de a atribui permisiuni utilizatorilor și grupuri de utilizatori.
 
 Site-ul admin Django utilizează permisiunile după cum urmează:
+
 1.  Accesul pentru a vedea formularul "add" și pentru a adaugă un obiect este limitat la utilizatorii cu permisiuni "add" pentru acel tip de obiect.
 1.  Accesul pentru a vizualiza lista *change*, pentru a vizualiza formularul "change" și de a schimba un obiect este limitat la utilizatorii cu permisiunea "change" pentru acel tip de obiect.
 1.  Accesul pentru a șterge un obiect este limitat la utilizatorii cu permisiunea "delete" pentru acel tip de obiect.
@@ -94,9 +95,7 @@ Permisiunile pot fi setate nu doar pentru un tip de obiect, dar și pentru o ins
 
 ##How to log a user in
 
-To log a user in, from a view, use login(). It takes an HttpRequest object and a User object. login() saves the user’s ID in the session, using Django’s session framework.
-
-Pentru a conecta un utilizator, dintr-un *view*, utilizați **login()**. Aceasta folosește un obiect HttpRequest și un obiect **User**. **login() salvează ID-ul utilizatorului în cadrul sesiunii, folosind framework-ul de sesiune din Django.
+Pentru a conecta un utilizator, dintr-un *view*, utilizați **login()**. Aceasta folosește un obiect HttpRequest și un obiect **User**. **login()** salvează ID-ul utilizatorului în cadrul sesiunii, folosind framework-ul de sesiune din Django.
 
 Exemplu:
 ```python
