@@ -13,14 +13,14 @@ Class-Based Views oferă o alternativă pentru implementarea view-urilor. Față
 
 Fie dat următorul view:
 
-`
+``
 from django.http import HttpResponse
 
 def my_view(request):
     if request.method == 'GET':
         # <view logic>
         return HttpResponse('result')
-`
+``
 
 Pentru a transforma view-ul într-un class-based view, request-ul trebuie tratat într-o metodă.
 
@@ -38,9 +38,9 @@ class MyView(View):
 Totuși, Django presupune că va trimite un anumit request la o funcție, nu la o clasă. Pentru a rezolva acestă problemă, class-based views au implementată o metodă **as_view()** ce returnează funcția potrivită request-ului respectiv ( în acest caz metoda _get_ a clasei **MyView**) .
 
 Astfel url-ul va fi declarat în următorul mod:
-'
+``
     url(r'^about/$', MyView.as_view())
-'
+``
 
 ## Mixins
 
