@@ -12,7 +12,7 @@
 1. [Introducere Django](Introducere-Django) - [Crearea primei aplicații Django](Crearea-primei-aplicații-Django) - [Prezentare](https://docs.google.com/presentation/d/1CDO71UqwME9eMUho3KeLFRen_1KNVuBhxfo7GrcSN5Y/pub?start=false&loop=false&delayms=3000)
 1. [Django ORM & forms](Django-ORM-&-forms) - [Prezentare](https://docs.google.com/presentation/d/1h_Zxizz9NmoOcxRAx_Z8aBkxSMstaX8QpJMRicVLhfc/pub?start=false&loop=false&delayms=3000)
 1. [Autentificare și administrarea utilizatorilor](Autentificare-și-administrarea-utilizatorilor) - [Prezentare](https://docs.google.com/presentation/d/16KJlM9iuRv6z2ouhfzhjMLEKGAtX7RslZitfiUvTS1U/pub?start=false&loop=false&delayms=3000)
-1. Class-based views
+1. [Class Based Views](Class-Based-Views)
 
 ## Exerciții
 
