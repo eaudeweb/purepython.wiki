@@ -5,7 +5,7 @@
 ## Introducere 
 Class-Based Views oferă o alternativă pentru implementarea view-urilor. Față de definirea acestora sub formă de funcții, clasele oferă mai multe avantaje, printre care:
  * o organizare mai bună a codului 
- * reutilizare a codului prin utilizarea procedeelor specifice programarii orientate-obiect
+ * reutilizarea codului prin utilizarea procedeelor specifice programării orientate-obiect
 
 Puteți citi mai multe [aici](https://docs.djangoproject.com/en/1.10/topics/class-based-views/).
 ## Utilizarea class-based views
@@ -94,7 +94,7 @@ Astfel url-ul va fi declarat în următorul mod:
 
 Mai multe [aici] (https://docs.djangoproject.com/en/1.10/topics/class-based-views/intro/#handling-forms-with-class-based-views).
 ## Decoratori
-Decoratorii nu sunt limitați numai la funcții.Aceștia pot fi utilizați și in cazul claselor.
+Decoratorii nu sunt limitați numai la funcții.Aceștia pot fi utilizați și în cazul claselor.
 
 Există două metode prin care acestea pot fi decorate:
   
