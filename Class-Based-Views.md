@@ -3,11 +3,13 @@
 # Class-Based Views
 
 ## Introducere 
+
 Class-Based Views oferă o alternativă pentru implementarea view-urilor. Față de definirea acestora sub formă de funcții, clasele oferă mai multe avantaje, printre care:
  * o organizare mai bună a codului 
  * reutilizarea codului prin utilizarea procedeelor specifice programării orientate-obiect
 
-Puteți citi mai multe [aici](https://docs.djangoproject.com/en/1.10/topics/class-based-views/).
+*Puteți citi mai multe [aici](https://docs.djangoproject.com/en/1.10/topics/class-based-views/).*
+
 ## Utilizarea class-based views
 
 Fie dat următorul function-based view:
@@ -21,7 +23,8 @@ Fie dat următorul function-based view:
             return HttpResponse('result')
 
 
-Pentru a-l transforma într-un class-based view, trebuie definită o clasă ce moștenește unul din următoarele view-uri de bază:  
+Pentru a-l transforma într-un class-based view, trebuie definită o clasă ce moștenește unul din următoarele view-uri de bază:
+
  * [View] (https://docs.djangoproject.com/en/1.10/ref/class-based-views/base/#view)
  * [TemplateView] (https://docs.djangoproject.com/en/1.10/ref/class-based-views/base/#templateview)
  * [RedirectView] (https://docs.djangoproject.com/en/1.10/ref/class-based-views/base/#redirectview)
@@ -37,7 +40,7 @@ Acestea oferă o mare parte din funcționalitatea necesară definirii view-urilo
             return HttpResponse('result')
 
 Totuși, Django se așteaptă să trimită un anumit request la o funcție, nu la o clasă.
-Pentru a rezolva acestă problemă, class-based views au implementată o metodă [**as_view**](https://docs.djangoproject.com/en/1.10/ref/class-based-views/base/#django.views.generic.base.View.as_view) ce returnează funcția potrivită request-ului respectiv ( în acest caz metoda _get_ a clasei **MyView**) .
+Pentru a rezolva acestă problemă, class-based views au implementată o metodă [**as_view**](https://docs.djangoproject.com/en/1.10/ref/class-based-views/base/#django.views.generic.base.View.as_view) ce returnează funcția potrivită request-ului respectiv (în acest caz metoda _get_ a clasei **MyView**) .
 
 Astfel url-ul va fi declarat în următorul mod:
 
@@ -92,9 +95,11 @@ Astfel url-ul va fi declarat în următorul mod:
 
 În class-based views formularul poate fi reținut într-un atribut și preluat de acolo. În cazul schimbării formularului, înlocuirea acestuia ar fi mult mai ușoară.
 
-Mai multe [aici] (https://docs.djangoproject.com/en/1.10/topics/class-based-views/intro/#handling-forms-with-class-based-views).
+*Mai multe [aici](https://docs.djangoproject.com/en/1.10/topics/class-based-views/intro/#handling-forms-with-class-based-views).*
+
 ## Decoratori
-Decoratorii nu sunt limitați numai la funcții.Aceștia pot fi utilizați și în cazul claselor.
+
+Decoratorii nu sunt limitați numai la funcții. Aceștia pot fi utilizați și în cazul claselor.
 
 Există două metode prin care acestea pot fi decorate:
   
@@ -105,9 +110,8 @@ Există două metode prin care acestea pot fi decorate:
         ]
   
 * [**Decorarea clasei**] (https://docs.djangoproject.com/en/1.10/topics/class-based-views/intro/#decorating-the-class)
-  Pentru a aplica un decorator pe o metodă, acesta trebuie transformat mai întâi într-un decorator pentru    metode. 
-  Acest lucru se realizează apelând _method_decorator_ având ca parametru decoratorul dorit. 
-  Decoratorul obținut trebuie aplicat pe **metoda [dispatch](https://docs.djangoproject.com/en/1.10/ref/class-based-views/base/#django.views.generic.base.View.dispatch)** a clasei.
+
+  Pentru a aplica un decorator pe o metodă, acesta trebuie transformat mai întâi într-un decorator pentru    metode. Acest lucru se realizează apelând _method_decorator_ având ca parametru decoratorul dorit. Decoratorul obținut trebuie aplicat pe **metoda [dispatch](https://docs.djangoproject.com/en/1.10/ref/class-based-views/base/#django.views.generic.base.View.dispatch)** a clasei.
 
   Acest lucru se poate realiza fie punând decoratorul înainte de metodă sau înaintea clasei:
  
@@ -128,7 +132,7 @@ Există două metode prin care acestea pot fi decorate:
 
 Mixins sunt o formă de moștenire multiplă. Acestea sunt folositoare pentru a obține comportamentul dorit pentru view cu cât mai puțin cod, utilizând din fiecare clasă moștenită atribute sau metode.
 
-[Aici](https://docs.djangoproject.com/en/1.10/ref/class-based-views/mixins/) găsiți o listă cu acestea.
+*[Aici](https://docs.djangoproject.com/en/1.10/ref/class-based-views/mixins/) găsiți o listă cu acestea.*
 
  
 ### Generic views
@@ -138,10 +142,12 @@ Moștenind aceste view-uri se pot efectua operatii uzuale(listarea obiectelor, l
 Principalele view-uri generice oferite de Django sunt:
 
 View-urile de vizualizare:
+
   * [ListView] (https://docs.djangoproject.com/en/1.10/ref/class-based-views/generic-display/#listview)
   * [DetailView] (https://docs.djangoproject.com/en/1.10/ref/class-based-views/generic-display/#detailview)
 
 View-urile de editare:
+
   * [CreateView] (https://docs.djangoproject.com/en/1.10/ref/class-based-views/generic-editing/#createview)
   * [UpdateView] (https://docs.djangoproject.com/en/1.10/ref/class-based-views/generic-editing/#updateview)
   * [DeleteView] (https://docs.djangoproject.com/en/1.10/ref/class-based-views/generic-editing/#deleteview)
@@ -169,7 +175,3 @@ Se adaugă view-ul și în urls
     urlpatterns = [
         url(r'^persons/$', PersonList.as_view()),
     ]
-
-
-
- 
