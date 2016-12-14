@@ -25,9 +25,9 @@ Fie dat următorul function-based view:
 
 Pentru a-l transforma într-un class-based view, trebuie definită o clasă ce moștenește unul din următoarele view-uri de bază:
 
- * [View] (https://docs.djangoproject.com/en/1.10/ref/class-based-views/base/#view)
- * [TemplateView] (https://docs.djangoproject.com/en/1.10/ref/class-based-views/base/#templateview)
- * [RedirectView] (https://docs.djangoproject.com/en/1.10/ref/class-based-views/base/#redirectview)
+ * [View](https://docs.djangoproject.com/en/1.10/ref/class-based-views/base/#view)
+ * [TemplateView](https://docs.djangoproject.com/en/1.10/ref/class-based-views/base/#templateview)
+ * [RedirectView](https://docs.djangoproject.com/en/1.10/ref/class-based-views/base/#redirectview)
 
 Acestea oferă o mare parte din funcționalitatea necesară definirii view-urilor. De asemenea, request-ul trebuie tratat într-o metodă.
 
@@ -103,13 +103,13 @@ Decoratorii nu sunt limitați numai la funcții. Aceștia pot fi utilizați și 
 
 Există două metode prin care acestea pot fi decorate:
   
-* [**Decorare în URLconf**] (https://docs.djangoproject.com/en/1.10/topics/class-based-views/intro/#decorating-in-urlconf)
+* [**Decorare în URLconf**](https://docs.djangoproject.com/en/1.10/topics/class-based-views/intro/#decorating-in-urlconf)
 
         urlpatterns = [
             url(r'^about/$', login_required(TemplateView.as_view(template_name="secret.html"))),
         ]
   
-* [**Decorarea clasei**] (https://docs.djangoproject.com/en/1.10/topics/class-based-views/intro/#decorating-the-class)
+* [**Decorarea clasei**](https://docs.djangoproject.com/en/1.10/topics/class-based-views/intro/#decorating-the-class)
 
   Pentru a aplica un decorator pe o metodă, acesta trebuie transformat mai întâi într-un decorator pentru    metode. Acest lucru se realizează apelând _method_decorator_ având ca parametru decoratorul dorit. Decoratorul obținut trebuie aplicat pe **metoda [dispatch](https://docs.djangoproject.com/en/1.10/ref/class-based-views/base/#django.views.generic.base.View.dispatch)** a clasei.
 
@@ -143,14 +143,14 @@ Principalele view-uri generice oferite de Django sunt:
 
 View-urile de vizualizare:
 
-  * [ListView] (https://docs.djangoproject.com/en/1.10/ref/class-based-views/generic-display/#listview)
-  * [DetailView] (https://docs.djangoproject.com/en/1.10/ref/class-based-views/generic-display/#detailview)
+  * [ListView](https://docs.djangoproject.com/en/1.10/ref/class-based-views/generic-display/#listview)
+  * [DetailView](https://docs.djangoproject.com/en/1.10/ref/class-based-views/generic-display/#detailview)
 
 View-urile de editare:
 
-  * [CreateView] (https://docs.djangoproject.com/en/1.10/ref/class-based-views/generic-editing/#createview)
-  * [UpdateView] (https://docs.djangoproject.com/en/1.10/ref/class-based-views/generic-editing/#updateview)
-  * [DeleteView] (https://docs.djangoproject.com/en/1.10/ref/class-based-views/generic-editing/#deleteview)
+  * [CreateView](https://docs.djangoproject.com/en/1.10/ref/class-based-views/generic-editing/#createview)
+  * [UpdateView](https://docs.djangoproject.com/en/1.10/ref/class-based-views/generic-editing/#updateview)
+  * [DeleteView](https://docs.djangoproject.com/en/1.10/ref/class-based-views/generic-editing/#deleteview)
 
 Să presupunem că avem următorul model:
 
