@@ -5,6 +5,7 @@
 ## Introducere 
 
 Class-Based Views oferă o alternativă pentru implementarea view-urilor. Față de definirea acestora sub formă de funcții, clasele oferă mai multe avantaje, printre care:
+
  * o organizare mai bună a codului 
  * reutilizarea codului prin utilizarea procedeelor specifice programării orientate-obiect
 
@@ -146,7 +147,7 @@ View-urile de vizualizare:
   * [ListView](https://docs.djangoproject.com/en/1.10/ref/class-based-views/generic-display/#listview)
   * [DetailView](https://docs.djangoproject.com/en/1.10/ref/class-based-views/generic-display/#detailview)
 
-View-urile de editare:
+View-urile de modificare:
 
   * [CreateView](https://docs.djangoproject.com/en/1.10/ref/class-based-views/generic-editing/#createview)
   * [UpdateView](https://docs.djangoproject.com/en/1.10/ref/class-based-views/generic-editing/#updateview)
