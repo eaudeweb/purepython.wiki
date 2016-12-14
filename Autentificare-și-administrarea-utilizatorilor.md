@@ -1,6 +1,8 @@
 ---
 ---
-#Prezentare generală
+
+# Autentificare și administrarea utilizatorilor
+## Prezentare generală
 
 Sistemul de autentificare Django se ocupă atât de autentificare cât și de autorizare. Pe scurt, autentificarea verifică dacă un utilizator este cine pretinde a fi și autorizare determină ce un utilizator autentificat este permis să facă. În acest caz, termenul de _autentificare_ este folosit pentru a se referi la ambele sarcini.
 
@@ -11,7 +13,7 @@ Sistemul de autentificare Django se ocupă atât de autentificare cât și de au
 *  Un sistem configurabil de *hashing* pentru parole.
 *  Formulare și view-uri pentru autentificarea utilizatorilor.
 
-##Instalare
+## Instalare
 Suportul de autentificare este livrat ca un modulul *contrib* Django în **django.contrib.auth**. În mod implicit, configurația necesară este deja inclusă în **settings.py** generat de **[django-admin startproject](https://docs.djangoproject.com/en/1.10/ref/django-admin/#django-admin-startproject)**, acestea sunt formate din două elemente enumerate în **INSTALLED_APPS** (în fișierul *settings.py*):
 
 1.  **'django.contrib.auth'** conține nucleul framework-ului de autentificare și *modelele* lui predefinite (în proiectul nostru îl găsiți [aici](https://github.com/awp2016/course-project/blob/master/awp/settings.py#L35)).
@@ -24,7 +26,7 @@ Suportul de autentificare este livrat ca un modulul *contrib* Django în **djang
 
 Odată ce aceste setări au fost configurate, la rularea comenzii **manage.py migrate** se crează în baza de date tabelele necesare pentru modelele asociate și permisiuni pentru orice model definit în *INSTALLED_APPS*.
 
-##Lucrul cu obiectele de tip **User**
+## Lucrul cu obiectele de tip **User**
 
 Obiectele de tip **User** sunt nucleul sistemului de autentificare. Doar o singură clasă **User** există în framework-ul de autentificare a lui Django, adică utilizatorii **['superuser'](https://docs.djangoproject.com/en/1.10/ref/contrib/auth/#django.contrib.auth.models.User.is_superuser)** sau **['staff'](https://docs.djangoproject.com/en/1.10/ref/contrib/auth/#django.contrib.auth.models.User.is_staff)** sunt doar obiecte utilizator cu atribute speciale stabilite, nu diferite clase.
 
@@ -93,7 +95,7 @@ Permisiunile pot fi setate nu doar pentru un tip de obiect, dar și pentru o ins
 
 *Mai multe detalii despre permisiuni [aici](https://docs.djangoproject.com/en/1.10/topics/auth/default/#topic-authorization).*
 
-##How to log a user in
+## How to log a user in
 
 Pentru a conecta un utilizator, dintr-un *view*, utilizați **login()**. Aceasta folosește un obiect HttpRequest și un obiect **User**. **login()** salvează ID-ul utilizatorului în cadrul sesiunii, folosind framework-ul de sesiune din Django.
 
@@ -114,7 +116,7 @@ def my_view(request):
         ...
 ```
 
-##How to log a user out
+## How to log a user out
 
 Pentru a deloga un utilizator folosiți metoda **django.contrib.auth.logout()** în view-ul dorit. Folosește un obiect de tip **HttpRequest** și nu returnează nicio valoare. 
 
@@ -128,7 +130,7 @@ def logout_view(request):
     # Redirect to a success page.
 ```
 
-##Decoratorul login_required
+## Decoratorul login_required
 
 ```python
 from django.contrib.auth.decorators import login_required
