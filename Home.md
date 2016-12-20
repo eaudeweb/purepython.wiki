@@ -38,6 +38,10 @@
 1. [Document descriere proiect](Descriere-proiect) - Termen limită 12/12/2016 23:59
 1. [Chestionar github username](https://docs.google.com/forms/d/e/1FAIpQLSfIBdpsw1Jegphp542F8GQ_NJ5326q2jQ1-6ezZY4gZevEmCw/viewform) - Termen limită 12/12/2016 23:59
 
+## Rezultate
+
+* [Rezultate intermediare](https://docs.google.com/spreadsheets/d/1pk0QoWerfQx8dzw88VnY8QkpxeWxmaP0oEBmcMAg7_M/edit?usp=sharing)
+
 ## Link-uri utile
 
 1. [Repo proiect curs](https://github.com/awp2016/course-project)
