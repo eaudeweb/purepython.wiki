@@ -13,6 +13,7 @@
 1. [Django ORM & forms](Django-ORM-&-forms) - [Prezentare](https://docs.google.com/presentation/d/1h_Zxizz9NmoOcxRAx_Z8aBkxSMstaX8QpJMRicVLhfc/pub?start=false&loop=false&delayms=3000)
 1. [Autentificare și administrarea utilizatorilor](Autentificare-și-administrarea-utilizatorilor) - [Prezentare](https://docs.google.com/presentation/d/16KJlM9iuRv6z2ouhfzhjMLEKGAtX7RslZitfiUvTS1U/pub?start=false&loop=false&delayms=3000)
 1. [Class Based Views](Class-Based-Views)
+1. [Testare în Django](Testare-în-Django)
 
 ## Exerciții
 
