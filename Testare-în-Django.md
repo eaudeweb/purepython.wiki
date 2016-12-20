@@ -30,7 +30,7 @@ class AnimalTestCase(TestCase):
         self.assertEqual(cat.speak(), 'The cat says "meow"')
 ```
 
-Când rulați testele, comportamentul implicit al utilitarului de test este să găsească toate **test case**-urile (care sunt o subclasa a []()) în orice fișier al cărui nume începe cu **test**, pentru a crea apoi o suită de teste din **test case**-urile găsite și a o rula.
+Când rulați testele, comportamentul implicit al utilitarului de test este să găsească toate **test case**-urile (care sunt o subclasa a [unittest.TestCase](https://docs.python.org/3/library/unittest.html#unittest.TestCase)) în orice fișier al cărui nume începe cu **test**, pentru a crea apoi o suită de teste din **test case**-urile găsite și a o rula.
 
 *Mai multe detalii despre* **unittest** *[aici](https://docs.python.org/3/library/unittest.html#module-unittest).*
 
