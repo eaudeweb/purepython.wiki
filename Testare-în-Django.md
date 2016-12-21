@@ -1,6 +1,8 @@
 ---
 ---
+
 # Testare în Django
+
 Testarea automată este extrem de utilă pentru indentificarea și rezolvarea bug-urilor apărute în cadrul dezvoltării Web. Aveți posibilitatea să utilizați o colecție de teste (denumită și **suită de teste**) pentru a rezolva, sau a evita, o serie de probleme:
 
 * Atunci când scrieți un nou cod, puteți utiliza teste pentru a valida funcționalitatea acestuia (se comportă cum era de așteptat).
@@ -13,6 +15,7 @@ Metoda preferată de a scrie teste în Django este folosind modulul **[unittest]
 ## Scrierea testelor
 
 Exemplu:
+
 ```python
 from django.test import TestCase
 from myapp.models import Animal
@@ -66,7 +69,7 @@ $ ./manage.py test animals.tests.AnimalTestCase.test_animals_can_speak
 
 # Test Client
 
-**Test client** este o clasa Python care se comportă ca un browser web fictiv, permițându-vă să vă testați *view-urile* și să interacționați cu aplicația voastră Django.
+**Test client** este o clasă Python care se comportă ca un browser web fictiv, permițându-vă să vă testați *view-urile* și să interacționați cu aplicația voastră Django.
 
 Unele dintre lucrurile pe care le puteți face cu **test client** sunt:
 
@@ -87,15 +90,18 @@ b'<!DOCTYPE html...'
 ```
 
 Ce trebuie să țineți minte atunci cand lucrați cu **test client**:
+
 * **Test client**-ul nu are nevoie de un server Web ca să ruleze
 * Când faceți o cerere către un URL, trebuie să specificați *path*-ul URL-ului, nu tot domeniul.
 
 Varianta corectă: 
+
 ```python
 >>> c.get('/login/')
 ```
 
 Varianta incorectă:
+
 ```python
 >>> c.get('https://www.example.com/login/')
 ```
