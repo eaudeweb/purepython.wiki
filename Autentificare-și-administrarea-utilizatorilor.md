@@ -7,6 +7,7 @@
 Sistemul de autentificare Django se ocupă atât de autentificare cât și de autorizare. Pe scurt, autentificarea verifică dacă un utilizator este cine pretinde a fi și autorizare determină ce un utilizator autentificat este permis să facă. În acest caz, termenul de _autentificare_ este folosit pentru a se referi la ambele sarcini.
 
 **Auth system** (**auth**entication and **auth**orization) este alcătuit din:
+
 *  Utilizatori
 *  Permisiuni: Binary (yes/no) flags care desemnează dacă un utilizator poate efectua un anumit task.
 *  Grupuri: Un mod generic de a aplica "etichete" și permisiuni mai multor utilizatori în același timp.
@@ -100,6 +101,7 @@ Permisiunile pot fi setate nu doar pentru un tip de obiect, dar și pentru o ins
 Pentru a conecta un utilizator, dintr-un *view*, utilizați **login()**. Aceasta folosește un obiect HttpRequest și un obiect **User**. **login()** salvează ID-ul utilizatorului în cadrul sesiunii, folosind framework-ul de sesiune din Django.
 
 Exemplu:
+
 ```python
 from django.contrib.auth import authenticate, login
 
@@ -141,8 +143,8 @@ def my_view(request):
 ```
 
 Decoratorul **login_required()** face următoarele lucruri:
+
 *  Dacă utilizatorul nu este logat, îl redirectează către **[settings.LOGIN_URL](https://docs.djangoproject.com/en/1.10/ref/settings/#std:setting-LOGIN_URL)**, trimițând calea absolută curentă. Exemplu: **/accounts/login/?next=/polls/3/.**
 *  Dacă utilizatorul este logat, execută view-ul în mod normal. Codul view-ului poate să presupună că utilizatorul este logat.
-
 
 *Mai multe detalii despre autentificare și administrarea utilizatorilor în Django [aici](https://docs.djangoproject.com/en/1.10/topics/auth/default/).*
