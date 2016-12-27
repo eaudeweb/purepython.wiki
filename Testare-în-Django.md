@@ -51,7 +51,7 @@ $ ./manage.py test
 $ ./manage.py test animals/
 ```
 
-Aveți posibilitatea să specificați anumite teste pentru a rula prin furnizarea oricâtor argumente (denumite *"test labels"*) comenzii ```./manage.py test```. Fiecare *test label* poate fi o cale spre un pachet, un modul, o subclasa **TestCase**, sau o metodă. De exemplu:
+Aveți posibilitatea să specificați anumite teste pentru a rula prin furnizarea oricâtor argumente (denumite *"test labels"*) comenzii ```./manage.py test```. Fiecare *test label* poate fi o cale spre un pachet, un modul, o subclasa **TestCase** sau o metodă. De exemplu:
 
 ```
 # Run all the tests in the animals.tests module
