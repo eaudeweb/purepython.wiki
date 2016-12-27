@@ -66,9 +66,10 @@ class Comment(models.Model):
 
 In HTML, un formular este o colecție de elemente din interiorul tagului ```<form> ... </ form>```, care permit unui utilizator să facă lucruri cum ar fi introducerea de text, selectarea de opțiuni, manipularea obiectelor și așa mai departe, pentru ca apoi să trimită aceste informații înapoi la server. Unele dintre elementele **form**-ului (introducerea de text sau selectarea de opțiuni) sunt destul de simple și sunt construite în HTML.
 
-Pe langă elementele de tip **<input>**, un formular trebuie să mai specifice doua lucruri:
-* __unde__: URL-ul către care vor fi returnate datele introduse de utilizator
-* __cum__: metoda HTTP prin care trebuie returnate datele
+Pe langă elementele de tip **\<input\>**, un formular trebuie să mai specifice doua lucruri:
+
+* **unde**: URL-ul către care vor fi returnate datele introduse de utilizator
+* **cum**: metoda HTTP prin care trebuie returnate datele
 
 ## GET and POST
 
@@ -80,14 +81,15 @@ Pe langă elementele de tip **<input>**, un formular trebuie să mai specifice d
 
 Cam în același mod în care un model Django descrie structura logică a unui obiect, comportamentul și modul în care părțile sale ne sunt prezentate, un **Form class** descrie un formular și determină modul în care acesta funcționează și este reprezentat.
 
-Similar cu modul în care câmpurile unei clase de tip **Model** sunt mapate peste câmpurile unei baze de date, câmpurile unui **Form class** sunt mapate peste elementele de tip **<input>** ale unui formular HTML.
+Similar cu modul în care câmpurile unei clase de tip **Model** sunt mapate peste câmpurile unei baze de date, câmpurile unui **Form class** sunt mapate peste elementele de tip **\<input\>** ale unui formular HTML.
 Câmpul unui formular (un _Form Field_) este el însuși o clasă; ele gestionează datele din formular și îl validează atunci când acesta este trimis către server.
 
 _Mai multe detalii despre tipurile de Form Fields din Django [aici](https://docs.djangoproject.com/en/1.10/ref/forms/fields/)._ 
 
 ### Construirea unui formular în Django
 
-*forms.py*
+**forms.py**
+
 ```python
 from django import forms
 
@@ -97,15 +99,17 @@ class NameForm(forms.Form):
 
 Această clasă definește un formular cu un singur câmp (_your\_name_).
 
-Lungimea maximă a câmpului este data de **max_length**. Asta înseamnă două lucruri: se pune un **maxlength** = "100" **<input>**-ul HTML (deci browser-ul ar trebui să împiedice utilizatorul să introducă un număr mai mare de caractere, în primul rând). De asemenea, asta înseamnă că, atunci când Django primește formularul înapoi din browser, acesta va valida lungimea datelor.
+Lungimea maximă a câmpului este data de **max_length**. Asta înseamnă două lucruri: se pune un **maxlength** = "100" în tag-ul HTML **\<input\>** (deci browser-ul ar trebui să împiedice utilizatorul să introducă un număr mai mare de caractere, în primul rând). De asemenea, asta înseamnă că, atunci când Django primește formularul înapoi din browser, acesta va valida lungimea datelor.
 
 O instanță a clasei **Form** are metoda **[is_valid()](https://docs.djangoproject.com/en/1.10/ref/forms/api/#django.forms.Form.is_valid)** ce execută o rutină de validare pentru toate câmpurile acesteia. După ce metoda a fost apelată, dacă toate câmpurile conțin date valide, aceasta va:
+
 * returna **True**
 * plasa datele formularului în atributul său, **[cleaned_data](https://docs.djangoproject.com/en/1.10/ref/forms/api/#django.forms.Form.cleaned_data)**
 
 ### View-ul unui formular
 
 Pentru a putea lucra cu un formular, avem nevoie să instanțiem un _view_ pentru URL-ul unde acesta va fi publicat.
+
 ```python
 from django.shortcuts import render
 from django.http import HttpResponseRedirect
@@ -143,6 +147,6 @@ Cel mai simplu template pentru formularul nostru este următorul:
 </form>
 ```
 
-Toate câmpurile formularului și atributele lor vor fi puse în markup HTML folosind **{{ form }}**. **csrf_token** este folosit ca protecție împotriva [Cross Site Request Forgery](https://docs.djangoproject.com/en/1.10/ref/csrf/).
+Toate câmpurile formularului și atributele lor vor fi puse în markup HTML folosind **\{\{ form \}\}**. **csrf_token** este folosit ca protecție împotriva [Cross Site Request Forgery](https://docs.djangoproject.com/en/1.10/ref/csrf/).
 
 _Mai multe detalii despre lucrul cu formulare în template-uri [aici](https://docs.djangoproject.com/en/1.10/topics/forms/#working-with-form-templates)_
