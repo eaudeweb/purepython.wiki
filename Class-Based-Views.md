@@ -41,7 +41,7 @@ Acestea oferă o mare parte din funcționalitatea necesară definirii view-urilo
             return HttpResponse('result')
 
 Totuși, Django se așteaptă să trimită un anumit request la o funcție, nu la o clasă.
-Pentru a rezolva acestă problemă, class-based views au implementată o metodă [**as_view**](https://docs.djangoproject.com/en/1.10/ref/class-based-views/base/#django.views.generic.base.View.as_view) ce returnează funcția potrivită request-ului respectiv (în acest caz metoda _get_ a clasei **MyView**) .
+Pentru a rezolva acestă problemă, class-based views au implementată o metodă [**as_view()**](https://docs.djangoproject.com/en/1.10/ref/class-based-views/base/#django.views.generic.base.View.as_view) ce returnează funcția potrivită request-ului respectiv (în acest caz metoda _get_ a clasei **MyView**) .
 
 Astfel url-ul va fi declarat în următorul mod:
 
