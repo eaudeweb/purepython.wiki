@@ -43,7 +43,8 @@
 
 ## Rezultate
 
-* [Rezultate intermediare](https://docs.google.com/spreadsheets/d/1pk0QoWerfQx8dzw88VnY8QkpxeWxmaP0oEBmcMAg7_M/edit?usp=sharing)
+* [Prezență](https://docs.google.com/spreadsheets/d/1pk0QoWerfQx8dzw88VnY8QkpxeWxmaP0oEBmcMAg7_M/edit?usp=sharing)
+* [Teme](https://docs.google.com/spreadsheets/d/1BIFUaH8j7jmiTAbGI5BaEh9gblYTBLI_SthbmhucXDw/edit?usp=sharing)
 
 ## Link-uri utile
 
