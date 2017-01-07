@@ -40,6 +40,8 @@
 
 1. [Document descriere proiect](Descriere-proiect) - Termen limită 12/12/2016 23:59
 1. [Chestionar github username](https://docs.google.com/forms/d/e/1FAIpQLSfIBdpsw1Jegphp542F8GQ_NJ5326q2jQ1-6ezZY4gZevEmCw/viewform) - Termen limită 12/12/2016 23:59
+1. [Proiect inițial](Proiect-inițial) - Termen limită 11/01/2017 23:59
+1. [Primele view-uri](Primele-view-uri) - Termen limită 18/01/2017 23:59
 
 ## Rezultate
 
