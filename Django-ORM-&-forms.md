@@ -139,7 +139,7 @@ def get_name(request):
 
 Cel mai simplu template pentru formularul nostru este următorul:
 
-```
+```html
 <form action="/your-name/" method="post">
     {{ "{% csrf_token " }}%}
     {{ form }}
