@@ -48,6 +48,7 @@
 * [Prezență](https://docs.google.com/spreadsheets/d/1pk0QoWerfQx8dzw88VnY8QkpxeWxmaP0oEBmcMAg7_M/edit?usp=sharing)
 * [Teme](https://docs.google.com/spreadsheets/d/1BIFUaH8j7jmiTAbGI5BaEh9gblYTBLI_SthbmhucXDw/edit?usp=sharing)
 * [Test](https://docs.google.com/spreadsheets/d/1jR33b8tqvC73C0cEtxtlkrHe-lOWeyU0gtt6iIY1yqY/edit?usp=sharing)
+* **[Rezultate finale](https://docs.google.com/spreadsheets/d/1UpD0LLe7zTq2N1pkydQMu5wZ05V-ctpoke-2L52pUQI/edit?usp=sharing)**
 
 ## Link-uri utile
 
