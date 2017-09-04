@@ -72,9 +72,9 @@ Exemplu de apel:
 
 ## Sintaxa
 
-### Instrucțiuni si variabile
+### Variabile
 
-In Python nu este necesară folosirea de `;` la sfârșitul unei instrucțiuni. Folosim o linie pentru fiecare instrucțiune. În cazul în care dorim să scriem mai multe instrucțiuni pe aceeași linie, putem folosi `;` ca în exemplu:
+În Python nu este necesară folosirea de `;` la sfârșitul unei instrucțiuni. Folosim o linie pentru fiecare instrucțiune. În cazul în care dorim să scriem mai multe instrucțiuni pe aceeași linie, putem folosi `;` ca în exemplu:
 
     >>> a = 2; b = 3; c = 4 
 
@@ -86,7 +86,8 @@ Cum am spus în secțiunea [Lucrul cu interpretorul](), Python este un limbaj di
     b = 4 # declaram variabila b, cu valoarea 4
     suma = a + b # declaram variabila suma, cu valoarea sumei dintre a si b
 
-Din acest motiv este foarte util să dam nume relevante variabilelor pentru a ne aminti rolul lor. De multe ori putem avea erori dacă uităm tipul fiecărei variabile. 
+Din acest motiv este foarte util să dăm nume relevante variabilelor pentru a ne aminti rolul lor. De multe ori putem avea erori dacă uităm tipul fiecărei variabile. 
+
 
 ### Operatori
 
@@ -133,6 +134,141 @@ Exemplu:
     True
     >>> 1 not in [1, 2, 3]
     False
+
+## Tipuri de date
+
+### Numere
+
+Cele mai comune tipuri numerice în Python sunt `int` și `float`.
+
+    2 # int
+    2.0 # float - similar cu double in C
+
+Tipul `int` nu are valori minime și maxime, poate fi reprezentată orice valoare întreagă.
+
+### Tipuri Boolean
+
+Se numesc True și False, și putem executa operații logice cu ele:
+
+    >>> 1 < 2
+    True
+    >>> 1 > 2
+    False
+    >>> True and 1 < 2
+    True
+    >>> True and 1 > 2
+    False
+    >>> False or True
+    True
+
+### Șiruri de caractere
+
+Spre deosebire de C, Python oferă suport built-in pentru string-uri. Șirurile date ca intrare pentru o operație sunt _immutable_, deci nu pot fi modificate și orice operațiune returnează string-uri noi. Pot fi scrise cu ghilimele simple sau duble la alegere. 
+
+    "hello, world"
+
+Pentru a extinde un string pe mai multe linii putem folosi fie backslash, fie ghilimelele triple.
+
+    my_str = 'prima linie \
+    a doua linie'
+
+sau 
+
+    my_str = """prima linie
+    a doua linie"""
+
+String-urile pot fi accesate aleator:
+
+    >>> 'hello'[2]
+    "l"
+
+Nu există tipul "caracter". Se folosesc string-uri cu un element, sau reprezentările numerice directe. Se poate trece de la caracter la număr și invers folosind funcțiile `ord` și `chr`.
+
+    >>> ord('a')
+    97
+    >>> chr(97)
+    'a'
+
+String-urile pot fi concatenate folosind operatorul `+`:
+
+    "hello, " + "world" == "hello, world"
+
+Totuși, sintaxa următoare nu este corectă:
+
+    age = 5
+    "I am " + age + " years old" != "I am 5 years old"
+
+Putem folosi:
+
+    "I am " + str(age) + " years old"
+
+Lungimea unui șir o aflăm cu functia `len()`.
+
+    >>> len("Iulia")
+    5
+
+Alte [funcţii utile](https://docs.python.org/2/library/stdtypes.html) cu stringuri.
+
+Putem construi string-uri folosind operatorul `%`, asemănător funcțiilor `printf` și `sprintf` din biblioteca standard C:
+
+    >>> "numar: %d" % 13
+    'numar: 13'
+    >>> "string: %s" % "foo"
+    'string: foo'
+
+### Liste (Vectori) 
+
+Listele sunt echivalentul vectorilor dinamici din STL (din C++). Ele sunt similare cu string-urile.
+
+Se pot declara folosind sintaxa:
+
+    a = [1, 2, 3]
+
+Pot fi concatenate cu +:
+
+    >>> [1, 2, 3] + [4, 5, 6]
+    [1, 2, 3, 4, 5, 6]
+
+Pot fi accesate în funcție de index:
+
+    >>> [1, 2, 3, 4][2]
+    3
+
+Se pot adaugă elemente la sfârșit folosind metoda `append`:
+
+    >>> a = [1, 2, 3]
+    >>> a
+    [1, 2, 3]
+    >>> a.append(4)
+    >>> a
+    [1, 2, 3, 4]
+
+Este de remarcat faptul că elementele unei liste nu trebuie să fie de același tip.
+
+    >>> a = [1, "foo"]
+    >>> a.append(["bar", 22])
+    >>> a
+    [1, 'foo', ['bar', 22]]
+
+### Dicționare 
+
+Dicționarele sunt asocieri _cheie - valoare_, asemănător hashmap-ului din STL. Cheile pot fi string-uri, numere, sau alte obiecte nemodificabile (de exemplu nu putem folosi o listă drept cheie). Valorile pot fi orice.
+
+    >>> alex = {"nume": "Alex", "rol": "student", "an": 3}
+    >>> alex["nume"]
+    'Alex'
+    >>> alex["an"]
+    3
+    >>> alex["an"] = 4
+    >>> alex["an"]
+    4
+    >>> alex
+    {'nume': 'Alex', 'rol': 'student', 'an': 4}
+    >>> alex["medie"] = 10
+    >>> alex
+    {'nume': 'Alex', 'rol': 'student', 'medie': 10, 'an': 4}
+
+## Tipuri de instrucţiuni
 
 ### Condiționale
 
@@ -255,139 +391,6 @@ Instrucțiunea `print` afișează mesaje la standard output. Putem afișa valoar
     >>> a = 10
     >>> print a
     10
-
-## Tipuri de date
-
-### Numere
-
-Cele mai comune tipuri numerice în Python sunt `int` și `float`.
-
-    2 # int
-    2.0 # float - similar cu double in C
-
-Tipul `int` nu are valori minime și maxime, poate fi reprezentată orice valoare întreagă.
-
-### Tipuri Boolean
-
-Se numesc True și False, și putem executa operații logice cu ele:
-
-    >>> 1 < 2
-    True
-    >>> 1 > 2
-    False
-    >>> True and 1 < 2
-    True
-    >>> True and 1 > 2
-    False
-    >>> False or True
-    True
-
-### Șiruri de caractere
-
-Spre deosebire de C, Python oferă suport built-in pentru string-uri. Șirurile date ca intrare pentru o operație sunt _immutable_, deci nu pot fi modificate și orice operațiune returnează string-uri noi. Pot fi scrise cu ghilimele simple sau duble la alegere. 
-
-    "hello, world"
-
-Pentru a extinde un string pe mai multe linii putem folosi fie backslash, fie ghilimelele triple.
-
-    my_str = 'prima linie \
-    a doua linie'
-
-sau 
-
-    my_str = """prima linie
-    a doua linie"""
-
-String-urile pot fi accesate aleator:
-
-    >>> 'hello'[2]
-    "l"
-
-Nu există tipul "caracter". Se folosesc string-uri cu un element, sau reprezentările numerice directe. Se poate trece de la caracter la număr și invers folosind funcțiile `ord` și `chr`.
-
-    >>> ord('a')
-    97
-    >>> chr(97)
-    'a'
-
-String-urile pot fi concatenate folosind operatorul `+`:
-
-    "hello, " + "world" == "hello, world"
-
-Totuși, sintaxa următoare nu este corectă:
-
-    age = 5
-    "I am " + age + "years old" != "I am 5 years old"
-
-Putem folosi:
-
-    "I am " + str(age) + "years old"
-
-Lungimea unui șir o aflăm cu functia `len()`.
-
-    >>> len("Iulia")
-    5
-
-Alte [functii utile](https://docs.python.org/2/library/stdtypes.html) cu stringuri.
-
-Putem construi string-uri folosind operatorul `%`, asemănător funcțiilor `printf` și `sprintf` din biblioteca standard C:
-
-    >>> "numar: %d" % 13
-    'numar: 13'
-    >>> "string: %s" % "foo"
-    'string: foo'
-
-### Liste (Vectori) 
-
-Listele sunt echivalentul vectorilor dinamici din STL (din C++). Ele sunt similare cu string-urile.
-
-Se pot declara folosind sintaxa:
-
-    a = [1, 2, 3]
-
-Pot fi concatenate cu +:
-
-    >>> [1, 2, 3] + [4, 5, 6]
-    [1, 2, 3, 4, 5, 6]
-
-Pot fi accesate în funcție de index:
-
-    >>> [1, 2, 3, 4][2]
-    3
-
-Se pot adaugă elemente la sfârșit folosind metoda `append`:
-
-    >>> a = [1, 2, 3]
-    >>> a
-    [1, 2, 3]
-    >>> a.append(4)
-    >>> a
-    [1, 2, 3, 4]
-
-Este de remarcat faptul că elementele unei liste nu trebuie să fie de același tip.
-
-    >>> a = [1, "foo"]
-    >>> a.append(["bar", 22])
-    >>> a
-    [1, 'foo', ['bar', 22]]
-
-### Dicționare 
-
-Dicționarele sunt asocieri _cheie - valoare_, asemănător hashmap-ului din STL. Cheile pot fi string-uri, numere, sau alte obiecte nemodificabile (de exemplu nu putem folosi o listă drept cheie). Valorile pot fi orice.
-
-    >>> alex = {"nume": "Alex", "rol": "student", "an": 3}
-    >>> alex["nume"]
-    'Alex'
-    >>> alex["an"]
-    3
-    >>> alex["an"] = 4
-    >>> alex["an"]
-    4
-    >>> alex
-    {'nume': 'Alex', 'rol': 'student', 'an': 4}
-    >>> alex["medie"] = 10
-    >>> alex
-    {'nume': 'Alex', 'rol': 'student', 'medie': 10, 'an': 4}
 
 ## Funcții
 
