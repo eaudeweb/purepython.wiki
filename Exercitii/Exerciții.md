@@ -4,6 +4,6 @@
 4. [Exerciții POO](Exerciții-POO)
 5. [Exerciții reprezentarea datelor](Exerciții-reprezentarea-datelor)
 5. [Exerciții introductive Django](Exerciții-introductive-Django)
-6. [Exerciții Django ORM și forms](Exerciții-Django-ORM-și-Forms)
+6. [Exerciții Django ORM și forms](Exerciții-ORM-forms)
 7. [Exerciții class-based views](Exerciții-class-based-views)
-8. [Exerciții testare automată](Exerciții-testarea-automată)
+8. [Exerciții testare automată](Exerciții-testare-automată)
