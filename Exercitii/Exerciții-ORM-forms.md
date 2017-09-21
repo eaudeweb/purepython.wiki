@@ -1,6 +1,3 @@
----
----
-
 # Exerciții Django ORM & forms
 
 1. Afișați toate statusurile pe prima pagină, ordonate descrescător după dată (cel mai recent sus).

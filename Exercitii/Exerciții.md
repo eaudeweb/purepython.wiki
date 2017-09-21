@@ -1,6 +1,9 @@
----
----
-1. [Exerciții introductive](Exerciții introductive)
-1. [Exerciții operații de bază](Exerciții operații de bază)
-1. [Exerciții POO](Exerciții POO)
-1. [Exerciții noțiuni specifice Python](Exerciții noțiuni specifice Python)
+1. [Exerciții introductive](Exerciții-introductive)
+2. [Exerciții operații de bază](Exerciții-operații-de-bază)
+3. [Exerciții noțiuni specifice Python](Exerciții-noțiuni-specifice-Python)
+4. [Exerciții POO](Exerciții-POO)
+5. [Exerciții reprezentarea datelor](Exerciții-reprezentarea-datelor)
+5. [Exerciții introductive Django](Exerciții-introductive-Django)
+6. [Exerciții Django ORM și forms](Exerciții-Django-ORM-și-Forms)
+7. [Exerciții class-based views](Exerciții-class-based-views)
+8. [Exerciții testare automată](Exerciții-testarea-automată)

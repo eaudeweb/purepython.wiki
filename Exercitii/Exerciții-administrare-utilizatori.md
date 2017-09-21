@@ -1,6 +1,3 @@
----
----
-
 ## Exerciții administrare utilizatori
 
 1. Creați modelul `UserProfile` care se leagă [1-1](https://docs.djangoproject.com/en/dev/ref/models/fields/#django.db.models.OneToOneField) de `User`. Acesta va avea următoarele câmpuri:

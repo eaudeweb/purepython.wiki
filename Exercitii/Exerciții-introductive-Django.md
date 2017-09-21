@@ -1,6 +1,3 @@
----
----
-
 # Exerciții introductive Django
 
 1. Creați un view care să afișeze detaliile unei singure postări (instanță `UserPost`). Acesta va primi ca argument `post_id` (Primary Key), și va afișa următorul text (fără un fișier template):

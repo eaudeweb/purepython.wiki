@@ -1,6 +1,3 @@
----
----
-
 1. Scrieți o funcție care citește toate achizițiile publice din anul 2015 (CSV) și returnează un dicționar cu totalul valorii contractelor pentru fiecare județ.
 
 1. Elaborați o funcție care scrie într-un fișier CSV (cu următoarele coloane: **Județ**, **Valoare Estimată**) valorile preluate la exercițiul 1.

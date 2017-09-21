@@ -1,7 +1,4 @@
----
----
-
-# Tema 3
+# Tema 2
 
 1. Creează clasa `BookStore` care primește la inițializare un URL către un document XML cu [acest format](https://today.java.net/images/2007/04/books.xml). Această clasă va avea atributul `books` - o listă de obiecte `Book`, cu următoarele atribute:  `title`, `author`, `publisher`, `language`, `isbn`, `quantity`, `pages`, `price`, `publication_date`, `category` ale căror valori sunt preluate din sursa de date și convertite la tipul de date corespunzător.
 

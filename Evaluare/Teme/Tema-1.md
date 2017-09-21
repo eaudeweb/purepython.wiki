@@ -28,4 +28,9 @@
     c. Afișați lista cu toți anii de naștere (un an va fi listat o singură dată, indiferent de numărul de apariții);                                      
     d. Scrieți o funcție care caută o adresă de e-mail într-un string (returnează None dacă nu găsește nimic);                                        
     e. Folosind funcția de la punctul _d_, generați dicționarul de forma `{nume: adresă_mail}` pentru persoanele din input.json;                                 
-    f. Transformați rezultatul punctului _e_ în format JSON și scrieți-l în fișierul `output.json`. 
+    f. Transformați rezultatul punctului _e_ în format JSON și scrieți-l în fișierul `output.json`.
+
+## Observații
+
+* Folosește șablonul pus la dispoziție și fă toate testele să treacă, fără a le modifica.
+* Nu uita de PEP8!
