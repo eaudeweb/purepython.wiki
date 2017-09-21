@@ -1,6 +1,3 @@
-Testare în Django
-=================
-
 Testarea automată este extrem de utilă pentru indentificarea și rezolvarea bug-urilor apărute în cadrul dezvoltării Web. Aveți posibilitatea să utilizați o colecție de teste (denumită și **suită de teste**) pentru a rezolva, sau a evita, o serie de probleme:
 
 * Atunci când scrieți un nou cod, puteți utiliza teste pentru a valida funcționalitatea acestuia (se comportă cum era de așteptat).

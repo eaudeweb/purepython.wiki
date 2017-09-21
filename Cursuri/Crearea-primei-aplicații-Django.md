@@ -1,6 +1,3 @@
-Prima aplicație Django
-======================
-
 Înainte de a crea prima noastră aplicație, trebuie să ne asigurăm că avem tot ce ne trebuie:
 
 ```

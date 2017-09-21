@@ -1,6 +1,3 @@
-POO în Python
-=============
-
 Programarea orientată pe obiecte permite gruparea datelor și funcțiilor care operează asupra lor într-o singură structură. Noțiunea centrală în programarea orientată pe obiecte este cea de _clasă_. O clasă este un domeniu în interiorul căruia se definesc o serie de _atribute_ (metode și variabile). Obiectele construite de o clasă poartă numele de _instanțe_ ale clasei.
 
 ## Definirea unei clase

@@ -1,6 +1,3 @@
-Noțiuni Specifice Python
-========================
-
 _Python_ este un limbaj ce oferă o serie de artificii pentru o scriere mai ușoară a codului. Cursul prezintă o trecere în revistă a principalelor moduri în care putem exprima mai ușor diferite construcții în Python.
 
 ## List Comprehensions - Definire de liste

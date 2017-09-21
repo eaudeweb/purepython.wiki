@@ -1,6 +1,3 @@
-Introducere Django
-==================
-
 ## Ce este Django?
 
 Django este un Python Web Framework de nivel înalt ce încurajează:

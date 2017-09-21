@@ -1,6 +1,3 @@
-Class-Based Views
-=================
-
 ## Introducere 
 
 Class-Based Views oferă o alternativă pentru implementarea view-urilor. Față de definirea acestora sub formă de funcții, clasele oferă mai multe avantaje, printre care:

@@ -1,6 +1,3 @@
-Operații de bază
-================
-
 ## Funcții built-in
 
 Python are un set de funcții foarte folositoare pe care le pune la dispoziție în mod direct. Celelalte funcții sunt organizate în module, pentru a nu încărca limbajul de bază.

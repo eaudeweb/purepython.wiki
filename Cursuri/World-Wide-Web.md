@@ -1,6 +1,3 @@
-World Wide Web și reprezentarea datelor
-=======================================
-
 ## WWW
 
 **World Wide Web** este totalitatea siturilor / documentelor și informaților de tip hipertext legate între ele, care pot fi accesate prin rețeaua mondială de Internet. Webul a fost inventat în 1989 la Centrul European de Cercetări Nucleare (CERN) din Geneva, Elveția, la propunerea lui Tim Berners-Lee de creare a unei colecții de documente având legături între ele, ca soluție la problemele de comunicare pe care le întâmpinau echipele de cercetători ce foloseau centrul. Berners-Lee și echipa sa au realizat primele versiuni pentru patru componente cheie necesare serviciului web, și anume:

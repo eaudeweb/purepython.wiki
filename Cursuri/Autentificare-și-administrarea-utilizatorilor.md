@@ -1,6 +1,3 @@
-Autentificare și administrarea utilizatorilor
-=============================================
-
 ## Prezentare generală
 
 Sistemul de autentificare Django se ocupă atât de autentificare cât și de autorizare. Pe scurt, autentificarea verifică dacă un utilizator este cine pretinde a fi și autorizare determină ce un utilizator autentificat este permis să facă. În acest caz, termenul de _autentificare_ este folosit pentru a se referi la ambele sarcini.
