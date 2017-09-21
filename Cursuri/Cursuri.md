@@ -12,3 +12,4 @@ Teme abordate la curs
 9. [Autentificare și administrarea utilizatorilor](./Autentificare-și-administrarea-utilizatorilor.md)
 10. [Class-based views](./Class-Based-Views.md)
 11. [Testare în Django](./Testare-în-Django.md)
+12. [Clean Code](./Clean-Code.md)
