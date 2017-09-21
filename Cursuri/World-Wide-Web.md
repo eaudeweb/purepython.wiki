@@ -1,6 +1,5 @@
----
----
-# World Wide Web și reprezentarea datelor
+World Wide Web și reprezentarea datelor
+=======================================
 
 ## WWW
 

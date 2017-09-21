@@ -1,6 +1,5 @@
----
----
-# Introducere Django
+Introducere Django
+==================
 
 ## Ce este Django?
 

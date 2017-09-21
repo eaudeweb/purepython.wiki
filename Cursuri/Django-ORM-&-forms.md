@@ -1,6 +1,5 @@
----
----
-# Django ORM
+Django ORM
+==========
 
 Presupunem ca fisierul nostru **models.py** este urmatorul:
 
