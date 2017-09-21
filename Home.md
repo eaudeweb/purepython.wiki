@@ -4,7 +4,7 @@ Prezentările vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă
 
 1. [Desfășurare disciplină](https://docs.google.com/presentation/d/1xE7JD9DGVj6xbXwbJVJ5Q1_Ga8M3vMiHpOAENMMduSM/edit?usp=sharing)
 
-Pentru informații detaliate: [Suport de curs](Cursuri)
+Pentru informații detaliate: [Suport de curs](./Cursuri/Cursuri.md)
 
 ## Exerciții
 
@@ -16,10 +16,10 @@ Temele vor apărea aici, pe rând, pe măsură ce sunt anunțate la clasă.
 
 ## Proiect
 
-1. [Cerințe proiect](Cerințe-și-idei-proiect)
-2. [Descriere proiect](Descriere-proiect)
-3. [Proiect inițial](Proiect-inițial)
-4. [Etapa pre-hackathon](Primele-view-uri)
+1. [Cerințe proiect](./Evaluare/Proiect/Cerințe-și-idei-proiect.md)
+2. [Descriere proiect](./Evaluare/Proiect/Descriere-proiect.md)
+3. [Proiect inițial](./Evaluare/Proiect/Proiect-inițial.md)
+4. [Etapa pre-hackathon](./Evaluare/Proiect/Primele-view-uri.md)
 
 ## Rezultate
 
