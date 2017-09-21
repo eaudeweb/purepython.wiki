@@ -1,5 +1,3 @@
-Curs
-
 ## Cursuri
 
 Prezentările vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
@@ -18,7 +16,10 @@ Temele vor apărea aici, pe rând, pe măsură ce sunt anunțate la clasă.
 
 ## Proiect
 
-Cerințele de proiect vor apărea aici.
+1. [Cerințe proiect](Cerințe-și-idei-proiect)
+2. [Descriere proiect](Descriere-proiect)
+3. [Proiect inițial](Proiect-inițial)
+4. [Etapa pre-hackathon](Primele-view-uri)
 
 ## Rezultate
 
