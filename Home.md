@@ -3,12 +3,15 @@
 Prezentările vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
 
 1. [Desfășurare disciplină](https://docs.google.com/presentation/d/1xE7JD9DGVj6xbXwbJVJ5Q1_Ga8M3vMiHpOAENMMduSM/edit?usp=sharing)
+2. [Curs introductiv](https://docs.google.com/presentation/d/1S8DGrTGFxAy51_YH7uO0NZZKfdMMoTKapqunq98s_Kc/edit#slide=id.g252767f62b_0_75)
 
 Pentru informații detaliate: [Suport de curs](./Cursuri/Cursuri.md)
 
 ## Exerciții
 
 Exercițiile vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
+
+1. [Exerciții introductive](./Exerciții-introductive.md)
 
 ## Evaluare
 
