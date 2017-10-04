@@ -11,7 +11,7 @@ Pentru informații detaliate: [Suport de curs](./Cursuri/Cursuri.md)
 
 Exercițiile vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
 
-1. [Exerciții introductive](./Exerciții)
+1. [Exerciții introductive](./Exercitii/Exerciții-introductive.md)
 
 ## Evaluare
 
@@ -37,3 +37,7 @@ Rezultatele vor apărea aici.
 5. [Documentație Django](https://docs.djangoproject.com/en/1.10/)
 6. [Tool pentru vizualizarea execuției unui program](http://www.pythontutor.com/visualize.html)
 7. [Django docs](https://www.djangoproject.com/)
+
+## Adrese de contact
+
+Email curs: curspython@eaudeweb.ro
