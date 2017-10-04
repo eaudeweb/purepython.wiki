@@ -11,7 +11,7 @@ Pentru informații detaliate: [Suport de curs](./Cursuri/Cursuri.md)
 
 Exercițiile vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
 
-1. [Exerciții introductive](./Exerciții/Exerciții-introductive.md)
+1. [Exerciții introductive](./Exerciții)
 
 ## Evaluare
 
