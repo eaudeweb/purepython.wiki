@@ -14,7 +14,7 @@ Pentru informații detaliate: [Suport de curs](./Cursuri/Cursuri.md)
 Exercițiile vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
 
 1. [Exerciții introductive](./Exercitii/Exerciții-introductive.md)
-2. [Exerciții operații de bază şi noţiuni specifice Python](./Exercitii/Exerciții-operații-de-bază-noţiuni-specife.md)
+2. [Exerciții operații de bază şi noţiuni specifice Python](./Exercitii/Exerciții-operații-de-bază-noţiuni-specifice.md)
 
 
 ## Evaluare
