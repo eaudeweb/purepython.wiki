@@ -4,6 +4,7 @@ Prezentările vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă
 
 1. [Desfășurare disciplină](https://docs.google.com/presentation/d/1xE7JD9DGVj6xbXwbJVJ5Q1_Ga8M3vMiHpOAENMMduSM/edit?usp=sharing)
 2. [Curs introductiv](https://docs.google.com/presentation/d/1S8DGrTGFxAy51_YH7uO0NZZKfdMMoTKapqunq98s_Kc/edit#slide=id.g252767f62b_0_75)
+3. [Operaţii de bază şi noţiuni specifice Python](https://docs.google.com/presentation/d/1cCxUH978DRsUjIShKYtxngNfq0MZTp_Ye7vyEDo73BI/edit?usp=sharing)
 
 Pentru informații detaliate: [Suport de curs](./Cursuri/Cursuri.md)
 
@@ -12,7 +13,8 @@ Pentru informații detaliate: [Suport de curs](./Cursuri/Cursuri.md)
 Exercițiile vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
 
 1. [Exerciții introductive](./Exercitii/Exerciții-introductive.md)
-
+2. [Exerciții operații de bază](./Exercitii/Exerciții-operații-de-bază.md)
+3. [Exerciţii noţiuni specifice Python](./Exercitii/Exerciții-noțiuni-specifice-Python.md)
 ## Evaluare
 
 Temele vor apărea aici, pe rând, pe măsură ce sunt anunțate la clasă.
