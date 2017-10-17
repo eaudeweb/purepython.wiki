@@ -21,7 +21,7 @@ Exercițiile vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
 
 Temele vor apărea aici, pe rând, pe măsură ce sunt anunțate la clasă.
 
-1. [Tema 1](https://drive.google.com/file/d/0B4OKC9S1b9-FYnllb2ZDUnFQWlE/view?usp=sharing) - utilizaţi în rezolvarea exerciţiilor fişierele: [emails.txt](https://drive.google.com/file/d/0B4OKC9S1b9-FWndkR2ZQX2lUYUk/view?usp=sharing) şi [words.txt](https://drive.google.com/file/d/0B4OKC9S1b9-FbWVwYXAzRWRkVW8/view?usp=sharing) - **Termen limită: 22.10.2017 ora 23:59**
+1. [Tema 1](https://drive.google.com/file/d/0B4OKC9S1b9-FYnllb2ZDUnFQWlE/view?usp=sharing) - utilizaţi în rezolvarea exerciţiilor fişierele: [ids.txt](https://docs.google.com/document/d/1glm_qUH4olNk0d6OzhsS0mxj23PHXtsiKQoBNkwjSfw/edit?usp=sharing) şi [words.txt](https://drive.google.com/file/d/0B4OKC9S1b9-FbWVwYXAzRWRkVW8/view?usp=sharing) - **Termen limită: 22.10.2017 ora 23:59**
 
 
 ## Proiect
