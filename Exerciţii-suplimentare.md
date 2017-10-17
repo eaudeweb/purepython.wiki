@@ -1,4 +1,4 @@
-##Random
+## Random
 1. Scrieți o funcție care scrie într-un fișier un număr impar random de linii
 între 1 și 10. O astfel de linie random va conține un număr random par
 între 100 și 1000.
