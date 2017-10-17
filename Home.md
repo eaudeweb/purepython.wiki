@@ -14,7 +14,7 @@ Pentru informații detaliate: [Suport de curs](./Cursuri/Cursuri.md)
 Exercițiile vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
 
 1. [Exerciții introductive](./Exercitii/Exerciții-introductive.md)
-2. [Exerciții operații de bază şi noţiuni specifice Python](./Exercitii/Exerciții-operații-de-bază-noţiuni-specifice.md)
+2. [Exerciții operații de bază şi noţiuni specifice Python](./Exercitii/Exerciții-operații-de-bază-şi-noţiuni-specifice.md)
 
 
 ## Evaluare
@@ -22,6 +22,8 @@ Exercițiile vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
 Temele vor apărea aici, pe rând, pe măsură ce sunt anunțate la clasă.
 
 1. [Tema 1](https://drive.google.com/file/d/0B4OKC9S1b9-FYnllb2ZDUnFQWlE/view?usp=sharing) - utilizaţi în rezolvarea exerciţiilor fişierele: [emails.txt](https://drive.google.com/file/d/0B4OKC9S1b9-FWndkR2ZQX2lUYUk/view?usp=sharing) şi [words.txt](https://drive.google.com/file/d/0B4OKC9S1b9-FbWVwYXAzRWRkVW8/view?usp=sharing) - **Termen limită: 22.10.2017 ora 23:59**
+
+
 ## Proiect
 
 1. [Cerințe proiect](./Evaluare/Proiect/Cerințe-și-idei-proiect.md)
