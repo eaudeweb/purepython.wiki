@@ -5,7 +5,8 @@ Prezentările vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă
 1. [Desfășurare disciplină](https://docs.google.com/presentation/d/1xE7JD9DGVj6xbXwbJVJ5Q1_Ga8M3vMiHpOAENMMduSM/edit?usp=sharing)
 2. [Curs introductiv](https://docs.google.com/presentation/d/1S8DGrTGFxAy51_YH7uO0NZZKfdMMoTKapqunq98s_Kc/edit#slide=id.g252767f62b_0_75)
 3. [Operaţii de bază şi noţiuni specifice Python](https://docs.google.com/presentation/d/1cCxUH978DRsUjIShKYtxngNfq0MZTp_Ye7vyEDo73BI/edit?usp=sharing)
-
+4. [Programare orientată pe obiecte]
+(https://docs.google.com/presentation/d/1_a2LDe-6sQdGgXtEQGe22C02P0WuG4YP6IUJuYGJnh0/edit?usp=sharing)
 Pentru informații detaliate: [Suport de curs](./Cursuri/Cursuri.md)
 
 
@@ -15,6 +16,7 @@ Exercițiile vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
 
 1. [Exerciții introductive](./Exercitii/Exerciții-introductive.md)
 2. [Exerciții operații de bază şi noţiuni specifice Python](./Exercitii/Exerciții-operații-de-bază-şi-noţiuni-specifice.md)
+3. [Exerciții POO](./Exercitii/Exerciții-POO)
 
 
 ## Evaluare
