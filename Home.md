@@ -36,7 +36,7 @@ Temele vor apărea aici, pe rând, pe măsură ce sunt anunțate la clasă.
 
 ## Rezultate
 
-Rezultatele vor apărea aici.
+1. Rezultate tema 1: https://goo.gl/fDPtFR
 
 ## Link-uri utile
 
