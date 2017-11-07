@@ -2,10 +2,11 @@
 
 Prezentările vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
 
-1. [Desfășurare disciplină](https://docs.google.com/presentation/d/1xE7JD9DGVj6xbXwbJVJ5Q1_Ga8M3vMiHpOAENMMduSM/edit?usp=sharing)
-2. [Curs introductiv](https://docs.google.com/presentation/d/1S8DGrTGFxAy51_YH7uO0NZZKfdMMoTKapqunq98s_Kc/edit#slide=id.g252767f62b_0_75)
-3. [Operaţii de bază şi noţiuni specifice Python](https://docs.google.com/presentation/d/1cCxUH978DRsUjIShKYtxngNfq0MZTp_Ye7vyEDo73BI/edit?usp=sharing)
-4. [Programare orientată pe obiecte](https://docs.google.com/presentation/d/1_a2LDe-6sQdGgXtEQGe22C02P0WuG4YP6IUJuYGJnh0/edit?usp=sharing)
+1. [Desfășurare disciplină](https://goo.gl/KbmQHN)
+2. [Curs introductiv](https://goo.gl/DckDqi)
+3. [Operaţii de bază şi noţiuni specifice Python](https://goo.gl/re2kaq)
+4. [Programare orientată pe obiecte](https://goo.gl/2LLVDz)
+5. [Web basics](https://goo.gl/pLQxSQ)
 
 Pentru informații detaliate: [Suport de curs](./Cursuri/Cursuri.md)
 
@@ -23,9 +24,14 @@ Exercițiile vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
 
 Temele vor apărea aici, pe rând, pe măsură ce sunt anunțate la clasă.
 
-1. [Tema 1](https://drive.google.com/file/d/0B4OKC9S1b9-FYnllb2ZDUnFQWlE/view?usp=sharing) - utilizaţi în rezolvarea exerciţiilor fişierele: [ids.txt](https://docs.google.com/document/d/1glm_qUH4olNk0d6OzhsS0mxj23PHXtsiKQoBNkwjSfw/edit?usp=sharing) şi [words.txt](https://drive.google.com/file/d/0B4OKC9S1b9-FbWVwYXAzRWRkVW8/view?usp=sharing) - **Termen limită: Duminică, 22.10.2017 ora 23:59**
+1. [Tema 1](https://goo.gl/wWYRaF) - utilizaţi în rezolvarea exerciţiilor fişierele: 
+   [ids.txt](https://goo.gl/Yd39T4) şi 
+   [words.txt](https://goo.gl/qFGgaj) - **Termen limită: Duminică, 22.10.2017 ora 23:59**
 
-2. [Tema 2](https://drive.google.com/file/d/0B4OKC9S1b9-Fc0poTFJYVmJVVXc/view?usp=sharing) - **Termen limită: Duminică, 05.11.2017 ora 23:59**
+2. [Tema 2](https://goo.gl/XTMekL) - **Termen limită: Duminică, 05.11.2017 ora 23:59**
+
+3. [Tema 3](./Evaluare/Teme/Tema-3.md) - **Termen limită: Duminică, 19.11.2017 ora 
+23:59**
 
 ## Proiect
 
@@ -36,7 +42,9 @@ Temele vor apărea aici, pe rând, pe măsură ce sunt anunțate la clasă.
 
 ## Rezultate
 
-1. [Rezultate tema 1](https://goo.gl/fDPtFR)
+1. Rezultate tema 1: [spreadsheet](https://goo.gl/fDPtFR)
+2. Rezultate tema 2: [spreadsheet](https://goo.gl/etefPS)
+3. Rezultate test: [prima serie](https://goo.gl/DMwfLP)
 
 ## Link-uri utile
 
