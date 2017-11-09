@@ -4,7 +4,9 @@
 
 1. Scrieți o funcție care exportă în formatul JSON valorile totale ale contractelor pe fiecare lună (se folosește câmpul **Data publicare**).
 
-1. Scrieți o funcție care să funcționeze ca un convertor valutar dintr-o monedă la alegere în RON. Funcția va primi ca parametri un număr real (suma de convertit) și un string (moneda).
+1. Scrieți o funcție care să funcționeze ca un convertor valutar dintr-o monedă la 
+alegere în RON. Funcția va primi ca parametri un număr real (suma de convertit) și un 
+string (moneda). Această funție va folosi cursurile expuse de BNR din ziua curentă.
 
 1. Utilizați această funcție pentru a corecta valorile de la exercițiul 2, astfel încăt valoarea să fie exprimată întotdeauna în RON.
 
