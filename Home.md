@@ -7,8 +7,12 @@ Prezentările vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă
 3. [Operaţii de bază şi noţiuni specifice Python](https://goo.gl/re2kaq)
 4. [Programare orientată pe obiecte](https://goo.gl/2LLVDz)
 5. [Web basics](https://goo.gl/pLQxSQ)
+6. [Noțiune introductive Django](https://goo.gl/51PP2S)
+7. [Basic Django](https://goo.gl/nQmmib)
 
-Pentru informații detaliate: [Suport de curs](./Cursuri/Cursuri.md)
+**Documentație proiect curs: [Mini documentație](https://goo.gl/dkZZc4)**
+
+**Pentru informații detaliate: [Suport de curs](./Cursuri/Cursuri.md)**
 
 
 ## Exerciții
@@ -18,6 +22,7 @@ Exercițiile vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
 1. [Exerciții introductive](./Exercitii/Exerciții-introductive.md)
 2. [Exerciții operații de bază şi noţiuni specifice Python](./Exercitii/Exerciții-operații-de-bază-şi-noţiuni-specifice.md)
 3. [Exerciții POO](./Exercitii/Exerciții-POO.md)
+4. [Exerciții modele Django](./Exercitii/Exerciții-modele.md)
 
 
 ## Evaluare
@@ -44,7 +49,7 @@ Temele vor apărea aici, pe rând, pe măsură ce sunt anunțate la clasă.
 
 1. Rezultate tema 1: [spreadsheet](https://goo.gl/fDPtFR)
 2. Rezultate tema 2: [spreadsheet](https://goo.gl/etefPS)
-3. Rezultate test: [prima serie](https://goo.gl/DMwfLP)
+3. Rezultate test: [ambele serii](https://goo.gl/DMwfLP)
 
 ## Link-uri utile
 
