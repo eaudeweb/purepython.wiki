@@ -22,7 +22,7 @@ Exercițiile vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
 1. [Exerciții introductive](./Exercitii/Exerciții-introductive.md)
 2. [Exerciții operații de bază şi noţiuni specifice Python](./Exercitii/Exerciții-operații-de-bază-şi-noţiuni-specifice.md)
 3. [Exerciții POO](./Exercitii/Exerciții-POO.md)
-4. [Exerciții modele Django](./Exercitii/Exerciții-modele.md)
+4. [Exerciții modele Django](./Exercitii/Exercitii-modele.md)
 
 
 ## Evaluare
