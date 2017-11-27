@@ -49,7 +49,8 @@ Temele vor apărea aici, pe rând, pe măsură ce sunt anunțate la clasă.
 
 1. Rezultate tema 1: [spreadsheet](https://goo.gl/fDPtFR)
 2. Rezultate tema 2: [spreadsheet](https://goo.gl/etefPS)
-3. Rezultate test: [ambele serii](https://goo.gl/DMwfLP)
+3. Rezultate tema 3: [spreadsheet](https://goo.gl/4SHNxq)
+4. Rezultate test: [ambele serii](https://goo.gl/DMwfLP)
 
 ## Link-uri utile
 
