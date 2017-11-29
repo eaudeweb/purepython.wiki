@@ -41,6 +41,8 @@ Temele vor apărea aici, pe rând, pe măsură ce sunt anunțate la clasă.
 
 ## Proiect
 
+**Termen limită stabilit echipe de 4 membri: Miercuri, 6 decembrie, ora 09:00**
+
 1. [Cerințe proiect](./Evaluare/Proiect/Cerințe-și-idei-proiect.md)
 2. [Descriere proiect](./Evaluare/Proiect/Descriere-proiect.md)
 3. [Proiect inițial](./Evaluare/Proiect/Proiect-inițial.md)
@@ -52,6 +54,10 @@ Temele vor apărea aici, pe rând, pe măsură ce sunt anunțate la clasă.
 2. Rezultate tema 2: [spreadsheet](https://goo.gl/etefPS)
 3. Rezultate tema 3: [spreadsheet](https://goo.gl/4SHNxq)
 4. Rezultate test: [ambele serii](https://goo.gl/DMwfLP)
+
+**Hackathon: Sâmbătă, 13 ianuarie 2018**
+
+**Examen grilă: Miercuri, 10 ianuarie 2018, ora 9:00**
 
 ## Link-uri utile
 
