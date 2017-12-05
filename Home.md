@@ -24,6 +24,7 @@ Exercițiile vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
 3. [Exerciții POO](./Exercitii/Exerciții-POO.md)
 4. [Exerciții modele Django](./Exercitii/Exercitii-modele.md)
 5. [Exerciții views Django](./Exercitii/Exercitii-views.md)
+6. [Exerciții views Django 2](./Exercitii/Exercitii-views-forms.md)
 
 
 ## Evaluare
@@ -37,6 +38,9 @@ Temele vor apărea aici, pe rând, pe măsură ce sunt anunțate la clasă.
 2. [Tema 2](https://goo.gl/XTMekL) - **Termen limită: Duminică, 05.11.2017 ora 23:59**
 
 3. [Tema 3](./Evaluare/Teme/Tema-3.md) - **Termen limită: Duminică, 19.11.2017 ora 
+23:59**
+
+4. [Tema 4](./Evaluare/Teme/Tema-4.md) - **Termen limită: Duminică, 17.12.2017 ora 
 23:59**
 
 ## Proiect
