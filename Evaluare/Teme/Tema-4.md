@@ -14,4 +14,4 @@ Se va utiliza `ListView`.
 8. Creați o pagină de ștergere pentru modelul `Task` la adresa 
 `/group/(?P<pk>[0-9]+)/task/(?P<pk>[0-9]+)/delete/$`. Se va utiliza `DeleteView`.
 9. Stilizați interfața. Puteți utiliza stiluri din [Bootstrap](https://getbootstrap.com). 
-Pentru a realiza legăturile dintre pagini utilizați tag-ul `{% url %}`.
+Pentru a realiza legăturile dintre pagini utilizați tag-ul `url`.
