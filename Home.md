@@ -26,7 +26,7 @@ Exercițiile vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
 4. [Exerciții modele Django](./Exercitii/Exercitii-modele.md)
 5. [Exerciții views Django](./Exercitii/Exercitii-views.md)
 6. [Exerciții views Django 2](./Exercitii/Exercitii-views-forms.md)
-
+7. [Exerciții_Django_custom](./Exercitii/Exercitii-Django-custom.md)
 
 ## Evaluare
 
@@ -51,7 +51,8 @@ Temele vor apărea aici, pe rând, pe măsură ce sunt anunțate la clasă.
 **Termen limită stabilit echipe de 4 membri: Miercuri, 6 decembrie, ora 09:00**
 
 1. [Cerințe proiect](./Evaluare/Proiect/Cerințe-și-idei-proiect.md)
-2. [Descriere proiect](./Evaluare/Proiect/Descriere-proiect.md)
+2. [Descriere proiect](./Evaluare/Proiect/Descriere-proiect.md) **Termen limită: 
+Marți, 19 decembrie 2017 ora 23:59**
 3. [Proiect inițial](./Evaluare/Proiect/Proiect-inițial.md)
 4. [Etapa pre-hackathon](./Evaluare/Proiect/Primele-view-uri.md)
 
