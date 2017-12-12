@@ -15,3 +15,4 @@ Se va utiliza `ListView`.
 `/group/(?P<pk_group>[0-9]+)/task/(?P<pk_task>[0-9]+)/delete/$`. Se va utiliza `DeleteView`.
 9. Stilizați interfața. Puteți utiliza stiluri din [Bootstrap](https://getbootstrap.com). 
 Pentru a realiza legăturile dintre pagini utilizați tag-ul `url`.
+
