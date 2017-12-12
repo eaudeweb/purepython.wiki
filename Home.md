@@ -9,6 +9,7 @@ Prezentările vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă
 5. [Web basics](https://goo.gl/pLQxSQ)
 6. [Noțiune introductive Django](https://goo.gl/51PP2S)
 7. [Basic Django](https://goo.gl/nQmmib)
+8. [Django authentication](https://goo.gl/btzVom)
 
 **Documentație proiect curs: [Mini documentație](https://goo.gl/dkZZc4)**
 
@@ -42,6 +43,8 @@ Temele vor apărea aici, pe rând, pe măsură ce sunt anunțate la clasă.
 
 4. [Tema 4](./Evaluare/Teme/Tema-4.md) - **Termen limită: Duminică, 17.12.2017 ora 
 23:59**
+
+**Atenţie! Tema 4 a fost actualizată ( au fost câteva greşeli în url-urile definite). Ne cerem scuze.**
 
 ## Proiect
 
