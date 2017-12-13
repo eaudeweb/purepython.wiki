@@ -3,8 +3,7 @@
 din `django.contrib.auth.models`.
 3. Creați o pagină inițială în care sunt prezentate toate grupurile din baza de date. 
 Se va utiliza `ListView`.
-4. Creați o pagină de detaliu pentru modelul `Group` la adresa `/group/(?P<pk>[0-9]+)
-/$`. Se va utiliza `DetailView`.
+4. Creați o pagină de detaliu pentru modelul `Group` la adresa `/group/(?P<pk>[0-9]+)/$`. Se va utiliza `DetailView`.
 5. Creați o pagină de detaliu pentru modelul `Task` la adresa 
 `/group/(?P<pk_group>[0-9]+)/task/(?P<pk_task>[0-9]+)/$`. Se va utiliza `DetailView`.
 6. Creați o pagină de adăugare pentru modelul `Task` la adresa 
