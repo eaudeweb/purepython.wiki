@@ -10,6 +10,7 @@ Prezentările vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă
 6. [Noțiune introductive Django](https://goo.gl/51PP2S)
 7. [Basic Django](https://goo.gl/nQmmib)
 8. [Django authentication](https://goo.gl/btzVom)
+9. [Testare automată](https://goo.gl/C9yjCY)
 
 **Documentație proiect curs: [Mini documentație](https://goo.gl/dkZZc4)**
 
@@ -26,8 +27,8 @@ Exercițiile vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
 4. [Exerciții modele Django](./Exercitii/Exercitii-modele.md)
 5. [Exerciții views Django](./Exercitii/Exercitii-views.md)
 6. [Exerciții views Django 2](./Exercitii/Exercitii-views-forms.md)
-7. [Exerciții_Django_custom](./Exercitii/Exercitii-Django-custom.md)
-
+7. [Exerciții Django custom](./Exercitii/Exercitii-Django-custom.md)
+8. [Exerciții testare](./Exercitii/Exercitii-testare.md)
 ## Evaluare
 
 Temele vor apărea aici, pe rând, pe măsură ce sunt anunțate la clasă.
