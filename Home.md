@@ -29,6 +29,8 @@ Exercițiile vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
 6. [Exerciții views Django 2](./Exercitii/Exercitii-views-forms.md)
 7. [Exerciții Django custom](./Exercitii/Exercitii-Django-custom.md)
 8. [Exerciții testare](./Exercitii/Exercitii-testare.md)
+
+
 ## Evaluare
 
 Temele vor apărea aici, pe rând, pe măsură ce sunt anunțate la clasă.
@@ -56,7 +58,8 @@ Temele vor apărea aici, pe rând, pe măsură ce sunt anunțate la clasă.
 Marți, 19 decembrie 2017 ora 23:59**
 3. [Proiect inițial](./Evaluare/Proiect/Proiect-inițial.md)
 4. [Etapa pre-hackathon](./Evaluare/Proiect/Primele-view-uri.md)
-
+5. [Pizza](https://goo.gl/D1iag7)
+6. [Locaţie Hackaton](https://www.google.ro/maps/place/Eau+de+Web/@44.4656761,26.0803745,17z/data=!4m5!3m4!1s0x40b2021b499f3bfb:0xfc73471ea7cf8a74!8m2!3d44.4661158!4d26.0823852)
 ## Rezultate
 
 1. Rezultate tema 1: [spreadsheet](https://goo.gl/fDPtFR)
@@ -64,7 +67,7 @@ Marți, 19 decembrie 2017 ora 23:59**
 3. Rezultate tema 3: [spreadsheet](https://goo.gl/4SHNxq)
 4. Rezultate test: [ambele serii](https://goo.gl/DMwfLP)
 
-**Hackathon: Sâmbătă, 13 ianuarie 2018**
+**Hackathon: Sâmbătă, 13 ianuarie 2018, ora 9:00**
 
 **Examen grilă: Miercuri, 10 ianuarie 2018, ora 9:00**
 
