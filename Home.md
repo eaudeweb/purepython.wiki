@@ -60,6 +60,8 @@ Marți, 19 decembrie 2017 ora 23:59**
 4. [Etapa pre-hackathon](./Evaluare/Proiect/Primele-view-uri.md)
 5. [Pizza](https://goo.gl/D1iag7)
 6. [Locaţie Hackaton](https://www.google.ro/maps/place/Eau+de+Web/@44.4656761,26.0803745,17z/data=!4m5!3m4!1s0x40b2021b499f3bfb:0xfc73471ea7cf8a74!8m2!3d44.4661158!4d26.0823852)
+7. [Feedback curs](https://goo.gl/forms/czq3x1V5xu5Bv6772)
+
 ## Rezultate
 
 1. Rezultate tema 1: [spreadsheet](https://goo.gl/fDPtFR)
