@@ -67,7 +67,9 @@ Marți, 19 decembrie 2017 ora 23:59**
 1. Rezultate tema 1: [spreadsheet](https://goo.gl/fDPtFR)
 2. Rezultate tema 2: [spreadsheet](https://goo.gl/etefPS)
 3. Rezultate tema 3: [spreadsheet](https://goo.gl/4SHNxq)
+4. Rezultate tema 4: [spreadsheet](https://goo.gl/oQnkpV)
 4. Rezultate test: [ambele serii](https://goo.gl/DMwfLP)
+5. <span style="color:red; font-weight:bold">Rezultate finale:</span> [spreadsheet](https://goo.gl/b7is6n)
 
 **Hackathon: Sâmbătă, 13 ianuarie 2018, ora 9:00**
 
