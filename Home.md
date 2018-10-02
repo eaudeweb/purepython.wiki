@@ -14,11 +14,12 @@ Exercițiile vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
 
 ## Link-uri utile
 
-1. [Cloud 9]()
-2. [Documentație Git](https://git-scm.com/documentation)
-3. [Documentație Python](https://docs.python.org/2/)
-4. [Documentație Django](https://docs.djangoproject.com/en/1.11/)
-5. [Tool pentru vizualizarea execuției unui program](http://www.pythontutor.com/visualize.html)
+1. [Cloud 9](https://c9.io/awp2018)
+1. [Instrucțiuni creare cont + workspace cloud9](./Utile/InstrucțiuniCloud9.md)
+1. [Documentație Git](https://git-scm.com/documentation)
+1. [Documentație Python](https://docs.python.org/2/)
+1. [Documentație Django](https://docs.djangoproject.com/en/1.11/)
+1. [Tool pentru vizualizarea execuției unui program](http://www.pythontutor.com/visualize.html)
 
 ## Adrese de contact
 
