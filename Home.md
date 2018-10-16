@@ -2,7 +2,8 @@
 
 Prezentările vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
 
-1. [Desfășurare disciplină](https://goo.gl/5do15n)
+1. [Desfășurare disciplină + Introducere](https://goo.gl/5do15n)
+2. [Operații de bază](https://goo.gl/FJcJ3T)
 
 **Pentru informații detaliate: [Suport de curs](./Cursuri/Cursuri.md)**
 
@@ -11,6 +12,7 @@ Prezentările vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă
 Exercițiile vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
 
 1. [Exerciții introductive](./Exercitii/Exerciții-introductive.md)
+2. [Exerciții operații de bază](./Exercitii/Exerciții-operații-de-bază.md)
 
 ## Link-uri utile
 
