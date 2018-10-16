@@ -14,6 +14,18 @@ Exercițiile vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
 1. [Exerciții introductive](./Exercitii/Exerciții-introductive.md)
 2. [Exerciții operații de bază](./Exercitii/Exerciții-operații-de-bază.md)
 
+## Teme
+Instrucțiuni rezolvare temă:
+* Scrieți rezolvarea în fișierul atașat.
+* Nu modificați liniile de cod deja scrise în fișierul atașat!
+* Creați o arhivă **nume_prenume_temax** cu toate fișierele din tema respectivă.
+* Trimiteți arhiva la curspython@eaudeweb.ro cu subiectul **Nume Prenume Tema X**.
+*  **Nu sunt punctate temele cu erori de interpretare.**
+
+1. [Tema 1](https://goo.gl/vfeg9X) - utilizaţi în rezolvarea exerciţiilor fişierele: 
+   [ids.txt](https://goo.gl/wz6CgR) şi 
+   [words.txt](https://goo.gl/PuV6hg) - **Termen limită: Marți, 23.10.2018 ora 23:59**
+
 ## Link-uri utile
 
 1. [Cloud 9](https://c9.io/awp2018)
