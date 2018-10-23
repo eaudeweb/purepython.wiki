@@ -26,6 +26,8 @@ Instrucțiuni rezolvare temă:
    [ids.txt](https://goo.gl/wz6CgR) şi 
    [words.txt](https://goo.gl/PuV6hg) - **Termen limită: Marți, 23.10.2018 ora 23:59**
 
+   <span style="color:red">La exercițiul 5 data trebuia să fie în anul 2018. Puteți să o modificați. Ne scuzați pentru greșeală</span>.
+
 ## Link-uri utile
 
 1. [Cloud 9](https://c9.io/awp2018)
