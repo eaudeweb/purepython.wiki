@@ -1,3 +1,5 @@
+**Examen pe calculator din Python - 7 Noiembrie 2018, ora 9:00 AM**
+
 ## Cursuri
 
 Prezentările vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
@@ -31,6 +33,8 @@ Instrucțiuni rezolvare temă:
    ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) **La exercițiul 5 data trebuia să fie în anul 2018. 
     Puteți să o modificați. Ne scuzați pentru greșeală.**
 
+## Examene
+1. **Examen pe calculator din Python - 7 Noiembrie 2018, ora 9:00 AM** 
 ## Link-uri utile
 
 1. [Cloud 9](https://c9.io/awp2018)
