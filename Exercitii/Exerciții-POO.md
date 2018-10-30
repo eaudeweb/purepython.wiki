@@ -10,7 +10,7 @@ al persoanei salariul pe care aceasta îl are.
     b)  În afara clasei, scrieți o funcție `student_factory` care primește o listă de tupluri. Fiecare tuplu este 
 o pereche de forma *(nume, vârstă)*. Funcția întoarce o listă de obiecte de tip **Student** inițializate cu valorile primite.
     
-    c) Scrieți o altă funcție care primește o listă de obiecte **Student** și întoarce vârstele studențiilor al căror nume se termină în 'escu', sortate crescător.
+    c) Scrieți o altă funcție care primește o listă de obiecte **Student** și întoarce vârstele studenților al căror nume se termină în 'escu', sortate crescător.
 
 4. Creați clasa **SpecialBankAccount** derivată din **BankAccount** care permite ajungerea la un sold negativ (descoperire de cont). Aceasta va avea un atribut `overdraft` care specifică suma maximă care se poate retrage în plus față de debitul contului. Metoda de extragere va afișa un mesaj de genul _"Creditul maxim a fost atins."_ dacă se încearcă extragerea unei sume mai mari. Pentru a testa funcția implementată, creați o nouă metodă `make_shopping()` pe clasa **Person** prin intermediul căreia o persoane poate face cumpărături de o anumită sumă de bani.
 
