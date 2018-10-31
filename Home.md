@@ -35,6 +35,8 @@ Instrucțiuni rezolvare temă:
    ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) **La exercițiul 5 data trebuia să fie în anul 2018. 
     Puteți să o modificați. Ne scuzați pentru greșeală.**
 
+2. [Tema 2](https://goo.gl/Nw8SNM) - **Termen limită: Marți, 13.11.2018 ora 23:59**
+
 ## Examene
 1. **Examen pe calculator din Python - 7 Noiembrie 2018, ora 9:00 AM** 
 ## Link-uri utile
