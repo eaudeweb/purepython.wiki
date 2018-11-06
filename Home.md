@@ -42,6 +42,7 @@ Instrucțiuni rezolvare temă:
 
 ## Rezultate
 1. [Tema 1](https://goo.gl/TxupbW)
+
 ## Link-uri utile
 
 1. [Cloud 9](https://c9.io/awp2018)
