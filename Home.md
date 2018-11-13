@@ -37,6 +37,8 @@ Instrucțiuni rezolvare temă:
 
 2. [Tema 2](https://goo.gl/Nw8SNM) - **Termen limită: Marți, 13.11.2018 ora 23:59**
 
+3. [Tema 3](./Evaluare/Teme/Tema-3.md) -- **Termen limită: Marți, 20.11.2018 ora 23:59**
+
 ## Examene
 1. **Examen pe calculator din Python - 7 Noiembrie 2018, ora 9:00 AM**
 
