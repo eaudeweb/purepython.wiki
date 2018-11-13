@@ -8,6 +8,7 @@ Prezentările vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă
 2. [Operații de bază](https://goo.gl/FJcJ3T)
 3. [Noțiuni specifice](https://goo.gl/Y8adwc)
 4. [Programare orientată obiect](https://goo.gl/QqLYhH)
+5. [Web basics](https://goo.gl/WA8QEX)
 
 **Pentru informații detaliate: [Suport de curs](./Cursuri/Cursuri.md)**
 
