@@ -15,7 +15,7 @@ string (moneda). Această funție va folosi cursurile expuse de BNR în fișieru
 
 Pentru a obține un format frumos al datelor la acest exercițiu, printați dicționarul în următorul mod:
     
-    for judet, populatie in dictionar_returnat.iteritems():
+    for populatie, judet in dictionar_returnat.iteritems():
         print u"{}: {}".format(judet, populatie.replace("&", "").strip("0."))
 
 Link-uri utile:
