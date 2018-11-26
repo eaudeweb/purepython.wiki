@@ -1,4 +1,4 @@
-**Examen pe calculator din Python - 7 Noiembrie 2018, ora 9:00 AM**
+**Trimis schemă proiect - 16 Decembrie 2018, ora 23:59 AM**
 
 ## Cursuri
 
@@ -9,6 +9,7 @@ Prezentările vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă
 3. [Noțiuni specifice](https://goo.gl/Y8adwc)
 4. [Programare orientată obiect](https://goo.gl/QqLYhH)
 5. [Web basics](https://goo.gl/WA8QEX)
+6. [Noțiuni introductive Django](https://goo.gl/fueVmh)
 
 **Pentru informații detaliate: [Suport de curs](./Cursuri/Cursuri.md)**
 
@@ -20,6 +21,7 @@ Exercițiile vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
 2. [Exerciții operații de bază](./Exercitii/Exerciții-operații-de-bază.md)
 3. [Exerciții Noțiuni specifice](./Exercitii/Exerciții-noțiuni-specifice.md)
 4. [Exerciții Programare orientată obiect](./Exercitii/Exerciții-POO.md)
+5. [Exerciții Noțiuni introductive Django](./Exercitii/Exercitii-modele.md)
 
 ## Teme
 Instrucțiuni rezolvare temă:
@@ -39,6 +41,17 @@ Instrucțiuni rezolvare temă:
 2. [Tema 2](https://goo.gl/Nw8SNM) - **Termen limită: Marți, 13.11.2018 ora 23:59**
 
 3. [Tema 3](./Evaluare/Teme/Tema-3.md) - **Termen limită: Marți, 20.11.2018 ora 23:59**
+
+## Proiect
+
+**Termen limită stabilit echipe de 3-4 membri: Miercuri, 5 decembrie 2018, ora 09:00 **
+
+1. [Cerințe proiect](./Evaluare/Proiect/Cerințe-și-idei-proiect.md)
+2. [Descriere proiect](./Evaluare/Proiect/Descriere-proiect.md) **Termen limită: 
+Duminică, 16 decembrie 2018 ora 23:59**
+3. [Proiect inițial](./Evaluare/Proiect/Proiect-inițial.md)
+4. [Etapa pre-hackathon](./Evaluare/Proiect/Primele-view-uri.md)
+5. [Poll dată Hackaton](https://doodle.com/poll/cru9tc7azehryk7q)
 
 ## Examene
 1. **Examen pe calculator din Python - 7 Noiembrie 2018, ora 9:00 AM**
