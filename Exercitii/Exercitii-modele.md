@@ -1,18 +1,25 @@
 # Exerciții Django models
 
-1. Implementați modelul `Task` conform documentației. Utilzați `DateField`, 
-`DateTimeField`, `choices=`.
+1. Implementați modelul `Comment` conform schemei.
 	
 ```
- * title - tip CHAR, obligatoriu
- * description - tip TEXT, opțională
- * deadline - tip DATETIME, opțional
- * category - tip CHOICE (variante disponibile: Mandatory, Nice to have, Urgent, ș.a.m
-.d.)
- * group - tip FK, obligatoriu
- * responsible - tip FK, opțional
+ * text - tip Char, obligatoriu
+ * post - tip ForeignKey - Post, obligatoriu
+ * created_by - tip ForeignKey - User, obligatoriu
  * created și updated - tip DATETIME, adăugate automat
 ```
+2. Implementați modelul `Country` conform schemei.
+```
+ * code - tip Char, Primary Key, obligatoriu
+ * name - tip Char, obligatoriu
+```
+3. Adăugați modelului `UserProfile` o cheie străină către `Country`, opțională.
+4. Creați o migrare pentru schimbările făcute și aplicați-o.
+5. Înregistrați modelele în interfața de administrare și adăugați 2-3 rânduri pentru fiecare model.
+6. Realizați o pagină de vizualizare a Profilului de utilizator ( nu este necesar să adăugați UserProfile în
+context, acesta se găsește în user.userprofile, iar user se trimite în template automat).
+Pagina trebuie să conțină afișate toate datele despre utilizatorul respectiv ( nume complet, data de naștere și țara sa).
+7. Afișati pe pagina de detaliu a unei postări toate comentariile de la postarea respectivă.
+Comentariile vor fi afișate sub un h4 `Comments`, vor fi sortate de la cel mai recent la cel mai vechi și
+vor fi afișate pentru fiecare comentariu textul comentariului, utilizatorului care a comentat și data la care a fost postat comentariul.
 
-2. Creați o migrare pentru modelul `Task` și aplicați-o.
-3. Înregistrați modelul în interfața de administrare.
