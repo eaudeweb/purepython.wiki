@@ -1,10 +1,9 @@
 ## Cerințe proiect
 
 1. Alegerea unei teme și stabilirea unor obiective clare.
-2. Minim 5 modele (tabele în baza de date) și minim 2 relații one-to-many sau many-to-many.
+2. Minim 4 modele și minim 2 relații one-to-many sau many-to-many.
 3. Class-based views.
-4. Automated testing coverage - minim 50%.
-5. Includerea unor elemente de design (bootstrap).
+4. Includerea unor elemente de design (bootstrap).
 
 ## Idei teme proiect
 
