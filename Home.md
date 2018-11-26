@@ -21,7 +21,7 @@ Exercițiile vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
 2. [Exerciții operații de bază](./Exercitii/Exerciții-operații-de-bază.md)
 3. [Exerciții Noțiuni specifice](./Exercitii/Exerciții-noțiuni-specifice.md)
 4. [Exerciții Programare orientată obiect](./Exercitii/Exerciții-POO.md)
-5. [Exerciții Noțiuni introductive Django](./Exercitii/Exerciții-modele.md)
+5. [Exerciții Noțiuni introductive Django](./Exercitii/Exercitii-modele.md)
 
 ## Teme
 Instrucțiuni rezolvare temă:
