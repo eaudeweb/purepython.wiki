@@ -58,6 +58,7 @@ Duminică, 16 decembrie 2018 ora 23:59**
 
 ## Rezultate
 1. [Tema 1](https://goo.gl/TxupbW)
+2. [Tema 2](https://goo.gl/Tys7Jw)
 1. [Test Python](https://goo.gl/uHPnHd)
 
 [Rezultate finale](https://goo.gl/qjp9MA)
