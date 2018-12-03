@@ -10,7 +10,7 @@ Prezentările vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă
 4. [Programare orientată obiect](https://goo.gl/QqLYhH)
 5. [Web basics](https://goo.gl/WA8QEX)
 6. [Noțiuni introductive Django](https://goo.gl/fueVmh)
-7. [Basic Django](https://goo.gl/RGYJJC)
+7. [Basic Django](https://goo.gl/FCrRqK)
 
 **Pentru informații detaliate: [Suport de curs](./Cursuri/Cursuri.md)**
 
