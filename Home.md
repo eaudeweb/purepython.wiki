@@ -10,6 +10,7 @@ Prezentările vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă
 4. [Programare orientată obiect](https://goo.gl/QqLYhH)
 5. [Web basics](https://goo.gl/WA8QEX)
 6. [Noțiuni introductive Django](https://goo.gl/fueVmh)
+7. [Basic Django](https://goo.gl/RGYJJC)
 
 **Pentru informații detaliate: [Suport de curs](./Cursuri/Cursuri.md)**
 
@@ -22,6 +23,7 @@ Exercițiile vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
 3. [Exerciții Noțiuni specifice](./Exercitii/Exerciții-noțiuni-specifice.md)
 4. [Exerciții Programare orientată obiect](./Exercitii/Exerciții-POO.md)
 5. [Exerciții Noțiuni introductive Django](./Exercitii/Exercitii-modele.md)
+6. [Exerciții views Django](./Exercitii/Exercitii-views.md)
 
 ## Teme
 Instrucțiuni rezolvare temă:
@@ -52,9 +54,11 @@ Duminică, 16 decembrie 2018 ora 23:59**
 3. [Proiect inițial](./Evaluare/Proiect/Proiect-inițial.md)
 4. [Etapa pre-hackathon](./Evaluare/Proiect/Primele-view-uri.md)
 5. [Poll dată Hackaton](https://doodle.com/poll/cru9tc7azehryk7q)
+6. [Echipe Hackaton](https://goo.gl/RGYJJC)
 
 ## Examene
 1. **Examen pe calculator din Python - 7 Noiembrie 2018, ora 9:00 AM**
+2. [Poll dată examen grilă Django](https://doodle.com/poll/figaf3qg2vr5i4ns)
 
 ## Rezultate
 1. [Tema 1](https://goo.gl/TxupbW)
