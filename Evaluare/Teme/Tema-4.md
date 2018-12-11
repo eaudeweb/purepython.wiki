@@ -1,17 +1,8 @@
-1. Creați un proiect Django și o aplicație.
-2. Creați structura bazei de date conform documentației. Modelul `User` va fi preluat 
-din `django.contrib.auth.models`.
-3. Creați o pagină inițială în care sunt prezentate toate grupurile din baza de date. 
-Se va utiliza `ListView`.
-4. Creați o pagină de detaliu pentru modelul `Group` la adresa `/group/(?P<pk>[0-9]+)/$`. Se va utiliza `DetailView`.
-5. Creați o pagină de detaliu pentru modelul `Task` la adresa 
-`/group/(?P<pk_group>[0-9]+)/task/(?P<pk_task>[0-9]+)/$`. Se va utiliza `DetailView`.
-6. Creați o pagină de adăugare pentru modelul `Task` la adresa 
-`/group/(?P<pk>[0-9]+)/task/add/$`. Se va utiliza `CreateView`.
-7. Creați o pagină de editare pentru modelul `Task` la adresa 
-`/group/(?P<pk_group>[0-9]+)/task/(?P<pk_task>[0-9]+)/edit/$`. Se va utiliza `UpdateView`.
-8. Creați o pagină de ștergere pentru modelul `Task` la adresa 
-`/group/(?P<pk_group>[0-9]+)/task/(?P<pk_task>[0-9]+)/delete/$`. Se va utiliza `DeleteView`.
-9. Stilizați interfața. Puteți utiliza stiluri din [Bootstrap](https://getbootstrap.com). 
-Pentru a realiza legăturile dintre pagini utilizați tag-ul `url`.
+1. Lucrați pe ultima versiune a aplicației de la curs.
+2. Creați o pagină de editare a profilului de utilizator. Câmpurile editabile vor fi: data de naștere, numele și
+prenumele, e-mail-ul și țara acestora. Atenție! Numele, prenumele și e-mail-ul se află în modelul User, iar e-mail-ul și țara se află în modelul UserProfile.
+3. Creați o pagină de editare a unui comentariu, conform modelului de la curs pentru postări. Adăugați butoane de editare pentru fiecare comentariu.
+4. Implementați funcționalitatea de Send friend request. Pentru aceasta, adăugați utilizatorul cerut la lista `friend_requests` a utilizatorului curent (utilizatorul autentificat). Adăugați link-ul în locul potrivit în template-ul `userprofile.html`.
+5. Trimiteți pe e-mailul cursului tot proiectul într-o arhivă cu numele vostru.
+
 
