@@ -10,4 +10,4 @@ proiect. Folosiți clasa `CreateView`. Adăugați un link de creare pentru o pos
 link este vizibil doar utilizatorilor autentificați.
 4. Realizați o pagină de ștergere pentru modelul `Comment`conform modelului din
 proiect. Folosiți clasa `Delete`. Pentru utilizatorii care au creat comentariile, adăugați un buton de ștergere pentru acestea.
-5. Implementați funcția de "unfriend" conform modelului din curs. Pentru funcția de unfriend, trebuie eliminat utilizatorul curent din lista friend_requests a utilizatorului care a făcut cererea.
+5. Implementați funcția de "unfriend" conform modelului din curs. Pentru funcția de unfriend, trebuie eliminati ambii utilizatori din listele `friends`.
