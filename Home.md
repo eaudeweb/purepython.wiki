@@ -11,6 +11,7 @@ Prezentările vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă
 5. [Web basics](https://goo.gl/WA8QEX)
 6. [Noțiuni introductive Django](https://goo.gl/fueVmh)
 7. [Basic Django](https://goo.gl/FCrRqK)
+8. [Django forms](https://goo.gl/vrgnju)
 
 **Pentru informații detaliate: [Suport de curs](./Cursuri/Cursuri.md)**
 
@@ -24,6 +25,7 @@ Exercițiile vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
 4. [Exerciții Programare orientată obiect](./Exercitii/Exerciții-POO.md)
 5. [Exerciții Noțiuni introductive Django](./Exercitii/Exercitii-modele.md)
 6. [Exerciții views Django](./Exercitii/Exercitii-views.md)
+7. [Exercitii forms Django](./Exercitii/Exercitii-views-forms.md)
 
 ## Teme
 Instrucțiuni rezolvare temă:
@@ -43,6 +45,8 @@ Instrucțiuni rezolvare temă:
 2. [Tema 2](https://goo.gl/Nw8SNM) - **Termen limită: Marți, 13.11.2018 ora 23:59**
 
 3. [Tema 3](./Evaluare/Teme/Tema-3.md) - **Termen limită: Marți, 20.11.2018 ora 23:59**
+
+4. [Tema 4](./Evaluare/Teme/Tema-4.md) - **Termen limită: Marți, 18.11.2018 ora 23:59**
 
 ## Proiect
 
