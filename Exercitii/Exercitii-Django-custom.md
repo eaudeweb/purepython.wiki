@@ -1,11 +1,18 @@
-# Exerciții Django advanced
+# Exerciții Django auth
+1.
+     git reset --hard
+     git pull
 
-1. Actualizați structura bazei de date.
-2. Implementați o validare suplimentară pentru titlul unui `Task`. Acesta trebuie să 
-conțină cuvântul "Task", case-insensitive (se acceptă și task, Task, TASK etc.) 
-Afișați mesaje de eroare la completarea formularului dacă nu se respectă condiția.
-3. Afișați pe prima pagină grupurile utilizatorului autentificat.
-4. Precompletați câmpul de grup din formularul de adăugare a unui task.
-5. Marcați câmpul grup ca `readonly` din formularul de editare al unui task.
-6. Verificați ca un utilizator să nu poată accesa pagina unui grup unde nu are acces.
+2. Actualizați structura bazei de date. (python manage.py migrate)
+2. Implementați funcționalitatea de logout. Adaugați url-ul în meniul de navigare.
+3. Adăgați decoratorul login_required sau mixin-ul LoginRequiredMixin (în funcție de tipul view-ului) pentru:
+  - crearea/actualizarea/ștergerea unei postări
+  - crearea/actualizarea/ștergerea unui comentariu
+  - vizualizarea unui profil/editarea profilului
+  - toate view-urile folosite pentru funcționalitatea de friends
+4. Pe pagina post_detail, afișați formularul pentru crearea unui comentariu numai pentru un utilizator autentificat.
+5. Afișați link-ul către pagina `Admin` numai pentru administratori. (user.is_superuser)
+6. Afisați detaliile unui profil numai pentru prietenii acestuia.
+7. Treceți prin toată aplicația și corectați orice inconsistențe au mai rămas (butoane afișate pentru utilizatorii greșiți etc.)
+
 
