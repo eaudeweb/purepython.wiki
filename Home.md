@@ -1,4 +1,6 @@
-**Trimis schemă proiect - 16 Decembrie 2018, ora 23:59 AM**
+**Hackathon: Sâmbătă, 12 ianuarie 2019, ora 9:00**
+
+**Examen grilă: Miercuri, 16 ianuarie 2019, ora 9:00**
 
 ## Cursuri
 
@@ -12,6 +14,7 @@ Prezentările vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă
 6. [Noțiuni introductive Django](https://goo.gl/fueVmh)
 7. [Basic Django](https://goo.gl/FCrRqK)
 8. [Django forms](https://goo.gl/vrgnju)
+9. [Django authentication](https://goo.gl/NmvxkS)
 
 **Pentru informații detaliate: [Suport de curs](./Cursuri/Cursuri.md)**
 
@@ -26,6 +29,7 @@ Exercițiile vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
 5. [Exerciții Noțiuni introductive Django](./Exercitii/Exercitii-modele.md)
 6. [Exerciții views Django](./Exercitii/Exercitii-views.md)
 7. [Exercitii forms Django](./Exercitii/Exercitii-views-forms.md)
+8. [Exerciții Django auth](./Exercitii/Exercitii-Django-custom.md)
 
 ## Teme
 Instrucțiuni rezolvare temă:
@@ -49,6 +53,7 @@ Instrucțiuni rezolvare temă:
 4. [Tema 4](./Evaluare/Teme/Tema-4.md) - **Termen limită: Marți, 18.11.2018 ora 23:59**
 
 ## Proiect
+**Hackathon: Sâmbătă, 12 ianuarie 2019, ora 9:00**
 
 **Termen limită stabilit echipe de 3-4 membri: Miercuri, 5 decembrie 2018, ora 09:00**
 
@@ -63,6 +68,7 @@ Duminică, 16 decembrie 2018 ora 23:59**
 ## Examene
 1. **Examen pe calculator din Python - 7 Noiembrie 2018, ora 9:00 AM**
 2. [Poll dată examen grilă Django](https://doodle.com/poll/figaf3qg2vr5i4ns)
+3. **Examen grilă Django: Miercuri, 16 ianuarie 2019, ora 9:00 AM**
 
 ## Rezultate
 1. [Tema 1](https://goo.gl/TxupbW)
