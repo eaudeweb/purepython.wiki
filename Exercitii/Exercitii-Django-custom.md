@@ -1,7 +1,9 @@
 # Exerciții Django auth
 1.
+
      git reset --hard
      git pull
+
 
 2. Actualizați structura bazei de date. (python manage.py migrate)
 3. Implementați funcționalitatea de logout. Adaugați url-ul în meniul de navigare.
