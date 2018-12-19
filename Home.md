@@ -1,4 +1,6 @@
-**Hackathon: Sâmbătă, 12 ianuarie 2019, ora 9:00**
+**Hackathon: Sâmbătă, 12 ianuarie 2019, ora 9:00.**
+
+**Vă rog să trimiteți pe adresa cursului numele contului vostru de github.**
 
 **Examen grilă: Miercuri, 16 ianuarie 2019, ora 9:00**
 
