@@ -1,19 +1,7 @@
 ## Exerciții testare automată
 
-1. Implementați funcția `is_palindrome(s)` care testează dacă șirul de caractere `s` 
-este palindrom (are aceeași formă dacă e citit de la stânga la dreapta sau de la dreapta 
-la stânga, de exemplu: _radar_, _elevele_, _123321_). Folosind `unittest`, scrieți o 
-suită de teste pentru această funcție. Suita trebuie să includă cel puțin două teste 
-**Right** și un test **Boundry**.
+1. Scrieți un test pentru `PostCreateView`. Verificați dacă postarea este creată în urma cererii.
 
-2. Scrieți un test pentru `CreateView`. Folosiți `self.client.post()` pentru a 
-transimite un JSON cu datele din formular. Verificați că obiectul există în baza de 
-date. Folosiți `objects.exists()`.
+2. Scrieți un test pentru `CommentDeleteView`. Verificați dacă este șters comentariul în urma cererii.
 
-3. Scrieți un test pentru `UpdateView`. Folosiți `self.client.post()` pentru a 
-transimite un JSON cu datele din formular. Verificați că obiectul există în baza de 
-date și și-a modificat atributele după update. Folosiți `obj.refresh_from_db()`.
-
-4. Scrieți un test pentru `UpdateView`. Folosiți `self.client.post()` pentru a 
-transimite un JSON cu datele din formular. Verificați că obiectul există în baza de 
-date și și-a modificat atributele după update.
+3. Scrieți un test pentru funcția de `Unfriend`. Verificați ca utilizatorii să fie eliminați din ambele liste de prieteni.
