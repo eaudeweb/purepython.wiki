@@ -17,6 +17,7 @@ Prezentările vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă
 7. [Basic Django](https://goo.gl/FCrRqK)
 8. [Django forms](https://goo.gl/vrgnju)
 9. [Django authentication](https://goo.gl/NmvxkS)
+10. [Django tests](https://goo.gl/Uu4hxa)
 
 **Pentru informații detaliate: [Suport de curs](./Cursuri/Cursuri.md)**
 
@@ -32,6 +33,7 @@ Exercițiile vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
 6. [Exerciții views Django](./Exercitii/Exercitii-views.md)
 7. [Exercitii forms Django](./Exercitii/Exercitii-views-forms.md)
 8. [Exerciții Django auth](./Exercitii/Exercitii-Django-custom.md)
+9. [Exerciții testare](./Exercitii/Exercitii-testare.md)
 
 ## Teme
 Instrucțiuni rezolvare temă:
@@ -66,6 +68,9 @@ Duminică, 16 decembrie 2018 ora 23:59**
 4. [Etapa pre-hackathon](./Evaluare/Proiect/Primele-view-uri.md)
 5. [Poll dată Hackaton](https://doodle.com/poll/cru9tc7azehryk7q)
 6. [Echipe Hackaton](https://goo.gl/RGYJJC)
+7. [Pizza](https://goo.gl/jonY7T)
+8. [Locaţie Hackaton](https://www.google.ro/maps/place/Eau+de+Web/@44.4656761,26.0803745,17z/data=!4m5!3m4!1s0x40b2021b499f3bfb:0xfc73471ea7cf8a74!8m2!3d44.4661158!4d26.0823852)
+
 
 ## Examene
 1. **Examen pe calculator din Python - 7 Noiembrie 2018, ora 9:00 AM**
