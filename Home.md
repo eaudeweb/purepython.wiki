@@ -84,6 +84,7 @@ Duminică, 16 decembrie 2018 ora 23:59**
 4. [Tema 4](https://goo.gl/wqWteZ)
 
 1. [Test Python](https://goo.gl/uHPnHd)
+2. [Rezultate Test Django](https://goo.gl/GmwYRZ)
 
 [Rezultate finale](https://goo.gl/qjp9MA)
 
