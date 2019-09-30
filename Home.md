@@ -17,7 +17,6 @@ Instrucțiuni trimitere rezolvare :
 
 1. [Exerciții introductive](./Exercitii/Exerciții-introductive.md)
 
-
 ## Link-uri utile
 
 1. [Documentație Git](https://git-scm.com/documentation)
