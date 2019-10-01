@@ -10,7 +10,7 @@ Acest lucru este obținut prin folosirea de cuvinte în locul semnelor (de exemp
 Exemplu:
 
     # Write your code below!
-    print "Welcome to Python!"
+    print("Welcome to Python!")
 
 ## Lucrul cu interpretorul
 
@@ -53,7 +53,7 @@ Se executa hello.py cu argumentul `user`. Nu sunt necesari pași suplimentari pe
     # modului sys este util pentru accesarea variabilelor
     import sys
 
-    print 'Hello, ', sys.argv[1]
+    print('Hello, ', sys.argv[1])
     # Argumentele primite se gasesc in sys.argv[index]
     # sys.argv[0] este numele scriptului si poate fi ignorat in acest caz
     # sys.argv[1] este următorul argument primit
@@ -203,7 +203,7 @@ Lungimea unui șir o aflăm cu functia `len()`.
     >>> len("Iulia")
     5
 
-Alte [funcţii utile](https://docs.python.org/2/library/stdtypes.html) cu stringuri.
+Alte [funcţii utile](https://docs.python.org/3.7/library/stdtypes.html) cu stringuri.
 
 Putem construi string-uri folosind operatorul `%`, asemănător funcțiilor `printf` și `sprintf` din biblioteca standard C:
 
@@ -380,12 +380,12 @@ Folosim:
 
 Instrucțiunea `print` afișează mesaje la standard output. Putem afișa valoarea oricărei expresii:
 
-    >>> print 1 + 1
+    >>> print(1 + 1)
     2
-    >>> print "hello world"
+    >>> print("hello world")
     'hello world'
     >>> a = 10
-    >>> print a
+    >>> print(a)
     10
 
 ## Funcții
@@ -409,7 +409,7 @@ Corpul unei funcții se scrie indentat.
     ...    """Afiseaza seria Fibonacci pana la n."""
     ...    a, b = 1, 1
     ...    while a < n:
-    ...        print a
+    ...        print(a)
     ...        a, b = b, a + b
     >>> fibonacci
     <function fibonacci at 0x0000000001ECBAC8>
@@ -440,13 +440,13 @@ Funcțiile pot să returneze și o valoare. Mai jos este un exemplu cu afișarea
 
 #### Exemplu
 
-    >>> print fibonacci(0)
+    >>> print(fibonacci(0))
     None
 
 Funcțiile pot fi folosite în orice expresie (cum am văzut în exemplul anterior), sau apelate dintr-o altă funcție:
 
     >>> def print_fibonacci(n):
-    ...    print "Al", n, "-lea numar Fibonacci este", fibonacci2(n)
+    ...    print("Al", n, "-lea numar Fibonacci este", fibonacci2(n))
     >>> print_fibonacci(5)
     Al 5 -lea numar Fibonacci este 5
 
@@ -461,7 +461,7 @@ Să pornim de la următorul exemplu:
     ...    return y
     >>> inc(5)
     6
-    >>> print x, y
+    >>> print(x, y)
     0 0
 
 Variabilele declarate într-o funcție și argumentele acesteia, sunt numite **variabile locale** funcției. Variabilele definite la nivel global sunt numite **variabile globale**. Într-o funcție, putem să folosim valorile variabilelor globale:
@@ -489,12 +489,12 @@ Variabilele globale pot fi modificate la nivel global. Însă, pentru a putea fi
 După cum am văzut în secțiunea precedentă, funcțiile pot primi argumente. Pentru funcția `fibonacci(n)`, `n` este un argument. Mai jos sunt câteva exemple de funcții (fără argumente, cu mai multe argumente).
 
     >>> def printeaza_fara_argument():
-    ...    print "Aceasta functie nu primeste argumente."
+    ...    print("Aceasta functie nu primeste argumente.")
     >>> printeaza_fara_argument()
     Aceasta functie nu primeste argumente.
 
     >>> def printeaza_trei_argumente(arg1, arg2, arg3):
-    ...    print "Argumentele pe care functia le-a primit, sunt in ordine: ", arg1, arg2, arg3
+    ...    print("Argumentele pe care functia le-a primit, sunt in ordine: ", arg1, arg2, arg3)
     >>> printeaza_trei_argumente(1, "doi", 1 + 2)
     Argumentele pe care functia le-a primit, sunt in ordine:  1 doi 3
 
@@ -503,7 +503,7 @@ După cum am văzut în secțiunea precedentă, funcțiile pot primi argumente. 
 Unele argumentele pot să aibă și valori implicite. Acest lucru le face practic opționale, deoarece Python va folosi valoarea implicită atunci când nu primește o altă valoare pentru acel argument.
 
     >>> def incrementeaza(x, cu_cat=1):
-    ...    print x + cu_cat
+    ...    print(x + cu_cat)
     >>> incrementeaza(10)
     11
     >>> incrementeaza(10, 5)
@@ -546,9 +546,9 @@ Niciun argument nu poate primi o valoare mai mult de o dată.
 `*args` și `**kwargs` ne permit să trimitem un număr variabil de parametri unei funcții.
 
     >>> def printeaza_argumente_variabile(arg1, *args):
-    ...    print "primul argument: ", arg1
+    ...    print("primul argument: ", arg1)
     ...    for arg in args:    # ia pe rand fiecare valoare din lista args
-    ...        print "un alt argument din *args: ", arg
+    ...        print("un alt argument din *args: ", arg)
  
     >>> printeaza_argumente_variabile(1, "ana", "are", "mere")
     primul argument:  1
@@ -569,7 +569,7 @@ Niciun argument nu poate primi o valoare mai mult de o dată.
     >>> def printeaza_argumente_variabile(**kwargs):
     ...    if kwargs is not None:
     ...        for key, value in kwargs.iteritems():
-    ...            print key, " == ", value
+    ...            print(key, " == ", value)
  
     >>> printeaza_argumente_variabile(prenume="Ion", nume="Popescu")
     nume  ==  Popescu

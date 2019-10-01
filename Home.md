@@ -19,6 +19,7 @@ Instrucțiuni trimitere rezolvare :
 
 ## Link-uri utile
 
+1. [Instalare Python 3](https://realpython.com/installing-python/)
 1. [Documentație Git](https://git-scm.com/documentation)
 1. [Documentație Python](https://docs.python.org/3/)
 1. [Documentație Django](https://docs.djangoproject.com/en/2.1/)
