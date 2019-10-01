@@ -15,12 +15,13 @@
     * numărul respectiv - în toate celelalte cazuri
 
 6. Ana și-a întocmit următoarea listă de cumpărături:
-    * tastatura, 70 lei
+    * keyboard, 70 lei
     * mouse, 50 lei
-    * casti, 100 lei
+    * headphones, 100 lei
     
     Știind că prețurile nu conțin TVA, ajutați-o pe Ana să afle prețul fiecărui articol cu TVA și costul total al cumpărăturilor.
-Folosiți o structură de date adecvată.
+    Considerați TVA-ul 19%.
+    Folosiți o structură de date adecvată.
 
 7. Definiți o funcție care printează factorialul unui număr primit ca parametru.
 
@@ -49,4 +50,4 @@ Se dorește printarea lor pe o singură linie, despărțite prin `“,”`.
  
     Folosiți ca input următorul mesaj:
 
-        "j mjlf cjh cvuut boe j dboopu mjf\nzpv puifs cspuifst dbo'u efoz"
+        "j mjlf cjh cvuut boe j dboopu mjf\nzpvs puifs cspuifst dbo'u efoz"
