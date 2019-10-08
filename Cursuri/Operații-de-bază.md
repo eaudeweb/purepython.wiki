@@ -1,7 +1,7 @@
 ## Funcții built-in
 
 Python are un set de funcții foarte folositoare pe care le pune la dispoziție în mod direct. Celelalte funcții sunt organizate în module, pentru a nu încărca limbajul de bază.
-[Documentația oficială Python](https://docs.python.org/2/library/functions.html) descrie toate funcțiile built-in pe care acesta le oferă. 
+[Documentația oficială Python](https://docs.python.org/3.7/library/functions.html) descrie toate funcțiile built-in pe care acesta le oferă. 
 
 ### Funcții pentru conversie
 
@@ -121,23 +121,22 @@ Documentația oficială Python descrie tehnicile de input și output, de la lini
 
 ### Input
 
-Python folosește două funcții pentru a primi date de la utilizator: `input()` și `raw_input()`.
+Python folosește funcția `input()` pentru a primi date de la utilizator.
 
-#### raw_input()
-
-`raw_input` afișează un mesaj pe ecran (dacă primește argument), așteaptă de la utilizator un string terminat în `newline` și îl returnează programului.
-
-    >>> print raw_input('Introduceti numele: ')
-    Introduceti numele: Ion Popescu    # "Ion Popescu" a fost introdus de la tastatură
-    Ion Popescu
 
 #### input()
 
-`input` folosește `raw_input` pentru a citi un string de date, după care încearcă să îl evalueze ca și cum ar fi o secvență de cod Python, și apoi returnează valoarea rezultată.
+`input` afișează un mesaj pe ecran (dacă primește argument), așteaptă de la utilizator un string terminat în `newline` și îl returnează programului.
+    
+    >>> print(raw_input('Introduceti numele: '))
+    Introduceti numele: Ion Popescu    # "Ion Popescu" a fost introdus de la tastatură
+    Ion Popescu
+    
+Dacă ne dorim și evaluarea expresiei introduse la tastatura putem să luăm rezultatul întors de funcția input și să îl evaluăm cu funcția `eval`.
 
-    >>> x = input('Care sunt primele 10 numere patrate perfecte? ')
+    >>> x = eval(input('Care sunt primele 10 numere patrate perfecte? '))
     Care sunt primele 10 numere patrate perfecte? [i**2 for i in range(10)]
-    >>> print x
+    >>> print(x)
     [0, 1, 4, 9, 16, 25, 36, 49, 64, 81]
     >>> x[3]
     9
@@ -148,19 +147,19 @@ Python folosește două funcții pentru a primi date de la utilizator: `input()`
 
 Cel mai ușor mod prin care se poate afișa ceva pe ecran este folosind `print`.
 
-    >>> print 'Ana are mere'
+    >>> print('Ana are mere')
     Ana are mere
-    >>> print 'Ana', 'are', 'mere'
+    >>> print('Ana', 'are', 'mere')
     Ana are mere
-    >>> print 1, 2, 0xff, (10+5j), -1.45, input, sys
+    >>> print(1, 2, 0xff, (10+5j), -1.45, input, sys)
     1 2 255 (10+5j) -1.45 <built-in function input> <module 'sys' (built-in)>
     >>> for i in range(3):
-    ...    print i
+    ...    print(i)
     0
     1
     2
     >>> for i in range (3):
-    ...    print i,
+    ...    print(i),
     0 1 2
 
 ## Lucrul cu fișiere
@@ -196,7 +195,7 @@ Cea mai simplă modalitate pentru a citi din fisier este iterația peste liniile
 
     >>> with open('test.txt', 'r') as f:                                        
     ...     for line in f:                                                      
-    ...         print line,                                                 
+    ...         print(line),                                                 
     ...                                                                         
     acesta este un fisier de test                                               
     contine 3 linii                                                             
@@ -298,7 +297,7 @@ Obiectele Match au întotdeauna valoarea de adevăr `True`. Astfel, se poate ver
 
     >>> match = re.search(r'food?.{3}', 'foobar')                               
     >>> if match:                                                               
-    ...     print 'We have a match!'
+    ...     print('We have a match!')
 
 În continuare vom exemplifica câteva metode ale obiectelor Match. 
 
@@ -424,9 +423,9 @@ Obiectele ce definesc date pot fi comparate:
     >>> john_birthday = date(1989, 3, 2)                                        
     >>> anne_birthday = date(1988, 4, 12)                                       
     >>> if john_birthday < anne_birthday:                                       
-    ...     print 'John is older'                                               
+    ...     print('John is older')                                              
     ... else:                                                                   
-    ...     print 'Anne is older'                                               
+    ...     print('Anne is older')                                              
     ...                                                                         
     Anne is older 
 
@@ -436,16 +435,16 @@ Obiectele `date`, `datetime` și `time` suportă metoda `strftime(format)` care 
 
     >>> from datetime import datetime                                           
     >>> now = datetime.now()                                                    
-    >>> print now.strftime('Data: %Y/%m/%d; Ora: %H:%M:%S')                     
+    >>> print(now.strftime('Data: %Y/%m/%d; Ora: %H:%M:%S'))                    
     Data: 2014/10/01; Ora: 16:13:36                                             
                                                                                 
     >>> from datetime import time                                               
     >>> midnight = time()                                                       
-    >>> print midnight.strftime('%H:%M %p')                                     
+    >>> print(midnight.strftime('%H:%M %p'))                                    
     00:00 AM                                                                    
                                                                                 
     >>> from datetime import date                                               
-    >>> print date.today().strftime('Anul: %Y\nSaptamana: %W\nZiua: %A')        
+    >>> print(date.today().strftime('Anul: %Y\nSaptamana: %W\nZiua: %A'))       
     Anul: 2014                                                                  
     Saptamana: 39                                                               
     Ziua: Wednesday
@@ -512,7 +511,7 @@ Exemple:
     >>> json.dumps({'c': 1, 'a': 2, 'b': 3}, sort_keys=True)                    
     '{"a": 2, "b": 3, "c": 1}'  
                                                                   
-    >>> print json.dumps({'foo': [3, 4, 1], 'bar': {'a': 0, 'b': ['baz', 2]}}, indent=4)
+    >>> print(json.dumps({'foo': [3, 4, 1], 'bar': {'a': 0, 'b': ['baz', 2]}}, indent=4))
     {                                                                           
         "foo": [                                                                
             3,                                                                  

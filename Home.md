@@ -3,10 +3,13 @@
 Prezentările vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
 
 1. [Desfășurare disciplină + Introducere](https://docs.google.com/presentation/d/1HgzoJjXYEhZxLE3uRcfA_lARoymB8EZMrt-5aBgW_rA)
+2. [Operații de bază](https://docs.google.com/presentation/d/1zjjwhr-Q-adPEQA5yeZEO7FdjyHEgK6mVurHhfGXMnA)
 
 **Pentru informații detaliate: [Suport de curs](./Cursuri/Cursuri.md)**
 
 ## Exerciții
+
+**[Punctaj laborator](https://docs.google.com/spreadsheets/d/1R9Q3mwJcV7ni54Z1W0gBTE9704wtIsEXb8a7Qg5SL1o)**
 
 Exercițiile vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
 
@@ -16,6 +19,7 @@ Instrucțiuni trimitere rezolvare :
 *  **Nu sunt punctate rezolvările cu erori de interpretare.**
 
 1. [Exerciții introductive](./Exercitii/Exerciții-introductive.md)
+2. [Exerciții operații de bază](./Exercitii/Exerciții-operații-de-bază.md)
 
 ## Link-uri utile
 
