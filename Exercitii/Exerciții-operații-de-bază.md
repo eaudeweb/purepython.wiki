@@ -26,8 +26,12 @@ suma pătratelor numerelor naturale impare mai mici sau egale cu acel număr.
 între 1 și 10. O astfel de linie random va conține un număr random par
 între 100 și 1000.
 
-6. Scrieți o funcție python care generează o carte random dintr-un pachet clasic
-de cărți de joc. Încercați să dați două soluții diferite.
+
+6. Scrieți o funcție care întoarce o listă cu toate cele 36 de 
+combinații posibile ale aruncării a 2 zaruri.
+
+7. Scrieți o funcție python care generează o carte random dintr-un pachet clasic
+de cărți de joc.
 
     Exemple de output:
 
@@ -39,14 +43,4 @@ de cărți de joc. Încercați să dați două soluții diferite.
 
     `'J negru'`
 
-7. Scrieți o funcție care printează o mână de 5 cărți diferite (ca la macao).
-
-    Observație: Nu puteți apela funcția precedentă de 5 ori deoarece există posibilitatea
-să vă dea aceeași carte de mai multe ori
-
-    Exemplu de output:
-
-    `['10 romb', '4 romb', 'J negru', '7 rosie', '3 trefla']`
-
-
-8. Scrieți o funcție care printează o extragere random la loto 6 din 49. Găsiți 2 soluții diferite.
+8. Scrieți o funcție care printează o extragere random la loto 6 din 49.
