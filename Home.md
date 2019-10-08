@@ -5,6 +5,7 @@ Prezentările vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă
 1. [Desfășurare disciplină + Introducere](https://docs.google.com/presentation/d/1HgzoJjXYEhZxLE3uRcfA_lARoymB8EZMrt-5aBgW_rA)
 2. [Operații de bază](https://docs.google.com/presentation/d/1zjjwhr-Q-adPEQA5yeZEO7FdjyHEgK6mVurHhfGXMnA)
 
+
 **Pentru informații detaliate: [Suport de curs](./Cursuri/Cursuri.md)**
 
 ## Exerciții
