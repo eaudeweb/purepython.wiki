@@ -180,22 +180,22 @@ care chemăm funcția a doua oară, execuția continuă de unde a rămas, cu ace
 ...    def generate_unsigned():
 ...        i = 0
 ...        while True:
-...            print "before yield ", i
+...            print("before yield ", i)
 ...            yield i
-...            print "after yield ", i
+...            print("after yield ", i)
 ...            i += 1
     
 >>>generator_unsigned = generate_unsigned() 
->>>print generator_unsigned.next()
->>>print generator_unsigned.next()
+>>>print(next(generator_unsigned))
+>>>print(next(generator_unsigned))
 >>>generator_example()
 ```
 ```python
 >>>def generator_expresion():
 ...    a = (x * x for x in range(10))
-...    print a.next()
-...    print a.next()
-...    print a.next()
+...    print(next(a))
+...    print(next(a))
+...    print(next(a))
     
 >>>generator_expresion()
 ```
