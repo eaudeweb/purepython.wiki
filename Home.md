@@ -22,7 +22,7 @@ Instrucțiuni trimitere rezolvare :
 
 1. [Exerciții introductive](./Exercitii/Exerciții-introductive.md)
 2. [Exerciții operații de bază](./Exercitii/Exerciții-operații-de-bază.md)
-3. [Exerciții noțiuni specifice](./Exercitii/Exercitii-notiuni-specifice.md)
+3. [Exerciții noțiuni specifice](./Exercitii/Exerciții-noțiuni-specifice.md)
 
 ## Link-uri utile
 
