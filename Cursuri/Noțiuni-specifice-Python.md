@@ -104,7 +104,7 @@ _Observați construcția:_
 ```python
 >>> score = [('Gigel', 0), ('Maria', 10)]
 >>> for nume, scor in score:
-...     print nume, scor
+...     print(nume, scor)
 ... 
 Gigel 0
 Maria 10
@@ -137,6 +137,67 @@ set([1, 2, 3])
 ... 
 >>> set(dupplicates)
 set([1, 2, 3])
+```
+
+## Iteratori
+
+În Python, există multe obiecte ce pot fi parcurse într-un `for`.
+De exemplu, pentru liste, obținem fiecare element din listă, pentru string-uri, fiecare caracter.
+În cazul unui dicționar, obținem perechi de cheie, valoare și pentru un fișier fiecare linie
+a fișierului respectiv. Aceste obiecte peste care putem să iterăm se numesc __iterabile__.
+
+Un obiect este considerat iterabil dacă implementează două metode: `iter` și `next`.
+Funcția `iter` primește ca parametru un obiect iterabil și întoarce un iterator. Metoda
+next primește iteratorul ca parametru și întoarce următorul element din parcurgere. La sfârșitul iterației
+aruncă o excepție `StopIteration`.
+
+```python
+>>> def iterator_example():
+...     color_list = ['blue', 'yellow', 'red', 'green']
+...     iterator_color_list = iter(color_list)
+...     for i in range(0,5):
+...         print next(iterator_color_list)
+
+iterator_example()
+```
+
+După cum se poate observa, iteratorii sunt destul de complicat de utilizat. Dar aceștia au o mare utilitate ăn salvarea memoriei utilizate.
+
+Aceștia nu evaluează fiecare valoare a fiecărui element din obiect în momentul în care sunt inițializați. O evaluează numai în momentul în care este cerută valoarea respectivă. Acest lucru se numește __lazy evaluation__.
+Această evaluare întârziată este utilă când avem un set de date de dimensiuni
+foarte mari.Permite utilizarea imediată a datelor în timp ce întregul set este evaluat.
+
+Iteratorul poate fi utilizat o singură dată.
+
+
+## Generatori
+
+Generatorii sunt funcții ce ne permit să cream iteratori mai ușor. Aceștia introduc un cuvânt cheie `yield`, ce funcționează, într-un fel, precum __return__. Diferența este că acesta salvează starea funcției. În momentul în
+care chemăm funcția a doua oară, execuția continuă de unde a rămas, cu aceleași valori pentru variabile.
+
+```python
+>>>def generator_example():
+...    def generate_unsigned():
+...        i = 0
+...        while True:
+...            print "before yield ", i
+...            yield i
+...            print "after yield ", i
+...            i += 1
+    
+>>>generator_unsigned = generate_unsigned() 
+>>>print generator_unsigned.next()
+>>>print generator_unsigned.next()
+>>>generator_example()
+```
+```python
+>>>def generator_expresion():
+...    a = (x * x for x in range(10))
+...    print a.next()
+...    print a.next()
+...    print a.next()
+    
+>>>generator_expresion()
 ```
 
 ## Obiecte callable
@@ -276,3 +337,65 @@ Aceasta indică tipul unui obiect.
 >>> vars(x)
 {'greeting': 'Hello', 'name': 'John'}
 ```
+
+### Try/except
+
+Când se produce o excepție, programul nostru python se va opri și va genera o eroare. Aceste erori pot fi prinse și tratate
+utilizănd blocul `try`.
+
+```python
+>>>def exception_example():
+...    try:
+...        print(x)
+...        int('hello')
+...    except NameError:
+...        print ('There was a name error exception')
+...    except ValueError:
+...        print ('There was a value error exception')
+...    except (NameError, ValueError):
+...        print('There was an error')
+...    else:
+...        print('Everything worked fine.')
+...    finally:
+...        print('The block was executed.')
+
+>>>exception_example()
+```
+
+### Manipulare date în diferite formate - json, csv
+
+#### json
+
+JSON este un format de reprezentare și interschimb de date între aplicații informatice. Modulul `json` pune la dispoziție funcții pentru serializarea unui obiect în format JSON și pentru deserializarea unui string care conține un document JSON în obiect Python, conform [tabelului de conversie](https://docs.python.org/2/library/json.html#json-to-py-table).
+
+* `dumps(obj)` - returnează string-ul cu obiectul `obj` formatat JSON;
+* `loads(s)` - returnează obiectul Python obținut în urma deserializării string-ului `s`;
+
+Exemple:
+
+    >>> import json                                                             
+    >>> json.dumps(['foo', {'bar': ('baz', None, 1.0, 2)}])                     
+    '["foo", {"bar": ["baz", null, 1.0, 2]}]'  
+                                 
+    >>> json.dumps({'c': 1, 'a': 2, 'b': 3}, sort_keys=True)                    
+    '{"a": 2, "b": 3, "c": 1}'  
+                                                                  
+    >>> print(json.dumps({'foo': [3, 4, 1], 'bar': {'a': 0, 'b': ['baz', 2]}}, indent=4))
+    {                                                                           
+        "foo": [                                                                
+            3,                                                                  
+            4,                                                                  
+            1                                                                   
+        ],                                                                      
+        "bar": {                                                                
+            "a": 0,                                                             
+            "b": [                                                              
+                "baz",                                                          
+                2                                                               
+            ]                                                                   
+        }                                                                       
+    }  
+
+    >>> json.loads('["foo", {"bar": ["baz", null, 1.0, 2]}]')                   
+    [u'foo', {u'bar': [u'baz', None, 1.0, 2]}]
+

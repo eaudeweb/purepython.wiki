@@ -4,6 +4,7 @@ Prezentările vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă
 
 1. [Desfășurare disciplină + Introducere](https://docs.google.com/presentation/d/1HgzoJjXYEhZxLE3uRcfA_lARoymB8EZMrt-5aBgW_rA)
 2. [Operații de bază](https://docs.google.com/presentation/d/1zjjwhr-Q-adPEQA5yeZEO7FdjyHEgK6mVurHhfGXMnA)
+3. [Noțiuni specifice Python](https://docs.google.com/presentation/d/1F6yr1GqiNsRsrIu2QQ8MSYX3E13nOxuiKNFroyDLKBM)
 
 
 **Pentru informații detaliate: [Suport de curs](./Cursuri/Cursuri.md)**
@@ -21,6 +22,7 @@ Instrucțiuni trimitere rezolvare :
 
 1. [Exerciții introductive](./Exercitii/Exerciții-introductive.md)
 2. [Exerciții operații de bază](./Exercitii/Exerciții-operații-de-bază.md)
+3. [Exerciții noțiuni specifice](./Exercitii/Exercitii-notiuni-specifice.md)
 
 ## Link-uri utile
 
