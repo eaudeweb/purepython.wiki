@@ -1,3 +1,6 @@
+
+**Examen pe calculator din Python: Miercuri, 30 Octombrie 2019, ora 14:00**
+
 ## Cursuri
 
 Prezentările vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
@@ -5,7 +8,7 @@ Prezentările vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă
 1. [Desfășurare disciplină + Introducere](https://docs.google.com/presentation/d/1HgzoJjXYEhZxLE3uRcfA_lARoymB8EZMrt-5aBgW_rA)
 2. [Operații de bază](https://docs.google.com/presentation/d/1zjjwhr-Q-adPEQA5yeZEO7FdjyHEgK6mVurHhfGXMnA)
 3. [Noțiuni specifice Python](https://docs.google.com/presentation/d/1F6yr1GqiNsRsrIu2QQ8MSYX3E13nOxuiKNFroyDLKBM)
-
+4. [Programare orientată obiect](https://docs.google.com/presentation/d/1gbyoXX1AqkV9I-YDFVDaoafyTNtdO5NdJb6xp0kw0MQ)
 
 **Pentru informații detaliate: [Suport de curs](./Cursuri/Cursuri.md)**
 
@@ -23,6 +26,11 @@ Instrucțiuni trimitere rezolvare :
 1. [Exerciții introductive](./Exercitii/Exerciții-introductive.md)
 2. [Exerciții operații de bază](./Exercitii/Exerciții-operații-de-bază.md)
 3. [Exerciții noțiuni specifice](./Exercitii/Exerciții-noțiuni-specifice.md)
+4. [Exerciții Programare orientată obiect](./Exercitii/Exerciții-POO.md)
+
+## Examene
+1. **Examen pe calculator din Python - Miercuri, 30 Octombrie 2019, ora 14:00**
+Testul va dura o oră și jumătate, aveți voie la test cu materiale și să căutați pe internet.
 
 ## Link-uri utile
 
