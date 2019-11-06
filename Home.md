@@ -9,7 +9,7 @@ Prezentările vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă
 2. [Operații de bază](https://docs.google.com/presentation/d/1zjjwhr-Q-adPEQA5yeZEO7FdjyHEgK6mVurHhfGXMnA)
 3. [Noțiuni specifice Python](https://docs.google.com/presentation/d/1F6yr1GqiNsRsrIu2QQ8MSYX3E13nOxuiKNFroyDLKBM)
 4. [Programare orientată obiect](https://docs.google.com/presentation/d/1gbyoXX1AqkV9I-YDFVDaoafyTNtdO5NdJb6xp0kw0MQ) - [exemple curs](https://drive.google.com/file/d/1hsOLukZKnI_dofI1OvjJY7XiOkg53_q6/view?usp=sharing)
-5. [Web basics](https://docs.google.com/presentation/d/1NeSt4CnRs6WZjyczNGfBKn8MmsrKlfosQgjfkh5hvxo/edit?usp=sharing)
+5. [Web basics](https://docs.google.com/presentation/d/1NeSt4CnRs6WZjyczNGfBKn8MmsrKlfosQgjfkh5hvxo/edit?usp=sharing) - [exemple curs](https://drive.google.com/drive/folders/1hBKGLnW0coOP29EwKwupjAXr7-Kto8P1)
 
 **Pentru informații detaliate: [Suport de curs](./Cursuri/Cursuri.md)**
 
