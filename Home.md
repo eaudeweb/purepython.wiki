@@ -33,6 +33,7 @@ Instrucțiuni trimitere rezolvare :
 ## Examene
 1. **Examen pe calculator din Python - Miercuri, 30 Octombrie 2019, ora 14:00**
 Testul va dura o oră și jumătate, aveți voie la test cu materiale și să căutați pe internet.
+
 [**Rezultate test**](https://docs.google.com/spreadsheets/d/1qKYwpIBv-k1HPHQ2g7lady5bkcYdL6tzzAyAqeQfwH0/edit#gid=0)
 
 ## Link-uri utile
