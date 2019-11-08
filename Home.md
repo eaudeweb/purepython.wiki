@@ -36,6 +36,7 @@ Testul va dura o oră și jumătate, aveți voie la test cu materiale și să c�
 
 [**Rezultate test**](https://docs.google.com/spreadsheets/d/1qKYwpIBv-k1HPHQ2g7lady5bkcYdL6tzzAyAqeQfwH0/edit#gid=0)
 
+
 ## Link-uri utile
 
 1. [Instalare Python 3](https://realpython.com/installing-python/)
