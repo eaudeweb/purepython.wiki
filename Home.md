@@ -10,6 +10,7 @@ Prezentările vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă
 3. [Noțiuni specifice Python](https://docs.google.com/presentation/d/1F6yr1GqiNsRsrIu2QQ8MSYX3E13nOxuiKNFroyDLKBM)
 4. [Programare orientată obiect](https://docs.google.com/presentation/d/1gbyoXX1AqkV9I-YDFVDaoafyTNtdO5NdJb6xp0kw0MQ) - [exemple curs](https://drive.google.com/file/d/1hsOLukZKnI_dofI1OvjJY7XiOkg53_q6/view?usp=sharing)
 5. [Web basics](https://docs.google.com/presentation/d/1NeSt4CnRs6WZjyczNGfBKn8MmsrKlfosQgjfkh5hvxo/edit?usp=sharing) - [exemple curs](https://drive.google.com/file/d/1tC3221leEbqPNVmLHr8v8OhJb_z1zPFe/view)
+6. [Notiuni introductive Django](https://docs.google.com/presentation/d/19kvQg4KB4ZPuHTdqMbmL7S1vYtuHGqeVYdjck5z57LY)
 
 **Pentru informații detaliate: [Suport de curs](./Cursuri/Cursuri.md)**
 
@@ -29,6 +30,7 @@ Instrucțiuni trimitere rezolvare :
 3. [Exerciții noțiuni specifice](./Exercitii/Exerciții-noțiuni-specifice.md)
 4. [Exerciții Programare orientată obiect](./Exercitii/Exerciții-POO.md)
 5. [Exerciții Web basics](./Exercitii/Exerciții-www.md)
+6. [Exerciții Noțiuni introductive Django](./Exercitii/Exercitii-modele.md)
 
 ## Examene
 1. **Examen pe calculator din Python - Miercuri, 30 Octombrie 2019, ora 14:00**
@@ -36,6 +38,18 @@ Testul va dura o oră și jumătate, aveți voie la test cu materiale și să c�
 
 [**Rezultate test**](https://docs.google.com/spreadsheets/d/1qKYwpIBv-k1HPHQ2g7lady5bkcYdL6tzzAyAqeQfwH0/edit#gid=0)
 
+## Proiect
+ Proiect exemplu curs: [link](https://github.com/AWP2019-2020/socialapp)
+
+**Termen limită stabilit echipe de 3-4 membri: Miercuri, 4 decembrie 2019, ora 14:00**
+1. [Cerințe proiect](./Evaluare/Proiect/Cerințe-și-idei-proiect.md)
+2. [Descriere proiect](./Evaluare/Proiect/Descriere-proiect.md) **Termen limită:
+Duminică, 15 decembrie 2019 ora 23:59**
+3. [Proiect inițial](./Evaluare/Proiect/Proiect-inițial.md)
+4. [Etapa pre-hackathon](./Evaluare/Proiect/Primele-view-uri.md)
+5. [Poll dată Hackaton](https://doodle.com/poll/wsv9ubnzhdct8kkm)
+6. [Echipe Hackaton](https://docs.google.com/spreadsheets/d/1_HDewzxW169sMdZyxrud8IoLSMPqMSCghLhnIqye9Kc/edit?usp=sharing)
+8. [Locaţie Hackaton](https://www.google.ro/maps/place/Eau+de+Web/@44.4656761,26.0803745,17z/data=!4m5!3m4!1s0x40b2021b499f3bfb:0xfc73471ea7cf8a74!8m2!3d44.4661158!4d26.0823852)
 
 ## Link-uri utile
 

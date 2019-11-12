@@ -7,9 +7,8 @@
 
 ## Idei teme proiect
 
-1. Clonă Twitter.
-2. Blog cu comentarii.
-3. News app.
-4. Website recrutare.
-5. Magazin online.
-6. Website pentru sondarea opiniei publice.
+1. Blog cu comentarii.
+2. News app.
+3. Website recrutare.
+4. Magazin online.
+5. Website pentru sondarea opiniei publice.
