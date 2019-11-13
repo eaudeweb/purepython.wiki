@@ -65,3 +65,5 @@ Cod curat, ușor de citit și de înțeles de către oricine. Mai mult, ușor de
 * **Interface Segregation**: Mai multe interfețe moștenite sunt întotdeauna preferate unei singure interfețe generale.
 
 * **Dependency Inversion**: O clasă trebuie să depindă de abstractizări, niciodată de obiecte concrete.
+
+[Mai multe detalii..](https://www.investigatii.md/uploads/resurse/Clean_Code.pdf)
