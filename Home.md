@@ -11,7 +11,7 @@ Prezentările vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă
 4. [Programare orientată obiect](https://docs.google.com/presentation/d/1gbyoXX1AqkV9I-YDFVDaoafyTNtdO5NdJb6xp0kw0MQ) - [exemple curs](https://drive.google.com/file/d/1hsOLukZKnI_dofI1OvjJY7XiOkg53_q6/view?usp=sharing)
 5. [Web basics](https://docs.google.com/presentation/d/1NeSt4CnRs6WZjyczNGfBKn8MmsrKlfosQgjfkh5hvxo/edit?usp=sharing) - [exemple curs](https://drive.google.com/file/d/1tC3221leEbqPNVmLHr8v8OhJb_z1zPFe/view)
 6. [Notiuni introductive Django](https://docs.google.com/presentation/d/19kvQg4KB4ZPuHTdqMbmL7S1vYtuHGqeVYdjck5z57LY)
-7. [Django views](https://docs.google.com/presentation/d/17-7ccXX5MpdXtB1X9gco7I1Y9NynNCW119vIEluM5Ew)
+7. [Django views](https://docs.google.com/presentation/d/1bEWDl-gLYXTS4Y22ggDcEoHVlXIum9BKDp4jnCkPaUA)
 
 **Pentru informații detaliate: [Suport de curs](./Cursuri/Cursuri.md)**
 
