@@ -1,6 +1,7 @@
 # Exerciții Django views - Create, delete, friend request system
 
 1.
+
         git checkout master
         vi .git/config
 
@@ -19,16 +20,18 @@
         git checkout -b curs8
 
 
-1. Realizați o pagină de creare pentru modelul `Post` conform modelului din 
+
+2. Realizați o pagină de creare pentru modelul `Post` conform modelului din 
 proiect. Implementați utilizând function based views. Adăugați un link de creare pentru o postare
 pe pagina principală. Acest link este vizibil doar utilizatorilor autentificați.
 
-1. Realizați o pagină de ștergere pentru modelul `Comment`conform modelului din
+3. Realizați o pagină de ștergere pentru modelul `Comment`conform modelului din
 proiect. Folosiți clasa `Delete`. Pentru utilizatorii care au creat comentariile, adăugați un buton de ștergere pentru acestea.
 
-1. Creați o pagină de editare a unui comentariu, conform modelului de la curs pentru postări. Adăugați butoane de editare pentru fiecare comentariu.
+4. Creați o pagină de editare a unui comentariu, conform modelului de la curs pentru postări. Adăugați butoane de editare pentru fiecare comentariu.
 
-1. Modificati view-ul UserProfileView astfel incat sa afiseze profilul unui utilizator primit ca parametru in url.
+5. Modificati view-ul UserProfileView astfel incat sa afiseze profilul unui utilizator primit ca parametru in url.
 
-1.
+6.
+
         git push origin curs8
