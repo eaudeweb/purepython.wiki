@@ -12,6 +12,7 @@ Prezentările vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă
 5. [Web basics](https://docs.google.com/presentation/d/1NeSt4CnRs6WZjyczNGfBKn8MmsrKlfosQgjfkh5hvxo/edit?usp=sharing) - [exemple curs](https://drive.google.com/file/d/1tC3221leEbqPNVmLHr8v8OhJb_z1zPFe/view)
 6. [Notiuni introductive Django](https://docs.google.com/presentation/d/19kvQg4KB4ZPuHTdqMbmL7S1vYtuHGqeVYdjck5z57LY)
 7. [Django views](https://docs.google.com/presentation/d/1bEWDl-gLYXTS4Y22ggDcEoHVlXIum9BKDp4jnCkPaUA)
+8. [Django forms](https://docs.google.com/presentation/d/1mIt0Aa3_ZQRhkmJW6jWfNzVZu8bqGYXyTfUvzuAUSHc)
 
 **Pentru informații detaliate: [Suport de curs](./Cursuri/Cursuri.md)**
 
@@ -33,6 +34,7 @@ Instrucțiuni trimitere rezolvare :
 5. [Exerciții Web basics](./Exercitii/Exerciții-www.md)
 6. [Exerciții Noțiuni introductive Django](./Exercitii/Exercitii-modele.md)
 7. [Exerciții Django views](./Exercitii/Exercitii-views.md)
+8. [Exercitii forms Django](./Exercitii/Exercitii-views-forms.md)
 
 ## Examene
 1. **Examen pe calculator din Python - Miercuri, 30 Octombrie 2019, ora 14:00**
