@@ -1,4 +1,4 @@
-# Exerciții Django views - Create, delete, friend request system
+# Exerciții Django views - Create, delete, update
 
 1.
 
