@@ -15,7 +15,7 @@
 
         Modificati url cu url-ul vostru
 
-        Exit vi: !wq
+        Exit vi: wq!
 
         git checkout -b curs8
 
