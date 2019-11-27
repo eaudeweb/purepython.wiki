@@ -34,4 +34,4 @@ proiect. Folosiți clasa `Delete`. Pentru utilizatorii care au creat comentariil
 
 1. Faceți push cu modificările voastre:
 
-        git push origin curs8
+        git push --set-upstream origin curs8
