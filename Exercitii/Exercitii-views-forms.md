@@ -5,9 +5,9 @@
         git checkout master
         vi .git/config
 
-        Modificati url = git@github.com:AWP2019-2020/socialapp.git
+        Modificati url = https://github.com/AWP2019-2020/socialapp.git
 
-        Exit vi: !wq
+        Exit vi: wq!
 
         git pull origin master
 
