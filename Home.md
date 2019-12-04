@@ -36,7 +36,7 @@ Instrucțiuni trimitere rezolvare :
 6. [Exerciții Noțiuni introductive Django](./Exercitii/Exercitii-modele.md)
 7. [Exerciții Django views](./Exercitii/Exercitii-views.md)
 8. [Exercitii forms Django](./Exercitii/Exercitii-views-forms.md)
-9. [Exercitii auth Django](./Exercitii/Exercitii-Django-custom.md)
+9. [Exercitii auth Django](./Exercitii/Exercitii-Django-custom.md)   - rezolvarea pusă pe git până Duminică (08.12.2019)
 
 ## Examene
 1. **Examen pe calculator din Python - Miercuri, 30 Octombrie 2019, ora 14:00**
