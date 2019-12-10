@@ -1,5 +1,7 @@
 
-**Examen pe calculator din Python: Miercuri, 30 Octombrie 2019, ora 14:00**
+**Cursul nu se va ține în datele de 18 Decembrie 2019 și 15 Ianuarie 2020.**
+
+**Conform rezultatelor din Poll, Hackaton-ul va avea loc în data de 18 Ianuarie 2020**
 
 ## Cursuri
 
@@ -14,6 +16,7 @@ Prezentările vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă
 7. [Django views](https://docs.google.com/presentation/d/1bEWDl-gLYXTS4Y22ggDcEoHVlXIum9BKDp4jnCkPaUA)
 8. [Django forms](https://docs.google.com/presentation/d/1mIt0Aa3_ZQRhkmJW6jWfNzVZu8bqGYXyTfUvzuAUSHc)
 9. [Django auth](https://docs.google.com/presentation/d/1pnQYCq8emRDbN1rckeWviQLSt80UtrcZtfrNYLQ8mdo)
+10. [Django static](https://docs.google.com/presentation/d/1GMl5Juq4222LjI9lONRXTO3z3XNhoF_kAYPp9WAgBiE)
 
 **Pentru informații detaliate: [Suport de curs](./Cursuri/Cursuri.md)**
 
@@ -35,8 +38,9 @@ Instrucțiuni trimitere rezolvare :
 5. [Exerciții Web basics](./Exercitii/Exerciții-www.md)
 6. [Exerciții Noțiuni introductive Django](./Exercitii/Exercitii-modele.md)
 7. [Exerciții Django views](./Exercitii/Exercitii-views.md)
-8. [Exercitii forms Django](./Exercitii/Exercitii-views-forms.md)
-9. [Exercitii auth Django](./Exercitii/Exercitii-Django-custom.md)   - rezolvarea pusă pe git până Duminică (08.12.2019)
+8. [Exerciții forms Django](./Exercitii/Exercitii-views-forms.md)
+9. [Exerciții auth Django](./Exercitii/Exercitii-Django-custom.md)   - rezolvarea pusă pe git până Duminică (08.12.2019)
+10. [Exerciții static Django](./Exercitii/Exerciții-Django-static.md)
 
 ## Examene
 1. **Examen pe calculator din Python - Miercuri, 30 Octombrie 2019, ora 14:00**
