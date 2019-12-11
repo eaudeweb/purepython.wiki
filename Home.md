@@ -1,7 +1,7 @@
 
 **Cursul nu se va ține în datele de 18 Decembrie 2019 și 15 Ianuarie 2020.**
 
-**Conform rezultatelor din Poll, Hackaton-ul va avea loc în data de 18 Ianuarie 2020**
+**[EDITAT] Conform rezultatelor din Poll, Hackaton-ul va avea loc în data de 11 Ianuarie 2020**
 
 ## Cursuri
 
