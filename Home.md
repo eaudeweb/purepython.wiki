@@ -17,6 +17,7 @@ Prezentările vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă
 8. [Django forms](https://docs.google.com/presentation/d/1mIt0Aa3_ZQRhkmJW6jWfNzVZu8bqGYXyTfUvzuAUSHc)
 9. [Django auth](https://docs.google.com/presentation/d/1pnQYCq8emRDbN1rckeWviQLSt80UtrcZtfrNYLQ8mdo)
 10. [Django static](https://docs.google.com/presentation/d/1GMl5Juq4222LjI9lONRXTO3z3XNhoF_kAYPp9WAgBiE)
+11. [Django testare](https://drive.google.com/open?id=18rvw116muy2vZkFG-boY_le3CczjxtlxicTW1upluDI)
 
 **Pentru informații detaliate: [Suport de curs](./Cursuri/Cursuri.md)**
 
@@ -41,6 +42,7 @@ Instrucțiuni trimitere rezolvare :
 8. [Exerciții forms Django](./Exercitii/Exercitii-views-forms.md)
 9. [Exerciții auth Django](./Exercitii/Exercitii-Django-custom.md)   - rezolvarea pusă pe git până Duminică (08.12.2019)
 10. [Exerciții static Django](./Exercitii/Exerciții-Django-static.md)
+11. [Exerciții testare](./Exercitii/Exerciții-Testare.md)
 
 ## Examene
 1. **Examen pe calculator din Python - Miercuri, 30 Octombrie 2019, ora 14:00**
