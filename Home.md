@@ -42,7 +42,7 @@ Instrucțiuni trimitere rezolvare :
 8. [Exerciții forms Django](./Exercitii/Exercitii-views-forms.md)
 9. [Exerciții auth Django](./Exercitii/Exercitii-Django-custom.md)   - rezolvarea pusă pe git până Duminică (08.12.2019)
 10. [Exerciții static Django](./Exercitii/Exerciții-Django-static.md)
-11. [Exerciții testare](./Exercitii/Exerciții-Testare.md)
+11. [Exerciții testare](./Exercitii/Exercitii-testare.md)
 
 ## Examene
 1. **Examen pe calculator din Python - Miercuri, 30 Octombrie 2019, ora 14:00**
