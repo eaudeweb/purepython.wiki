@@ -1,7 +1,12 @@
 
 **Cursul nu se va ține în datele de 18 Decembrie 2019 și 15 Ianuarie 2020.**
 
-**[EDITAT] Conform rezultatelor din Poll, Hackaton-ul va avea loc în data de 11 Ianuarie 2020**
+**Hackaton-ul va avea loc pe 11 Ianuarie, incepand cu ora 9:00 AM**
+[Locaţie Hackaton](https://www.google.ro/maps/place/Eau+de+Web/@44.4656761,26.0803745,17z/data=!4m5!3m4!1s0x40b2021b499f3bfb:0xfc73471ea7cf8a74!8m2!3d44.4661158!4d26.0823852)
+
+[Echipe Hackaton](https://docs.google.com/spreadsheets/d/1_HDewzxW169sMdZyxrud8IoLSMPqMSCghLhnIqye9Kc/edit?usp=sharing)
+
+[Rezultate curs(partiale)](https://docs.google.com/spreadsheets/d/1MYwHmpGhuFHHQ9ANma0fRBk-Yi5a-vqSxCjiu49I-_g/edit?usp=sharing)
 
 ## Cursuri
 
