@@ -15,7 +15,6 @@ Exercițiile vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
 1. [Exerciții introductive](./Exercitii/Exerciții-introductive.md)
 2. [Exerciții operații de bază](./Exercitii/Exerciții-operații-de-bază.md)
 
-
 ## Link-uri utile
 
 1. [Instalare Python 3](https://realpython.com/installing-python/)
