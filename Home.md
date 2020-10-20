@@ -1,11 +1,21 @@
-## [Note](https://docs.google.com/spreadsheets/d/1NkKOM05z2LXzapePll2_rLlUsc5eOZrBUahcAhbXYVU/edit#gid=0)
+## Aplicații web în Python și Django
+
+### [Note](https://docs.google.com/spreadsheets/d/1NkKOM05z2LXzapePll2_rLlUsc5eOZrBUahcAhbXYVU/edit#gid=0)
+
+## Test Python
+Testul va avea loc în data de 04.11.2020, ora 14:00. Subiectul va fi publicat pe site la ora respectivă.
+Veți avea 2 ore pentru rezolvare, răspunsurile le voi primi până la ora 16:00 pe adresa diana.boiangiu@eaudeweb.ro
+sau curspython@eaudeweb.ro .
+
 ## Cursuri
 
 Prezentările vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
 
 1. [Desfășurare disciplină + Introducere](https://docs.google.com/presentation/d/1wPMwGj6Y5HKDdjxurXGfPKdswJELRmDs7gge7XYAHCg/edit?usp=sharing) - [Exemple](https://drive.google.com/file/d/1WwpJDTQVhQansz7ClUmycjOiLh806R3v/view?usp=sharing)
-2. [Operații de bază](https://docs.google.com/presentation/d/1NMS9jdwVA8XqS9Qut99p5V_NuczfhGbqr0NFSxYMMck/edit?usp=sharing)
+2. [Operații de bază](https://docs.google.com/presentation/d/1NMS9jdwVA8XqS9Qut99p5V_NuczfhGbqr0NFSxYMMck/edit?usp=sharing) - [Exemple](https://drive.google.com/file/d/1pQxl-kPBHsv4htFhLuItklvqS4yvrGI_/view?usp=sharing)
 3. [Noțiuni specifice Python](https://docs.google.com/presentation/d/1Kic2YpMLC9F7_A1mVL17We4heQc2nsej8nCtg_NlYKc/edit?usp=sharing)
+4. [Programare orientată obiect](https://docs.google.com/presentation/d/14d99p4PRStO923iDqy3btZ9Jisoo6agvPGjjvm5hPHg/edit?usp=sharing)
+
 
 **Pentru informații detaliate: [Suport de curs](./Cursuri/Cursuri.md)**
 
@@ -14,6 +24,7 @@ Exercițiile vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
 
 1. [Exerciții introductive](./Exercitii/Exerciții-introductive.md)
 2. [Exerciții operații de bază](./Exercitii/Exerciții-operații-de-bază.md)
+3. [Exerciții noțiuni specifice](./Exercitii/Exerciții-noțiuni-specifice.md)
 
 ## Link-uri utile
 
