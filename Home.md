@@ -12,7 +12,7 @@ Prezentările vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă
 
 1. [Desfășurare disciplină + Introducere](https://docs.google.com/presentation/d/1wPMwGj6Y5HKDdjxurXGfPKdswJELRmDs7gge7XYAHCg/edit?usp=sharing) - [Exemple](https://drive.google.com/file/d/1WwpJDTQVhQansz7ClUmycjOiLh806R3v/view?usp=sharing)
 2. [Operații de bază](https://docs.google.com/presentation/d/1NMS9jdwVA8XqS9Qut99p5V_NuczfhGbqr0NFSxYMMck/edit?usp=sharing) - [Exemple](https://drive.google.com/file/d/1pQxl-kPBHsv4htFhLuItklvqS4yvrGI_/view?usp=sharing)
-3. [Noțiuni specifice Python](https://docs.google.com/presentation/d/1Kic2YpMLC9F7_A1mVL17We4heQc2nsej8nCtg_NlYKc/edit?usp=sharing)
+3. [Noțiuni specifice Python](https://docs.google.com/presentation/d/1Kic2YpMLC9F7_A1mVL17We4heQc2nsej8nCtg_NlYKc/edit?usp=sharing) - [Exemple](https://drive.google.com/file/d/1JPc40ipohcN6-eIZkuLJSeA5aUXvS7bF/view?usp=sharing)
 4. [Programare orientată obiect](https://docs.google.com/presentation/d/14d99p4PRStO923iDqy3btZ9Jisoo6agvPGjjvm5hPHg/edit?usp=sharing)
 
 
