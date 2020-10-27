@@ -24,6 +24,7 @@ Exercițiile vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
 1. [Exerciții introductive](./Exercitii/Exerciții-introductive.md)
 2. [Exerciții operații de bază](./Exercitii/Exerciții-operații-de-bază.md)
 3. [Exerciții noțiuni specifice](./Exercitii/Exerciții-noțiuni-specifice.md)
+4. [Exerciții Programare orientată obiect](./Exercitii/Exerciții-POO.md)
 
 ## Link-uri utile
 
