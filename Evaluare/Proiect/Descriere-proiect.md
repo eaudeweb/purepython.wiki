@@ -14,8 +14,8 @@ Mențiuni:
 * **Componența echipei**: Iulia Chiriac, Andreea Dima, Gabriela Strezea
 * **Titlul proiectului**: Aplicație web - rețea socială
 * **Descrierea proiectului**: Proiectul reprezintă o mică rețea socială cu acces doar prin intermediul unui cont de utilizator. Utilizatorii pot posta noi mesaje, vizibile către întreaga rețea. Orice persoană poate comenta la un mesaj.
-* **Diagrama cazurilor de utilizare** (ex. curs 6 - slide 30)
-* **Schema bazei de date** (ex. curs 6 - slide 31)
+* **Diagrama cazurilor de utilizare**
+* **Schema bazei de date**
 
 
 

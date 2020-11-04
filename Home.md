@@ -2,7 +2,7 @@
 ### [Note](https://docs.google.com/spreadsheets/d/1NkKOM05z2LXzapePll2_rLlUsc5eOZrBUahcAhbXYVU/edit#gid=0)
 
 ## Test Python
-Testul va avea loc în data de 04.11.2020, ora 14:00. Subiectul va fi publicat pe site la ora respectivă.
+Testul va avea loc în data de 11.11.2020, ora 14:00. Subiectul va fi publicat pe site la ora respectivă.
 Veți avea 2 ore pentru rezolvare, răspunsurile le voi primi până la ora 16:00 pe adresa diana.boiangiu@eaudeweb.ro
 sau curspython@eaudeweb.ro .
 
@@ -25,6 +25,10 @@ Exercițiile vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
 2. [Exerciții operații de bază](./Exercitii/Exerciții-operații-de-bază.md)
 3. [Exerciții noțiuni specifice](./Exercitii/Exerciții-noțiuni-specifice.md)
 4. [Exerciții Programare orientată obiect](./Exercitii/Exerciții-POO.md)
+
+## Proiect
+1. [Cerințe proiect](./Evaluare/Proiect/Cerințe-și-idei-proiect.md)
+2. [Descriere proiect](./Evaluare/Proiect/Descriere-proiect.md)
 
 ## Link-uri utile
 
