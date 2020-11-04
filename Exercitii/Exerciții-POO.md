@@ -21,10 +21,5 @@ o pereche de forma *(nume, vârstă)*. Funcția întoarce o listă de obiecte de
 '17 Lei' daca meniul ales este 'meniu 2'
 'Nu exista acest meniu' pentru orice alta varianta.
 
-7. Creați o clasă **Vehicul** care primește la inițializare parametrii numar_pasageri,capacitate_rezervor si cantitate_combustibil.
-Implementati o metoda `use_gas`, ce primeste parametrul kilometrii_parcursi care va modifica valoarea atributului
-cantitate_combustibil dupa urmatoarea formula:
-cantitate_combustibil = cantitate_combustil - (kilometrii_parcursi * numar_pasageri)/100
-
-Implementati o metoda `load_gas`, ce primeste parametrul cantitate ce va modifica valoarea atributului cantitate_combustibil. Atentie! Valoarea atributului cantitate_combustibil nu trebuie sa depaseasca valoarea atributului capacitate_rezervor.
+7. Creați o clasă **Vehicul** care primește la inițializare parametrii numar_pasageri,capacitate_rezervor si cantitate_combustibil.Implementati o metoda `use_gas`, ce primeste parametrul kilometrii_parcursi care va modifica valoarea atributului cantitate_combustibil dupa urmatoarea formula: cantitate_combustibil = cantitate_combustil - (kilometrii_parcursi * numar_pasageri)/100 Implementati o metoda `load_gas`, ce primeste parametrul cantitate ce va modifica valoarea atributului cantitate_combustibil. Atentie! Valoarea atributului cantitate_combustibil nu trebuie sa depaseasca valoarea atributului capacitate_rezervor.
 
