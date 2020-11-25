@@ -1,7 +1,7 @@
 # Exerciții Django models
 1. Clonați proiectul utilizând următoarea comanda:
 ```   
- git clone https://github.com/AWP2019-2020/socialapp.git
+ git clone https://github.com/AWP2020-2021/socialapp
 ```
 
 2. Implementați modelul `Comment` conform schemei.	
