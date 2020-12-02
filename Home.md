@@ -18,6 +18,8 @@ Prezentările vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă
 4. [Programare orientată obiect](https://docs.google.com/presentation/d/14d99p4PRStO923iDqy3btZ9Jisoo6agvPGjjvm5hPHg/edit?usp=sharing) - [Exemple](https://drive.google.com/file/d/1UDlSLe3JaXSYJgK01-gWrfhgl3mecDyG/view?usp=sharing)
 5. [Web basics](https://docs.google.com/presentation/d/1ClV5M4bfSHY93w3hpqZ1xPJey-kMckJUsRrDthexzn8/edit?usp=sharing) -[Exemple](https://drive.google.com/file/d/1j0s-vQPMt9_N-X9glmhtWKWLDWMHyjAI/view?usp=sharing)
 6. [Notiuni introductive Django](https://docs.google.com/presentation/d/1hwLNLpmq3HbLcOryG3yYs95_8u0t7lEcDN5Tig73Nv8/edit?usp=sharing)
+7. [Django views](https://docs.google.com/presentation/d/1atUufX8X0ngom9YVpNOlGxU3JvfYideysm6VmYdYu_w)
+
 
 **Pentru informații detaliate: [Suport de curs](./Cursuri/Cursuri.md)**
 
@@ -30,6 +32,7 @@ Exercițiile vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
 4. [Exerciții Programare orientată obiect](./Exercitii/Exerciții-POO.md)
 5. [Exerciții Web basics](./Exercitii/Exerciții-www.md)
 6. [Exerciții Noțiuni introductive Django](./Exercitii/Exercitii-modele.md)
+7. [Exerciții Django views](./Exercitii/Exercitii-views.md)
 
 ## Proiect
 
