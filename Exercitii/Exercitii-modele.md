@@ -1,6 +1,6 @@
 # Exerciții Django models
 1. Clonați proiectul utilizând următoarea comanda:
-```   
+```
  git clone https://github.com/AWP2020-2021/socialapp
 ```
 

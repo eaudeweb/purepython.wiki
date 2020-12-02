@@ -2,11 +2,13 @@
 
 1. Actualizați aplicația cu commit-urile noi de pe github.
 
-        git reset --hard
+```
+  git reset --hard
+```
 
-
-        git pull --rebase origin main
-
+```
+  git pull --rebase origin main
+```
 
 1. Transformati view-ul post_detail intr-o clasa.
 
