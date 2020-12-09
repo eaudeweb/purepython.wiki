@@ -12,7 +12,3 @@ proiect. Folosiți clasa `Delete`. Pentru utilizatorii care au creat comentariil
 1. Creați o pagină de editare a unui comentariu, conform modelului de la curs pentru postări. Adăugați butoane de editare pentru fiecare comentariu.
 
 1. Modificati view-ul UserProfileView astfel incat sa afiseze profilul unui utilizator primit ca parametru in url.
-
-1. Faceți push cu modificările voastre:
-
-        git push --set-upstream origin curs8
