@@ -1,25 +1,6 @@
 # Exerciții Django views - Create, delete, update
 
-1. Actualizați repo-ul personal:
-
-        git checkout master
-        vi .git/config
-
-        Modificati url = https://github.com/AWP2019-2020/socialapp.git
-
-        Exit vi: wq!
-
-        git pull origin master
-
-        vi .git/config
-
-        Modificati url cu url-ul vostru
-
-        Exit vi: wq!
-
-        git checkout -b curs8
-
-
+        git pull --rebase origin master
 
 1. Realizați o pagină de creare pentru modelul `Post` conform modelului din 
 proiect. Implementați utilizând function based views. Adăugați un link de creare pentru o postare
