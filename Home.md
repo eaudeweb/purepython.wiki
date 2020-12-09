@@ -1,5 +1,4 @@
 
-### [Note](https://docs.google.com/spreadsheets/d/1NkKOM05z2LXzapePll2_rLlUsc5eOZrBUahcAhbXYVU/edit#gid=0)
 
 ## Test Python
 Testul va avea loc în data de 11.11.2020, ora 14:00. Subiectul va fi publicat pe site la ora respectivă.
@@ -8,6 +7,7 @@ sau curspython@eaudeweb.ro .
 
 [Subiect test](https://docs.google.com/document/d/1QyOqceaWzzNhab7fG0toPKwavq7BqisiK12cgYHRj48/edit?usp=sharing)
 
+[Note](https://docs.google.com/spreadsheets/d/1NkKOM05z2LXzapePll2_rLlUsc5eOZrBUahcAhbXYVU/edit#gid=0)
 ## Cursuri
 
 Prezentările vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
@@ -19,7 +19,7 @@ Prezentările vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă
 5. [Web basics](https://docs.google.com/presentation/d/1ClV5M4bfSHY93w3hpqZ1xPJey-kMckJUsRrDthexzn8/edit?usp=sharing) -[Exemple](https://drive.google.com/file/d/1j0s-vQPMt9_N-X9glmhtWKWLDWMHyjAI/view?usp=sharing)
 6. [Notiuni introductive Django](https://docs.google.com/presentation/d/1hwLNLpmq3HbLcOryG3yYs95_8u0t7lEcDN5Tig73Nv8/edit?usp=sharing)
 7. [Django views](https://docs.google.com/presentation/d/1atUufX8X0ngom9YVpNOlGxU3JvfYideysm6VmYdYu_w)
-
+8. [Django forms](https://docs.google.com/presentation/d/1DbY-jfnAi1z2MksJzTNf5OjKpzK-OSbGBHcJx3GRAlA)
 
 **Pentru informații detaliate: [Suport de curs](./Cursuri/Cursuri.md)**
 
@@ -33,6 +33,7 @@ Exercițiile vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
 5. [Exerciții Web basics](./Exercitii/Exerciții-www.md)
 6. [Exerciții Noțiuni introductive Django](./Exercitii/Exercitii-modele.md)
 7. [Exerciții Django views](./Exercitii/Exercitii-views.md)
+8. [Exerciții forms Django](./Exercitii/Exercitii-views-forms.md)
 
 ## Proiect
 
