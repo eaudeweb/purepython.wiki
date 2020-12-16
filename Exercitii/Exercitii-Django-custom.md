@@ -10,7 +10,7 @@
   - vizualizarea unui profil/editarea profilului
   - toate view-urile folosite pentru funcționalitatea de friends
 1. Pe pagina post_detail, afișați formularul pentru crearea unui comentariu numai pentru un utilizator autentificat.
-1. Afișați link-ul către pagina `Admin` numai pentru administratori. ({% if user.is_superuser %})
+1. Afișați link-ul către pagina `Admin` numai pentru administratori. (user.is_superuser)
 1. Afisati butoanele de editare si stergere a unui comentariu numai daca utilizatorul autentificat este utilizatorul care a creat comentariul respectiv.
 1. Afisați detaliile unui profil numai pentru prietenii acestuia.
 
