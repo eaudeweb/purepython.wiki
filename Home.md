@@ -21,6 +21,7 @@ Prezentările vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă
 7. [Django views](https://docs.google.com/presentation/d/1atUufX8X0ngom9YVpNOlGxU3JvfYideysm6VmYdYu_w)
 8. [Django forms](https://docs.google.com/presentation/d/1DbY-jfnAi1z2MksJzTNf5OjKpzK-OSbGBHcJx3GRAlA)
 9. [Django auth](https://docs.google.com/presentation/d/1qpKF8Gbh0aTxLLaPzLar3wg0awxkp-tMZEiqW2fCqYQ)
+10. [Django static](https://docs.google.com/presentation/d/1hQ36zyYtmfcMXMgCWg__gdDhbiUtHTjKrgcpwfv1SNQ)
 
 **Pentru informații detaliate: [Suport de curs](./Cursuri/Cursuri.md)**
 
@@ -36,6 +37,7 @@ Exercițiile vor apărea aici, pe rând, pe măsură ce sunt parcurse la clasă.
 7. [Exerciții Django views](./Exercitii/Exercitii-views.md)
 8. [Exerciții forms Django](./Exercitii/Exercitii-views-forms.md)
 9. [Exerciții auth Django](./Exercitii/Exercitii-Django-custom.md)
+10. [Exerciții static Django](./Exercitii/Exerciții-Django-static.md)
 
 ## Proiect
 
