@@ -1,6 +1,6 @@
 # Exerciții Django static
 
-        git pull --rebase origin master
+        git pull --rebase origin main
 
 1. Actualizați structura bazei de date. (python manage.py migrate)
 1. Urmând exemplul fișierului bootstrap.min.css din static/css, utilizat în base.html, salvați local și celelalte 3 fișiere statice în folderul static și utilizați tag-ul "static" pentru a construi ruta.
