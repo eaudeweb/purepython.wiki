@@ -1,11 +1,5 @@
 
 
-## Test Python
-Testul va avea loc în data de 11.11.2020, ora 14:00. Subiectul va fi publicat pe site la ora respectivă.
-Veți avea 2 ore pentru rezolvare, răspunsurile le voi primi până la ora 16:00 pe adresa diana.boiangiu@eaudeweb.ro
-sau curspython@eaudeweb.ro .
-
-[Subiect test](https://docs.google.com/document/d/1QyOqceaWzzNhab7fG0toPKwavq7BqisiK12cgYHRj48/edit?usp=sharing)
 
 [Note](https://docs.google.com/spreadsheets/d/1NkKOM05z2LXzapePll2_rLlUsc5eOZrBUahcAhbXYVU/edit#gid=0)
 ## Cursuri
