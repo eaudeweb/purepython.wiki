@@ -1,6 +1,6 @@
 
 
-
+[Subiect reexaminare](https://docs.google.com/document/d/1yIaUjiIOiqatm9T2SmoWOK4WKnUmgAJtmJSSja2JD3g/edit?usp=sharing)
 [Note](https://docs.google.com/spreadsheets/d/1NkKOM05z2LXzapePll2_rLlUsc5eOZrBUahcAhbXYVU/edit#gid=0)
 ## Cursuri
 
